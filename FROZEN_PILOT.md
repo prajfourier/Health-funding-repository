@@ -7,14 +7,12 @@ An independent OpenAlex research prototype for studying how search strategy, sou
 Open [pilot.html](pilot.html) locally for the real aggregate analysis. [index.html](index.html) opens a separate synthetic demonstration and local dataset viewer. Both run offline from the extracted repository. There is no public upload service.
 
 ## Research questions
-
 1. How often can an award be identified, valued, linked to publications and assigned to a country?
 2. How sensitive are funder concentration and geographic representation to the research flag, source feed and retrieval strategy?
 3. What publication years, access statuses and author affiliations are visible for linked works? Does observed access vary with funding metadata availability?
 4. Which discrepancies deserve verification with funders, institutions and publications before any wider analysis?
 
 ## What the pilot found
-
 The frozen extract contains **1,000 unique awards** returned by an OpenAlex search for “maternal health” on 22 December 2026. The API reported 13,133 matches. Only 397 awards were flagged as research. Restricting the analysis to 313 awards with five recorded core fields would raise that share from 39.7% to 93.3%.
 
 - Of 998 awards with identified funders, the largest five funders accounted for 612 (61.3%). One source feed contributed 428 of 547 missing geographic assignments.
@@ -23,7 +21,6 @@ The frozen extract contains **1,000 unique awards** returned by an OpenAlex sear
 - Across three new bounded queries, the share flagged as research ranged from 14.4% to 62.9%. The samples overlap and follow API order. These differences cannot measure search accuracy or global prevalence.
 
 ![Scope and geography across three bounded searches](research/figures/search.png)
-
 The prototype treats an award, a linked work and an authorship as different units. It preserves missing values, excludes explicit child records from monetary summaries and measures sensitivity to removing individual awards. All results are preliminary. The convenience sample does not support global funding estimates, causal claims or an assessment of equity relative to population needs.
 
 ## Reproduce the analysis
