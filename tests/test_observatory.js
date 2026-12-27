@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');
+const {completeness,issues,classify,validateReference}=require('../assets/observatory.js');
+const rows=[{id:'a',funder:'A',amount_usd:0,scope:false},{id:'b',funder:'A',amount_usd:null}];
+const cell=completeness(rows,'funder')[0].cells[0];
+assert.equal(cell.known,1);assert.equal(cell.missing,1);
+assert(!issues(rows).some(i=>i.award_id==='a'&&i.issue==='Missing amount_usd'));
+assert.equal(classify(rows[0],null).income,'Unclassified');
+assert.throws(()=>validateReference({version:'x'}));
+assert.equal(completeness([],'year').length,0);
+console.log('Observatory aggregation and classification tests passed.');

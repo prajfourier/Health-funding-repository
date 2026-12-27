@@ -1,0 +1,22 @@
+unit,category,n,denominator
+Award by funder,Low income,0,1000
+Award by funder,Lower middle income,3,1000
+Award by funder,Upper middle income,1,1000
+Award by funder,High income,984,1000
+Award by funder,Multiple countries,0,1000
+Award by funder,Unclassified,0,1000
+Award by funder,Missing,12,1000
+Paper by author affiliation,Low income,11,983
+Paper by author affiliation,Lower middle income,4,983
+Paper by author affiliation,Upper middle income,3,983
+Paper by author affiliation,High income,599,983
+Paper by author affiliation,Multiple countries,360,983
+Paper by author affiliation,Unclassified,0,983
+Paper by author affiliation,Missing,6,983
+Funder registry,Low income,0,105
+Funder registry,Lower middle income,1,105
+Funder registry,Upper middle income,1,105
+Funder registry,High income,97,105
+Funder registry,Multiple countries,0,105
+Funder registry,Unclassified,0,105
+Funder registry,Missing,6,105

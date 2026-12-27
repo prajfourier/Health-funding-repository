@@ -1,0 +1,9 @@
+{
+  "attempts": 156,
+  "successful_responses": 141,
+  "reserved_usage_usd": 0.05700000000000004,
+  "reported_cost_usd": 0.0519,
+  "responses_with_cost_header": 141,
+  "monetary_charges": 0,
+  "authentication": "anonymous"
+}

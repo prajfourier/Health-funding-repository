@@ -1,0 +1,140 @@
+funder_id,name,awards,known_usd,observed_nominal_usd
+https://openalex.org/F4320337355,National Institute of Allergy and Infectious Diseases,61,56,117382849.000000
+https://openalex.org/F4320334764,Japan Society for the Promotion of Science,44,44,4252919.900000
+https://openalex.org/F4320334506,Canadian Institutes of Health Research,26,26,13140013.700000
+https://openalex.org/F4320306137,Bill and Melinda Gates Foundation,21,21,37266556.000000
+https://openalex.org/F2461203286,National Science and Technology Council,20,20,1224272.570000
+https://openalex.org/F4320332161,National Institutes of Health,20,20,15281098.000000
+https://openalex.org/F4320337351,National Cancer Institute,20,16,37467004.000000
+https://openalex.org/F4320332162,Centers for Disease Control and Prevention,17,17,26690958.820000
+https://openalex.org/F4320332175,Health Resources and Services Administration,14,14,40970573.000000
+https://openalex.org/F4320334626,Medical Research Council,14,14,14318410.840000
+https://openalex.org/F4320337346,National Institute of Mental Health,14,14,23210001.000000
+https://openalex.org/F4320337611,Eunice Kennedy Shriver National Institute of Child Health and Human Development,13,11,17865570.000000
+https://openalex.org/F4320306076,National Science Foundation,12,12,6992461.000000
+https://openalex.org/F4320320997,Fundação de Amparo à Pesquisa do Estado de São Paulo,12,0,
+https://openalex.org/F4320311904,Wellcome Trust,11,11,7599414.320000
+https://openalex.org/F4320306127,U.S. Department of Veterans Affairs,10,0,
+https://openalex.org/F4320334629,Biotechnology and Biological Sciences Research Council,10,10,3623553.380000
+https://openalex.org/F4320306078,U.S. Department of Defense,6,6,14243376.570000
+https://openalex.org/F4320320300,European Commission,6,6,10496534.530000
+https://openalex.org/F4320320924,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,6,6,1999294.070000
+https://openalex.org/F4320337347,National Institute on Drug Abuse,6,6,7624635.000000
+https://openalex.org/F4320306095,American Cancer Society,5,5,3498000.000000
+https://openalex.org/F4320319990,National Institute for Health and Care Research,5,5,2886727.250000
+https://openalex.org/F4320322511,Narodowe Centrum Nauki,5,5,1700243.770000
+https://openalex.org/F4320322581,Vetenskapsrådet,5,5,1425319.270000
+https://openalex.org/F4320334617,Social Sciences and Humanities Research Council of Canada,5,5,367009.640000
+https://openalex.org/F4320335087,Innovate UK,5,5,1700892.070000
+https://openalex.org/F4320335551,Erasmus+,5,5,232775.640000
+https://openalex.org/F4320306230,American Heart Association,4,4,468604.000000
+https://openalex.org/F4320320883,Agence Nationale de la Recherche,4,4,1011575.760000
+https://openalex.org/F4320321730,Fonds Wetenschappelijk Onderzoek,4,0,
+https://openalex.org/F4320323299,Norges Forskningsråd,4,4,2595600.520000
+https://openalex.org/F4320337338,"National Heart, Lung, and Blood Institute",4,2,5165354.000000
+https://openalex.org/F4320337359,National Institute of Neurological Disorders and Stroke,4,4,2451668.000000
+https://openalex.org/F4320338273,Congressionally Directed Medical Research Programs,4,4,1889014.000000
+https://openalex.org/F4320306115,United States Agency for International Development,3,3,10847667.000000
+https://openalex.org/F4320308380,Yale University,3,0,
+https://openalex.org/F4320312116,Seattle Children’s Hospital,3,0,
+https://openalex.org/F4320321181,Austrian Science Fund,3,3,1293377.420000
+https://openalex.org/F4320334705,National Health and Medical Research Council,3,3,5802065.130000
+https://openalex.org/F4320334779,Fundação para a Ciência e a Tecnologia,3,2,819228.980000
+https://openalex.org/F4320335598,Agencia Estatal de Investigación,3,3,475587.090000
+https://openalex.org/F4320337352,National Institute on Deafness and Other Communication Disorders,3,3,3742227.000000
+https://openalex.org/F4320337354,National Institute of General Medical Sciences,3,2,3231539.000000
+https://openalex.org/F4320337357,National Institute of Diabetes and Digestive and Kidney Diseases,3,3,9086143.000000
+https://openalex.org/F4320337534,National Institute on Minority Health and Health Disparities,3,2,1753004.000000
+https://openalex.org/F4320338462,European and Developing Countries Clinical Trials Partnership,3,3,4512061.510000
+https://openalex.org/F4320309133,Duke University,2,0,
+https://openalex.org/F4320310129,Baylor College of Medicine,2,0,
+https://openalex.org/F4320310174,University of Pittsburgh,2,0,
+https://openalex.org/F4320312581,"Rutgers, The State University of New Jersey",2,0,
+https://openalex.org/F4320314607,Government of Ontario,2,2,267707.210000
+https://openalex.org/F4320319994,Department of Health and Social Care,2,1,3667683.250000
+https://openalex.org/F4320321007,ZonMw,2,0,
+https://openalex.org/F4320321056,Irish Research Council,2,0,
+https://openalex.org/F4320321592,"Research Grants Council, University Grants Committee",2,2,313822.170000
+https://openalex.org/F4320322928,Danmarks Frie Forskningsfond,2,2,976152.460000
+https://openalex.org/F4320325580,The Wellcome Trust DBT India Alliance,2,2,801892.640000
+https://openalex.org/F4320327336,Vlaamse regering,2,0,
+https://openalex.org/F4320331165,Fonds de recherche du Québec,2,2,70761.960000
+https://openalex.org/F4320332177,Agency for Healthcare Research and Quality,2,2,473118.000000
+https://openalex.org/F4320332622,"University of California, San Francisco",2,0,
+https://openalex.org/F4320334593,Natural Sciences and Engineering Research Council of Canada,2,2,140077.590000
+https://openalex.org/F4320334609,Arts and Humanities Research Council,2,2,102282.190000
+https://openalex.org/F4320334630,Economic and Social Research Council,2,2,0.000000
+https://openalex.org/F4320334749,Health Research Council of New Zealand,2,2,329424.250000
+https://openalex.org/F4320334923,Instituto de Salud Carlos III,2,2,241136.400000
+https://openalex.org/F4320337337,National Institute on Aging,2,1,2620814.000000
+https://openalex.org/F4320337353,National Institute of Nursing Research,2,2,5658071.000000
+https://openalex.org/F4320337356,Fogarty International Center,2,2,3132343.000000
+https://openalex.org/F4320338126,Medical Research Foundation,2,2,139674.380000
+https://openalex.org/F4320338335,H2020 European Research Council,2,2,3961000.000000
+https://openalex.org/F4320338453,HORIZON EUROPE European Research Council,2,2,4059587.990000
+https://openalex.org/F4320306089,American Diabetes Association,1,0,
+https://openalex.org/F4320306100,National Endowment for the Humanities,1,1,6000.000000
+https://openalex.org/F4320306122,Institute of Museum and Library Services,1,1,50000.000000
+https://openalex.org/F4320306139,Robert Wood Johnson Foundation,1,1,420000.000000
+https://openalex.org/F4320306239,Conquer Cancer Foundation,1,0,
+https://openalex.org/F4320306260,Breast Cancer Research Foundation,1,0,
+https://openalex.org/F4320306590,Rita Allen Foundation,1,0,
+https://openalex.org/F4320307873,William and Flora Hewlett Foundation,1,1,600000.000000
+https://openalex.org/F4320308269,Alexander von Humboldt-Stiftung,1,0,
+https://openalex.org/F4320308668,University of Southern California,1,0,
+https://openalex.org/F4320308927,Patient-Centered Outcomes Research Institute,1,1,48100.000000
+https://openalex.org/F4320308987,American Parkinson Disease Association,1,1,50000.000000
+https://openalex.org/F4320309070,Brown University,1,0,
+https://openalex.org/F4320309370,University of Pennsylvania,1,0,
+https://openalex.org/F4320309412,Lung Cancer Research Foundation,1,0,
+https://openalex.org/F4320309468,Memorial Sloan-Kettering Cancer Center,1,0,
+https://openalex.org/F4320309475,Northwestern University,1,0,
+https://openalex.org/F4320309565,Boston University,1,0,
+https://openalex.org/F4320309622,Harvard University,1,0,
+https://openalex.org/F4320309626,University of Chicago,1,0,
+https://openalex.org/F4320309636,University of Minnesota,1,0,
+https://openalex.org/F4320309764,Fundación BBVA,1,1,217740.000000
+https://openalex.org/F4320310094,University of Washington,1,0,
+https://openalex.org/F4320310169,University of Texas Southwestern Medical Center,1,0,
+https://openalex.org/F4320310334,RTI International,1,0,
+https://openalex.org/F4320310585,University of Arkansas for Medical Sciences,1,0,
+https://openalex.org/F4320310810,Research Manitoba,1,1,9419.310000
+https://openalex.org/F4320312041,Health Research Board,1,1,110039.170000
+https://openalex.org/F4320312240,American University,1,0,
+https://openalex.org/F4320313345,Maudsley Charity,1,1,90683.210000
+https://openalex.org/F4320314718,Garfield Weston Foundation,1,1,13584.540000
+https://openalex.org/F4320315977,Barts Charity,1,1,292530.180000
+https://openalex.org/F4320319949,International Development Research Centre,1,1,317861.460000
+https://openalex.org/F4320319985,Cancer Research UK,1,0,
+https://openalex.org/F4320320000,Sir Jules Thorn Charitable Trust,1,1,1370.770000
+https://openalex.org/F4320320176,Chief Scientist Office,1,1,30472.970000
+https://openalex.org/F4320320265,Health Foundation,1,0,
+https://openalex.org/F4320320338,Human Frontier Science Program,1,1,900000.000000
+https://openalex.org/F4320320438,National Breast Cancer Foundation,1,0,
+https://openalex.org/F4320320720,Indian Council of Medical Research,1,0,
+https://openalex.org/F4320320879,Deutsche Forschungsgemeinschaft,1,0,
+https://openalex.org/F4320320882,Volkswagen Foundation,1,1,142097.450000
+https://openalex.org/F4320320940,Stiftelsen för Strategisk Forskning,1,1,301911.080000
+https://openalex.org/F4320321454,Belgian Federal Science Policy Office,1,0,
+https://openalex.org/F4320321800,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,1,1,27176.450000
+https://openalex.org/F4320321873,"Ministero dell’Istruzione, dell’Università e della Ricerca",1,1,214135.990000
+https://openalex.org/F4320322252,Israel Science Foundation,1,1,32378.020000
+https://openalex.org/F4320322626,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,1,0,
+https://openalex.org/F4320323807,Institut National Du Cancer,1,1,487460.870000
+https://openalex.org/F4320324004,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",1,1,397253.080000
+https://openalex.org/F4320324424,TrygFonden,1,1,651691.040000
+https://openalex.org/F4320327239,Templeton World Charity Foundation,1,1,999977.000000
+https://openalex.org/F4320332163,U.S. Food and Drug Administration,1,1,50000.000000
+https://openalex.org/F4320332513,Weill Cornell Medical College,1,0,
+https://openalex.org/F4320332521,University of Texas MD Anderson Cancer Center,1,0,
+https://openalex.org/F4320332603,"University of California, San Diego",1,0,
+https://openalex.org/F4320333677,"Office of the President, University of California",1,1,193906.000000
+https://openalex.org/F4320334576,Canadian Cancer Society Research Institute,1,1,139001.870000
+https://openalex.org/F4320334627,Engineering and Physical Sciences Research Council,1,1,277173.390000
+https://openalex.org/F4320334704,Australian Research Council,1,1,339633.270000
+https://openalex.org/F4320335055,Health and Medical Research Fund,1,1,190825.250000
+https://openalex.org/F4320337348,National Human Genome Research Institute,1,1,2201478.000000
+https://openalex.org/F4320337362,National Institute of Arthritis and Musculoskeletal and Skin Diseases,1,1,60000.000000
+https://openalex.org/F4320337419,Agency for Toxic Substances and Disease Registry,1,1,1000000.000000
+https://openalex.org/F4320338438,HORIZON EUROPE Marie Sklodowska-Curie Actions,1,1,182670.820000
+https://openalex.org/F4906014721,Medical Research Future Fund,1,1,1031742.520000

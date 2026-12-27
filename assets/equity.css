@@ -1,0 +1,36 @@
+.tabs [aria-pressed=true], .eq-cards [aria-pressed=true] {
+  background:#103d49; color:white; border-color:#103d49
+}
+#equity {margin-bottom:18px}
+.equity {font-size:14px;overflow-wrap:anywhere}
+.eq-head {display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.eq-head h2 {margin-right:auto}
+.eq-head select {padding:10px;border:1px solid #91acae;border-radius:7px;background:white;color:#143940;font:inherit}
+.equity h3 {font-size:16px;margin:22px 0 10px}
+.eq-note {color:#455d63;font-size:13px;line-height:1.55}
+.eq-cards {display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.eq-cards button {display:block;text-align:left;white-space:normal;min-width:0;padding:15px}
+.eq-scroll + .eq-head {margin-top:16px}
+.eq-cards strong {display:block;font-size:23px;margin:7px 0;line-height:1.2}
+.eq-cards small {display:block;font-weight:400;font-size:12px}
+.eq-callout,.eq-warning {background:#eff6f4;border-left:4px solid #14847b;padding:12px 14px}
+.eq-warning {background:#fff5df;border-color:#db982c}
+.eq-scroll {overflow:auto}
+.eq-scroll table {width:100%;white-space:nowrap;text-align:right;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.eq-scroll :is(th,td) {padding:10px;font-size:13px}
+.eq-scroll :is(th,td):first-child {text-align:left;width:auto;font-weight:600}
+.eq-scroll tr:nth-child(2n+1) td {background:#f6f9f9}
+.eq-bars>div {display:grid;grid-template-columns: minmax(150px,1fr) 3fr 160px;align-items:center;gap:12px;margin:10px 0}
+.eq-bars>div>div {height:13px;border-radius:3px;background:#edf2f3;overflow:hidden}
+.eq-bars>div>div span {display:block;height:100%;background:#118077}
+.eq-bars>div>div .negative {background:#b7590d}
+.eq-bars strong {text-align:right;font-variant-numeric:tabular-nums}
+.equity summary {cursor:pointer;color:#06685f;font-weight:bold}
+@media(max-width:850px){.eq-cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:580px){
+ .eq-cards button {padding:10px;font-size:12px}
+ .eq-cards strong {font-size:17px}
+ .eq-bars>div {grid-template-columns:1fr auto;font-size:12px;gap:5px}
+ .eq-bars>div>div {grid-row:2;grid-column:1/-1}
+ .eq-scroll td:first-child,.eq-scroll th:first-child {position:sticky;left:0;background:white}
+}

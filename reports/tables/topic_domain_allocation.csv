@@ -1,0 +1,8 @@
+domain,full_count,fractional_count,fractional_nominal_usd,denominator
+Unknown,238,238.0,168482027.920000,580
+cancer,76,73.0,49260609.780000,580
+hiv,87,76.0,49795299.535000,580
+malaria,71,69.0,72580630.715000,580
+maternal_newborn,25,25.0,52840440.960000,580
+mental_health,29,27.5,10553435.000000,580
+tuberculosis,81,71.5,104126598.040000,580

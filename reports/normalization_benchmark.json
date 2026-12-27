@@ -1,0 +1,11 @@
+{
+  "seconds": 25.278879399993457,
+  "python_traced_peak_bytes": 16332796,
+  "process_rss_bytes": 63442944,
+  "process_peak_working_set_bytes": 104103936,
+  "observed_awards_and_works": 1085,
+  "duckdb_engine_limit_mb": 512,
+  "linear_python_memory_mb_150000": 2258.0,
+  "linear_python_memory_mb_300000": 4516.0,
+  "caveat": "Pilot-only extrapolation with same entity/reference mix; excludes native memory in Python trace. Shared references, raw sizes, joins and spill change scaling. Not a large-volume validation."
+}

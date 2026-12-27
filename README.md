@@ -24,7 +24,7 @@ Among the 580 sampled awards, 49 recorded children/components are excluded from 
 
 ## Reproduce
 
-Use Python 3.12 and install [requirements.txt](requirements.txt). New raw responses and databases remain local under `data/landscape/`; the released tables and notebook can be reviewed without API access.
+Use Python 3.12 and install [requirements.txt](requirements.txt). New raw responses and databases remain local under `data/landscape/`; the released tables and notebooks can be reviewed without API access. See [data access and excluded-file alternatives](docs/DATA_ACCESS.md) for exact-input replication and private review evidence.
 
 ```sh
 python -m pip install -r requirements.txt
@@ -33,7 +33,8 @@ python study/check_notebooks.py
 # With the saved new raw responses:
 python -m landscape.database
 python -m landscape.analyze
-python -m landscape.external
+# Optional: also requires private review evidence, not just raw responses
+# python -m landscape.external
 python -m landscape.figures
 python -m landscape.validate
 ```
@@ -48,4 +49,4 @@ The original **1,000-award maternal-health study and 1,081 linked works** remain
 
 The [OpenAlex call](https://blog.openalex.org/call-for-proposals-health-research-funding-landscape/) seeks a reusable global funding framework and ongoing metadata-quality collaboration; applications close January 8, 2027. This repository supplies executed feasibility evidence, explicit limitations and a concrete investigation workflow. Applicant eligibility must be established separately.
 
-Independent project, developed with AI assistance. No corrections have been submitted or changes published externally. Original software: [MIT](LICENSE). OpenAlex metadata: CC0; external source material retains its own terms. See [CITATION.cff](CITATION.cff) and [CONTRIBUTING.md](CONTRIBUTING.md).
+Independent project, developed with AI assistance. No corrections have been submitted. Original software: [MIT](LICENSE). OpenAlex metadata: CC0; external source material retains its own terms. See [CITATION.cff](CITATION.cff) and [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -1,0 +1,4 @@
+cohort,n,research,flag_false,direct,proxy,multiple,zero_links,complete_five,country_known,country_missing,country_missing_pct,scope_known,scope_missing,scope_missing_pct,amount_usd_known,amount_usd_missing,amount_usd_missing_pct,year_known,year_missing,year_missing_pct,topic_known,topic_missing,topic_missing_pct
+All,1000,397,456,122,331,16,859,313,453,547,54.7,853,147,14.7,947,53,5.3,990,10,1.0,992,8,0.8
+Research,397,397,0,51,286,16,264,292,337,60,15.11,397,0,0.0,349,48,12.09,388,9,2.27,393,4,1.01
+Other feeds,572,380,45,122,331,16,431,313,453,119,20.8,425,147,25.7,520,52,9.09,562,10,1.75,564,8,1.4

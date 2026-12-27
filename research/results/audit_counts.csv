@@ -1,0 +1,14 @@
+rule,flags
+missing_country,547
+authorship_gap,228
+missing_scope,147
+candidate_duplicate,84
+missing_amount_usd,53
+work_country,40
+pre_start,11
+missing_year,10
+missing_topic,8
+link_count_change,5
+missing_funder_id,2
+future_start,1
+negative_usd,1

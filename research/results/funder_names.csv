@@ -1,0 +1,107 @@
+name,n,research,flag_false,direct,proxy,multiple,zero_links,complete_five,country_known,country_missing,country_missing_pct,scope_known,scope_missing,scope_missing_pct,amount_usd_known,amount_usd_missing,amount_usd_missing_pct,year_known,year_missing,year_missing_pct,topic_known,topic_missing,topic_missing_pct
+Health Resources and Services Administration,432,17,415,0,4,0,432,0,4,428,99.07,432,0,0.0,427,5,1.16,432,0,0.0,432,0,0.0
+Bill and Melinda Gates Foundation,48,12,0,43,3,0,37,12,46,2,4.17,12,36,75.0,48,0,0.0,48,0,0.0,48,0,0.0
+Canadian Institutes of Health Research,48,48,0,0,45,0,37,44,45,3,6.25,48,0,0.0,48,0,0.0,48,0,0.0,47,1,2.08
+Eunice Kennedy Shriver National Institute of Child Health and Human Development,45,45,0,0,45,0,11,40,45,0,0.0,45,0,0.0,40,5,11.11,45,0,0.0,45,0,0.0
+Robert Wood Johnson Foundation,39,0,0,0,0,0,39,0,0,39,100.0,0,39,100.0,39,0,0.0,39,0,0.0,35,4,10.26
+Centers for Disease Control and Prevention,31,0,21,23,8,0,31,21,31,0,0.0,21,10,32.26,31,0,0.0,31,0,0.0,31,0,0.0
+National Institutes of Health,30,30,0,0,23,0,24,22,23,7,23.33,30,0,0.0,29,1,3.33,26,4,13.33,30,0,0.0
+International Development Research Centre,19,19,0,14,3,9,19,17,17,2,10.53,19,0,0.0,19,0,0.0,19,0,0.0,19,0,0.0
+Social Sciences and Humanities Research Council of Canada,19,19,0,0,16,0,19,15,16,3,15.79,19,0,0.0,18,1,5.26,18,1,5.26,19,0,0.0
+Agency for Healthcare Research and Quality,17,17,0,0,16,0,15,12,16,1,5.88,17,0,0.0,13,4,23.53,17,0,0.0,17,0,0.0
+United States Agency for International Development,17,0,0,16,0,0,16,0,16,1,5.88,0,17,100.0,17,0,0.0,17,0,0.0,17,0,0.0
+Centers for Medicare and Medicaid Services,15,0,15,0,0,0,15,0,0,15,100.0,15,0,0.0,15,0,0.0,15,0,0.0,15,0,0.0
+Japan Society for the Promotion of Science,13,13,0,0,13,0,10,13,13,0,0.0,13,0,0.0,13,0,0.0,13,0,0.0,13,0,0.0
+National Institute of Nursing Research,10,10,0,0,10,0,2,10,10,0,0.0,10,0,0.0,10,0,0.0,10,0,0.0,10,0,0.0
+National Institute on Minority Health and Health Disparities,9,9,0,0,9,0,2,8,9,0,0.0,9,0,0.0,8,1,11.11,9,0,0.0,8,1,11.11
+National Science Foundation,9,9,0,0,7,0,7,7,7,2,22.22,9,0,0.0,9,0,0.0,9,0,0.0,9,0,0.0
+National Science and Technology Council,8,8,0,0,4,0,5,4,4,4,50.0,8,0,0.0,8,0,0.0,8,0,0.0,8,0,0.0
+Patient-Centered Outcomes Research Institute,8,8,0,0,1,0,8,1,1,7,87.5,8,0,0.0,8,0,0.0,8,0,0.0,8,0,0.0
+Economic and Social Research Council,6,6,0,6,0,0,3,6,6,0,0.0,6,0,0.0,6,0,0.0,6,0,0.0,6,0,0.0
+National Health and Medical Research Council,6,6,0,0,6,0,2,5,6,0,0.0,6,0,0.0,5,1,16.67,5,1,16.67,6,0,0.0
+Columbia University,5,0,0,0,1,0,5,0,1,4,80.0,0,5,100.0,5,0,0.0,5,0,0.0,5,0,0.0
+Emory University,5,2,0,0,4,0,5,1,4,1,20.0,2,3,60.0,5,0,0.0,5,0,0.0,5,0,0.0
+National Institute for Occupational Safety and Health,5,5,0,0,5,0,4,1,5,0,0.0,5,0,0.0,1,4,80.0,5,0,0.0,5,0,0.0
+Wellcome Trust,5,5,0,4,1,0,3,5,5,0,0.0,5,0,0.0,5,0,0.0,5,0,0.0,5,0,0.0
+European Commission,4,4,0,4,0,3,0,4,4,0,0.0,4,0,0.0,4,0,0.0,4,0,0.0,4,0,0.0
+Fogarty International Center,4,4,0,0,4,0,0,4,4,0,0.0,4,0,0.0,4,0,0.0,4,0,0.0,4,0,0.0
+Johns Hopkins University,4,0,0,0,3,0,4,0,3,1,25.0,0,4,100.0,4,0,0.0,4,0,0.0,4,0,0.0
+New York University,4,0,0,0,4,0,4,0,4,0,0.0,0,4,100.0,4,0,0.0,4,0,0.0,4,0,0.0
+Norges Forskningsråd,4,4,0,0,4,0,1,4,4,0,0.0,4,0,0.0,4,0,0.0,4,0,0.0,4,0,0.0
+U.S. Department of Veterans Affairs,4,4,0,0,4,0,4,0,4,0,0.0,4,0,0.0,0,4,100.0,4,0,0.0,4,0,0.0
+Vetenskapsrådet,4,4,0,0,4,0,3,4,4,0,0.0,4,0,0.0,4,0,0.0,4,0,0.0,4,0,0.0
+Vlaamse regering,4,4,0,0,4,0,4,0,4,0,0.0,4,0,0.0,0,4,100.0,4,0,0.0,4,0,0.0
+Fonds Wetenschappelijk Onderzoek,3,3,0,0,2,0,1,0,2,1,33.33,3,0,0.0,0,3,100.0,3,0,0.0,3,0,0.0
+Health Research Board,3,3,0,0,3,0,3,3,3,0,0.0,3,0,0.0,3,0,0.0,3,0,0.0,3,0,0.0
+Indian Council of Medical Research,3,3,0,0,1,0,3,0,1,2,66.67,3,0,0.0,0,3,100.0,3,0,0.0,3,0,0.0
+Innovate UK,3,3,0,2,0,0,3,2,2,1,33.33,3,0,0.0,3,0,0.0,3,0,0.0,3,0,0.0
+Jackson State University,3,0,0,0,3,0,3,0,3,0,0.0,0,3,100.0,3,0,0.0,3,0,0.0,3,0,0.0
+National Institute for Health and Care Research,3,3,0,0,2,0,0,2,2,1,33.33,3,0,0.0,3,0,0.0,3,0,0.0,3,0,0.0
+Natural Sciences and Engineering Research Council of Canada,3,3,0,0,3,0,3,3,3,0,0.0,3,0,0.0,3,0,0.0,3,0,0.0,3,0,0.0
+Nederlandse Organisatie voor Wetenschappelijk Onderzoek,3,3,0,0,3,3,0,0,3,0,0.0,3,0,0.0,0,3,100.0,3,0,0.0,3,0,0.0
+RAND Corporation,3,0,0,0,3,0,3,0,3,0,0.0,0,3,100.0,3,0,0.0,3,0,0.0,3,0,0.0
+Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,3,3,0,2,1,0,3,3,3,0,0.0,3,0,0.0,3,0,0.0,3,0,0.0,3,0,0.0
+Substance Abuse and Mental Health Services Administration,3,0,3,0,0,0,3,0,0,3,100.0,3,0,0.0,3,0,0.0,3,0,0.0,3,0,0.0
+University of North Carolina at Chapel Hill,3,0,0,0,3,0,3,0,3,0,0.0,0,3,100.0,3,0,0.0,3,0,0.0,3,0,0.0
+University of Oklahoma,3,0,0,0,2,0,3,0,2,1,33.33,0,3,100.0,3,0,0.0,3,0,0.0,3,0,0.0
+Australian Research Council,2,2,0,0,2,0,0,2,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Canada Foundation for Innovation,2,2,0,0,2,0,2,2,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Canada Foundation for Innovation | Fondation canadienne pour l'innovation,2,2,0,0,2,0,2,0,2,0,0.0,2,0,0.0,0,2,100.0,2,0,0.0,2,0,0.0
+Canada Research Chairs,2,2,0,0,2,0,2,0,2,0,0.0,2,0,0.0,1,1,50.0,1,1,50.0,0,2,100.0
+"Department of Health and Aged Care, Australian Government",2,2,0,0,2,0,2,2,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Department of Health and Social Care,2,2,0,0,2,0,2,1,2,0,0.0,2,0,0.0,1,1,50.0,2,0,0.0,2,0,0.0
+Drexel University,2,0,0,0,1,0,2,0,1,1,50.0,0,2,100.0,2,0,0.0,2,0,0.0,2,0,0.0
+Government of Ontario,2,0,0,0,2,0,2,0,2,0,0.0,0,2,100.0,2,0,0.0,2,0,0.0,2,0,0.0
+H2020 European Research Council,2,2,0,2,0,0,0,2,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Health Research Council of New Zealand,2,2,0,0,2,0,2,2,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Medical Research Council,2,2,0,2,0,0,0,2,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Medical Research Foundation,2,2,0,0,2,0,1,2,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+Medical Research Future Fund,2,2,0,0,2,0,1,2,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+National Center for Research Resources,2,2,0,0,2,0,2,0,2,0,0.0,2,0,0.0,0,2,100.0,2,0,0.0,2,0,0.0
+"National Heart, Lung, and Blood Institute",2,2,0,0,1,0,1,1,1,1,50.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+National Institute of Environmental Health Sciences,2,2,0,0,2,0,0,2,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+National Institute of Mental Health,2,2,0,0,2,0,0,2,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+U.S. Department of Agriculture,2,2,0,0,0,0,2,0,0,2,100.0,2,0,0.0,2,0,0.0,2,0,0.0,2,0,0.0
+U.S. Department of Health and Human Services,2,0,2,0,0,0,2,0,0,2,100.0,2,0,0.0,2,0,0.0,1,1,50.0,2,0,0.0
+AXA Research Fund,1,1,0,0,1,0,1,0,1,0,0.0,1,0,0.0,0,1,100.0,0,1,100.0,1,0,0.0
+Agencia Estatal de Investigación,1,1,0,0,1,0,0,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Ahmanson Foundation,1,0,0,0,0,0,1,0,0,1,100.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+American Heart Association,1,1,0,0,1,0,0,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Arts and Humanities Research Council,1,1,0,1,0,0,1,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Barts Charity,1,1,0,0,1,0,1,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Biotechnology and Biological Sciences Research Council,1,1,0,1,0,0,1,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Congressionally Directed Medical Research Programs,1,1,0,0,1,0,1,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Deutsche Forschungsgemeinschaft,1,1,0,0,0,0,1,0,0,1,100.0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0
+Duke University,1,0,0,0,1,0,1,0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+Erasmus+,1,0,0,0,0,0,1,0,0,1,100.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+"Foreign, Commonwealth and Development Office",1,1,0,0,1,0,1,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",1,1,0,0,1,0,0,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Fundação de Amparo à Pesquisa do Estado de São Paulo,1,1,0,0,1,0,1,0,1,0,0.0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0
+Fundação para a Ciência e a Tecnologia,1,1,0,0,1,0,0,0,1,0,0.0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0
+Grantová Agentura České Republiky,1,1,0,0,1,0,0,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Guy's and St Thomas' Charity,1,0,0,0,0,0,1,0,0,1,100.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+HORIZON EUROPE European Research Council,1,1,0,1,0,0,0,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+HORIZON EUROPE Health,1,1,0,0,0,0,1,0,0,1,100.0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0
+HORIZON EUROPE Marie Sklodowska-Curie Actions,1,1,0,1,0,1,0,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Irish Research Council,1,1,0,0,1,0,1,0,1,0,0.0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0
+Leona M. and Harry B. Helmsley Charitable Trust,1,0,0,0,0,0,1,0,0,1,100.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+Mitacs,1,1,0,0,1,0,1,0,1,0,0.0,1,0,0.0,0,1,100.0,0,1,100.0,1,0,0.0
+National Center for Complementary and Integrative Health,1,1,0,0,1,0,0,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+National Human Genome Research Institute,1,1,0,0,1,0,1,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+National Institute of Arthritis and Musculoskeletal and Skin Diseases,1,1,0,0,1,0,0,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+National Institute of Biomedical Imaging and Bioengineering,1,1,0,0,1,0,1,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+National Institute of Diabetes and Digestive and Kidney Diseases,1,1,0,0,1,0,0,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+National Institute of General Medical Sciences,1,1,0,0,1,0,1,0,1,0,0.0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0
+Nevada System of Higher Education,1,0,0,0,1,0,1,0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+Novo Nordisk Fonden,1,0,0,0,1,0,1,0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+Public Health Agency,1,1,0,0,0,0,1,0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+Templeton World Charity Foundation,1,0,0,0,0,0,1,0,0,1,100.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+U.S. Department of Defense,1,1,0,0,0,0,1,0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+U.S. Environmental Protection Agency,1,1,0,0,0,0,1,0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+"University of California, San Diego",1,0,0,0,1,0,1,0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+"University of California, San Francisco",1,1,0,0,1,0,1,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+University of Maine System,1,0,0,0,1,0,1,0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+University of Michigan,1,0,0,0,1,0,1,0,1,0,0.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+University of Pittsburgh,1,1,0,0,1,0,1,1,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0,1,0,0.0
+University of Rochester,1,0,0,0,0,0,1,0,0,1,100.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0
+University of Texas at El Paso,1,0,0,0,0,0,1,0,0,1,100.0,0,1,100.0,1,0,0.0,1,0,0.0,1,0,0.0

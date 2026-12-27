@@ -1,0 +1,19 @@
+{
+  "observed_awards": 580,
+  "observed_works": 505,
+  "counts": 48,
+  "groups": 48,
+  "issues": 429,
+  "priority_records": 30,
+  "raw_bytes": 27032068,
+  "unique_raw_responses": 141,
+  "local_money": {
+    "n": 580,
+    "excluded_children": 49,
+    "known_usd": 484,
+    "missing_usd": 47,
+    "observed_nominal_usd": "507639041.950000",
+    "negative_values": 0,
+    "research_true": 498
+  }
+}

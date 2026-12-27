@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "raw_response_hashes": 141,
+  "observed": {
+    "awards": 580,
+    "works": 505
+  },
+  "checks": [
+    "year bounds",
+    "unique sample IDs",
+    "48 query definitions",
+    "entity membership",
+    "award-work reference integrity",
+    "fractional country conservation",
+    "fractional topic conservation",
+    "monetary conservation",
+    "30 unique priority IDs",
+    "Parquet row counts"
+  ]
+}

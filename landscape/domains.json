@@ -1,0 +1,13 @@
+{
+  "version": "icd10-2019-draft-v1",
+  "reference": "https://icd.who.int/browse10/2019/en",
+  "status": "Research crosswalk, not an official ICD-to-OpenAlex mapping; expert validation pending",
+  "domains": [
+    {"id":"maternal_newborn","label":"Maternal and newborn health","icd10":"O00-O99; P00-P96","search":"maternal OR neonatal OR newborn","topic_search":"maternal neonatal","topic_pattern":"maternal|neonat|perinatal|newborn","note":"Includes prevention and services beyond ICD morbidity; maternal mental health overlaps mental health."},
+    {"id":"hiv","label":"HIV/AIDS","icd10":"B20-B24","search":"HIV OR AIDS","topic_search":"HIV","topic_pattern":"HIV|AIDS|human immunodeficiency","note":"Includes prevention and HIV services; AIDS acronym can cause false positives."},
+    {"id":"tuberculosis","label":"Tuberculosis","icd10":"A15-A19","search":"tuberculosis","topic_search":"tuberculosis","topic_pattern":"tuberculo","note":"Animal and basic research require relevance review."},
+    {"id":"malaria","label":"Malaria","icd10":"B50-B54","search":"malaria","topic_search":"malaria","topic_pattern":"malaria|plasmodium","note":"Vector and parasite research included provisionally."},
+    {"id":"cancer","label":"Cancer","icd10":"C00-C97","search":"cancer OR neoplasm OR oncology","topic_search":"cancer","topic_pattern":"cancer|oncol|tumor|tumour|neoplas|carcinoma|leukemia|lymphoma","note":"Topic search is a deliberately narrow seed crosswalk and is not exhaustive of all malignant neoplasms."},
+    {"id":"mental_health","label":"Mental health","icd10":"F00-F99","search":"\"mental health\" OR psychiatric OR depression","topic_search":"mental health","topic_pattern":"mental|psychiatr|depress|schizophren|bipolar|anxiety","note":"Keywords and topic seeds do not exhaust all mental and behavioural disorders."}
+  ]
+}

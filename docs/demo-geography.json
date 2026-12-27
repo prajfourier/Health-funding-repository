@@ -1,0 +1,16 @@
+{
+  "version": "Synthetic training fixture 1",
+  "dataset_type": "synthetic_demo",
+  "records": [
+    {"id":"DEMO-001","kind":"affiliation","country_code":"GB","source":"Fictional investigator directory for interface testing","status":"verified"},
+    {"id":"DEMO-001","kind":"site","country_code":"NP","source":"Fictional study protocol for interface testing","status":"verified"},
+    {"id":"DEMO-003","kind":"affiliation","country_code":"MW","source":"Synthetic faculty directory","status":"verified"},
+    {"id":"DEMO-003","kind":"site","country_code":"MW","source":"Synthetic site register","status":"verified"},
+    {"id":"DEMO-004","kind":"affiliation","country_code":"NP","source":"Synthetic faculty directory","status":"verified"},
+    {"id":"DEMO-004","kind":"site","country_code":"BD","source":"Synthetic site register","status":"verified"},
+    {"id":"DEMO-007","kind":"affiliation","country_code":"BR","source":"Synthetic faculty directory","status":"verified"},
+    {"id":"DEMO-007","kind":"site","country_code":"ZA","source":"Synthetic site register","status":"verified"},
+    {"id":"DEMO-008","kind":"affiliation","country_code":"US","source":"Synthetic faculty directory","status":"verified"},
+    {"id":"DEMO-008","kind":"site","country_code":"UG","source":"Synthetic site register","status":"verified"}
+  ]
+}

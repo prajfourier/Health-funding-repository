@@ -1,0 +1,9 @@
+cohort,n,excluded_children,known_usd,missing_usd,observed_nominal_usd,negative_values,research_true
+union_of_keyword_samples,580,49,484,47,507639041.950000,0,498
+maternal_newborn,100,5,88,7,105109237.700000,0,78
+hiv,100,21,75,4,66136625.060000,0,77
+tuberculosis,100,10,84,6,122470050.610000,0,86
+malaria,100,5,89,6,97983896.860000,0,94
+cancer,100,9,79,12,74830618.250000,0,93
+mental_health,100,0,86,14,63279968.640000,0,87
+research_true_only,498,21,431,46,410906124.530000,0,498

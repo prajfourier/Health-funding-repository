@@ -1,0 +1,14 @@
+type,works,with_award_links
+article,351,92
+dissertation,40,2
+review,40,16
+book-chapter,16,0
+conference-paper,13,3
+preprint,13,3
+conference-abstract,12,0
+editorial,7,1
+report,5,1
+book,3,0
+letter,2,1
+other,2,0
+dataset,1,0

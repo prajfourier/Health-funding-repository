@@ -1,0 +1,3 @@
+target_records,cursor_calls,filter_usage_usd,keyword_usage_usd,estimated_seconds_low,estimated_seconds_high,raw_mb_low,raw_mb_high
+150000,1500,0.15,1.5,4974,11865,1063.4,3820.0
+300000,3000,0.3,3.0,9947,23730,2126.8,7640.0

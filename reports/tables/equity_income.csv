@@ -1,0 +1,33 @@
+basis,income_group,country_full_memberships,fractional_record_count,denominator
+author_institution,High income,358,231.70402298850576,505
+author_institution,Low income,13,7.616666666666666,505
+author_institution,Lower middle income,74,52.78793103448275,505
+author_institution,Unclassified,4,1.8333333333333333,505
+author_institution,Unknown,83,83.0,505
+author_institution,Upper middle income,156,128.0580459770115,505
+funder,High income,548,548.0,580
+funder,Lower middle income,3,3.0,580
+funder,Unknown,16,16.0,580
+funder,Upper middle income,13,13.0,580
+implementation_site,Unknown,580,580.0,580
+investigator_affiliation,High income,71,71.0,580
+investigator_affiliation,Low income,2,2.0,580
+investigator_affiliation,Lower middle income,4,4.0,580
+investigator_affiliation,Unclassified,2,2.0,580
+investigator_affiliation,Unknown,499,499.0,580
+investigator_affiliation,Upper middle income,2,2.0,580
+investigator_institution,High income,428,427.5,580
+investigator_institution,Low income,4,4.0,580
+investigator_institution,Lower middle income,11,10.5,580
+investigator_institution,Unknown,119,119.0,580
+investigator_institution,Upper middle income,19,19.0,580
+recipient_institution,High income,447,446.5,580
+recipient_institution,Low income,4,4.0,580
+recipient_institution,Lower middle income,11,10.5,580
+recipient_institution,Unknown,99,99.0,580
+recipient_institution,Upper middle income,20,20.0,580
+reported_recipient,High income,104,84.0,580
+reported_recipient,Low income,5,5.0,580
+reported_recipient,Lower middle income,5,5.0,580
+reported_recipient,Unknown,485,485.0,580
+reported_recipient,Upper middle income,1,1.0,580

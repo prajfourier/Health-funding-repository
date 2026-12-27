@@ -1,0 +1,683 @@
+{
+  "version": "icd10-2019-draft-v1",
+  "domains": [
+    {
+      "id": "maternal_newborn",
+      "label": "Maternal and newborn health",
+      "icd10": "O00-O99; P00-P96",
+      "search": "maternal OR neonatal OR newborn",
+      "topic_search": "maternal neonatal",
+      "topic_pattern": "maternal|neonat|perinatal|newborn",
+      "note": "Includes prevention and services beyond ICD morbidity; maternal mental health overlaps mental health.",
+      "topics": [
+        {
+          "id": "https://openalex.org/T12741",
+          "label": "Maternal and Neonatal Healthcare",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11961",
+          "label": "Neonatal and Maternal Infections",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10453",
+          "label": "Maternal and Perinatal Health Interventions",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        }
+      ],
+      "candidate_count": 7,
+      "candidate_retrieval_complete": true
+    },
+    {
+      "id": "hiv",
+      "label": "HIV/AIDS",
+      "icd10": "B20-B24",
+      "search": "HIV OR AIDS",
+      "topic_search": "HIV",
+      "topic_pattern": "HIV|AIDS|human immunodeficiency",
+      "note": "Includes prevention and HIV services; AIDS acronym can cause false positives.",
+      "topics": [
+        {
+          "id": "https://openalex.org/T10112",
+          "label": "HIV Research and Treatment",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10082",
+          "label": "HIV/AIDS Research and Interventions",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10526",
+          "label": "HIV/AIDS drug development and treatment",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11860",
+          "label": "HIV, Drug Use, Sexual Risk",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11655",
+          "label": "HIV-related health complications and treatments",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T14334",
+          "label": "HIV/AIDS Impact and Responses",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T13761",
+          "label": "HIV/AIDS oral health manifestations",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T13586",
+          "label": "HIV, TB, and STIs Epidemiology",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        }
+      ],
+      "candidate_count": 24,
+      "candidate_retrieval_complete": true
+    },
+    {
+      "id": "tuberculosis",
+      "label": "Tuberculosis",
+      "icd10": "A15-A19",
+      "search": "tuberculosis",
+      "topic_search": "tuberculosis",
+      "topic_pattern": "tuberculo",
+      "note": "Animal and basic research require relevance review.",
+      "topics": [
+        {
+          "id": "https://openalex.org/T10038",
+          "label": "Tuberculosis Research and Epidemiology",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11381",
+          "label": "Infectious Diseases and Tuberculosis",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12578",
+          "label": "Diagnosis and treatment of tuberculosis",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        }
+      ],
+      "candidate_count": 8,
+      "candidate_retrieval_complete": true
+    },
+    {
+      "id": "malaria",
+      "label": "Malaria",
+      "icd10": "B50-B54",
+      "search": "malaria",
+      "topic_search": "malaria",
+      "topic_pattern": "malaria|plasmodium",
+      "note": "Vector and parasite research included provisionally.",
+      "topics": [
+        {
+          "id": "https://openalex.org/T10091",
+          "label": "Malaria Research and Control",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        }
+      ],
+      "candidate_count": 5,
+      "candidate_retrieval_complete": true
+    },
+    {
+      "id": "cancer",
+      "label": "Cancer",
+      "icd10": "C00-C97",
+      "search": "cancer OR neoplasm OR oncology",
+      "topic_search": "cancer",
+      "topic_pattern": "cancer|oncol|tumor|tumour|neoplas|carcinoma|leukemia|lymphoma",
+      "note": "Topic search is a deliberately narrow seed crosswalk and is not exhaustive of all malignant neoplasms.",
+      "topics": [
+        {
+          "id": "https://openalex.org/T10158",
+          "label": "Cancer Immunotherapy and Biomarkers",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10336",
+          "label": "Cancer Cells and Metastasis",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10183",
+          "label": "Breast Cancer Treatment Studies",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10178",
+          "label": "Cancer survivorship and care",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10583",
+          "label": "Cancer-related Molecular Pathways",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10631",
+          "label": "Cancer, Hypoxia, and Metabolism",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10556",
+          "label": "Global Cancer Incidence and Screening",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10422",
+          "label": "Angiogenesis and VEGF in Cancer",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10146",
+          "label": "Cervical Cancer and HPV Research",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10307",
+          "label": "Head and Neck Cancer Studies",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10202",
+          "label": "Lung Cancer Diagnosis and Treatment",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10782",
+          "label": "Nanoplatforms for cancer theranostics",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10543",
+          "label": "Prostate Cancer Treatment and Research",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10124",
+          "label": "Prostate Cancer Diagnosis and Treatment",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11339",
+          "label": "Metabolism, Diabetes, and Cancer",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11287",
+          "label": "Cancer Genomics and Diagnostics",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10550",
+          "label": "Ovarian cancer diagnosis and treatment",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10329",
+          "label": "Thyroid Cancer Diagnosis and Treatment",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11313",
+          "label": "Immune cells in cancer",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10862",
+          "label": "AI in cancer detection",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10335",
+          "label": "Colorectal Cancer Surgical Treatments",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10685",
+          "label": "Viral-associated cancers and disorders",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10458",
+          "label": "Bladder and Urothelial Cancer Treatments",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10755",
+          "label": "HER2/EGFR in Cancer Research",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10417",
+          "label": "Lung Cancer Treatments and Mutations",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10696",
+          "label": "Gastric Cancer Management and Outcomes",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10552",
+          "label": "Colorectal Cancer Screening and Detection",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10619",
+          "label": "Esophageal Cancer Research and Treatment",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10952",
+          "label": "PI3K/AKT/mTOR signaling in cancer",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10668",
+          "label": "Endometrial and Cervical Cancer Treatments",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11067",
+          "label": "Colorectal Cancer Treatments and Studies",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11369",
+          "label": "Genetic factors in colorectal cancer",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10885",
+          "label": "Gene expression and cancer classification",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10515",
+          "label": "Cancer-related molecular mechanisms research",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10769",
+          "label": "BRCA gene mutations in cancer",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12103",
+          "label": "Cancer Risks and Factors",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10929",
+          "label": "Wnt/β-catenin signaling in development and cancer",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12465",
+          "label": "Cancer, Lipids, and Metabolism",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11297",
+          "label": "Ferroptosis and cancer prognosis",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11482",
+          "label": "RNA modifications and cancer",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11306",
+          "label": "Nonmelanoma Skin Cancer Studies",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11364",
+          "label": "Cholangiocarcinoma and Gallbladder Cancer Studies",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12334",
+          "label": "Lung Cancer Research Studies",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11885",
+          "label": "MRI in cancer diagnosis",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11845",
+          "label": "Cancer therapeutics and mechanisms",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11752",
+          "label": "Cancer Treatment and Pharmacology",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11914",
+          "label": "PARP inhibition in cancer therapy",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T13544",
+          "label": "Women's cancer prevention and management",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11141",
+          "label": "Childhood Cancer Survivors' Quality of Life",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12172",
+          "label": "Neutropenia and Cancer Infections",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T14078",
+          "label": "Multiple and Secondary Primary Cancers",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12198",
+          "label": "Oral health in cancer treatment",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12820",
+          "label": "Chromatin Remodeling and Cancer",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12387",
+          "label": "Galectins and Cancer Biology",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12379",
+          "label": "Cancer Diagnosis and Treatment",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12626",
+          "label": "Cancer, Stress, Anesthesia, and Immune Response",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T13437",
+          "label": "Mechanisms of cancer metastasis",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11868",
+          "label": "Cancer and Skin Lesions",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12829",
+          "label": "Advanced Breast Cancer Therapies",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T14135",
+          "label": "Cancer and biochemical research",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12996",
+          "label": "Bacterial Cancer Therapy",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T13157",
+          "label": "Cancer-related gene regulation",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12708",
+          "label": "Economic and Financial Impacts of Cancer",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T13779",
+          "label": "Cancer Mechanisms and Therapy",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T13077",
+          "label": "Cancer-related cognitive impairment studies",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10073",
+          "label": "Hepatocellular Carcinoma Treatment and Prognosis",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10231",
+          "label": "Pancreatic and Hepatic Oncology Research",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        }
+      ],
+      "candidate_count": 265,
+      "candidate_retrieval_complete": false
+    },
+    {
+      "id": "mental_health",
+      "label": "Mental health",
+      "icd10": "F00-F99",
+      "search": "\"mental health\" OR psychiatric OR depression",
+      "topic_search": "mental health",
+      "topic_pattern": "mental|psychiatr|depress|schizophren|bipolar|anxiety",
+      "note": "Keywords and topic seeds do not exhaust all mental and behavioural disorders.",
+      "topics": [
+        {
+          "id": "https://openalex.org/T10272",
+          "label": "Mental Health Treatment and Access",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10168",
+          "label": "COVID-19 and Mental Health",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11761",
+          "label": "Resilience and Mental Health",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T10786",
+          "label": "Maternal Mental Health During Pregnancy and Postpartum",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11083",
+          "label": "Cardiac Health and Mental Health",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11388",
+          "label": "Grief, Bereavement, and Mental Health",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11519",
+          "label": "Digital Mental Health Interventions",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12308",
+          "label": "Mental Health and Psychiatry",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T13944",
+          "label": "Psychiatric care and mental health services",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T11639",
+          "label": "Mental Health and Patient Involvement",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12488",
+          "label": "Mental Health via Writing",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T13283",
+          "label": "Mental Health Research Topics",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12844",
+          "label": "Psychology and Mental Health",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12372",
+          "label": "Art Therapy and Mental Health",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12666",
+          "label": "Historical Psychiatry and Medical Practices",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12258",
+          "label": "Perfectionism, Procrastination, Anxiety Studies",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T12980",
+          "label": "Family Caregiving in Mental Illness",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        },
+        {
+          "id": "https://openalex.org/T14476",
+          "label": "Mental Health and Well-being",
+          "rationale": "Topic label matches prespecified domain pattern; provisional",
+          "status": "pending_expert_review"
+        }
+      ],
+      "candidate_count": 90,
+      "candidate_retrieval_complete": true
+    }
+  ]
+}
