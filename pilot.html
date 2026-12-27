@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maternal health pilot | Health Funding Explorer</title>
+<link rel="stylesheet" href="assets/dashboard.css">
+<link rel="stylesheet" href="assets/equity.css">
+<style>
+.panel{margin:18px 0} .hero {flex-wrap:wrap} .hero h1{font-size:clamp(26px,4vw,40px)}
+.panel p{max-width:90ch} .panel img{width:100%;max-width:790px;display:block;margin:20px auto}
+select{padding:7px} .eq-scroll{margin-top:12px} header a{color:white}
+</style>
+</head>
+<body>
+<header><div class="brand">Health Funding Explorer</div><a href="index.html">Demo and local imports</a></header>
+<main>
+<section class="hero"><div><h1>Maternal health funding and linked research</h1>
+<p>OpenAlex pilot • 22–23 December 2026 • Fixed aggregate results</p></div>
+<a href="research/results/pilot.json" download>Download results JSON</a></section>
+<div class="notice real"><b>Preliminary findings from a convenience sample</b>
+<div>These results use 1,000 search matches. They cannot estimate worldwide funding, study locations or research productivity. Demo and import filters do not apply here.</div></div>
+<section class="panel"><h2>How did the search change the sample?</h2>
+<p>Each query on 23 December used its own first 1,000 awards. The combined query applied both conditions before truncation.</p>
+<div id="searchTable"></div>
+<p id="scope"></p>
+<a href="research/results/overlap.csv" download>Download ID overlap counts</a></section>
+<section class="panel"><h2>Original awards and funding metadata</h2>
+<p id="funders"></p><div id="concentration"></div>
+<img src="research/figures/missing.png" alt="Missing geography was concentrated in specific feeds, including all 428 HRSA warehouse records.">
+<a href="research/results/completeness.csv" download>Download field completeness</a></section>
+<section class="panel"><h2>Publication years and access</h2>
+<p id="workNote"></p>
+<label>From <select id="start"></select></label> <label>Through <select id="end"></select></label>
+<p id="period" role="status"></p><div id="annual" class="bars"></div>
+<p>Bars count distinct articles and reviews in observed years. The last year is incomplete. The date range affects only this chart and its totals.</p>
+<a href="research/results/publication_year.csv" download>Download annual counts</a></section>
+<section class="panel"><h2>Do open-access shares vary with award metadata?</h2>
+<div id="availability"></div><p id="influence"></p></section>
+<section class="panel"><h2>Funder and author geography</h2>
+<p id="places"></p><div id="placesTable"></div>
+<p>Countries reflect registry addresses and author institutions. This comparison provides no evidence about the actual study sites or where the money was spent.</p>
+<a href="research/results/author_countries.csv" download>Download overlapping author country counts</a></section>
+<section class="panel"><h2>Review queue</h2><p id="auditNote"></p><div id="auditTable"></div>
+<p><a href="research/REPORT.md">Research report</a> · <a href="research/METHODS.md">Methods</a> · <a href="research/results/manifest.json">Query manifest</a></p></section>
+</main>
+<script src="assets/study-data.js"></script><script src="assets/study-view.js"></script>
+</body></html>

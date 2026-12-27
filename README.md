@@ -1,2 +1,51 @@
-# Health-funding-repository
-Project to streamline and organise health funding data based on data collected by OpenAlex.
+﻿# Health Funding Explorer
+
+**An executed OpenAlex feasibility study of health research funding, coverage and metadata quality.** It asks how disease definitions, missing amounts, grant hierarchies and geographic attribution change the funding landscape visible in open metadata.
+
+[Pilot study](reports/PILOT_STUDY.md) · [Funding landscape](reports/FUNDING_LANDSCAPE.md) · [Metadata audit](reports/METADATA_QUALITY_AUDIT.md) · [Sensitivity](reports/SENSITIVITY_ANALYSIS.md) · [Scale and limits](reports/SCALABILITY_AND_LIMITATIONS.md)
+
+## Executed evidence — December 27, 2026
+
+- **48 population queries** compare primary topics, any selected topic, keywords and topic–keyword intersections across six domains in 2015–2025.
+- Twelve seeded 100-record samples yield **580 unique awards and 505 unique works**. Related lookups resolve **139 funders and 1,254 institutions**. Full records and linked-ID stubs remain distinct.
+- **48 aggregate queries** describe year, funder, topic, geography, work type and conversion metadata. Nineteen category pages are incomplete and explicitly flagged. Twelve additional counts measure work–award link availability.
+- **429 quality observations**, a **30-record investigation queue**, an exploratory **18-award classification screen**, and **15 agreeing field comparisons across three official CORDIS records**. Suspected issues are not presented as verified errors.
+- Immutable response hashes, query manifests, a normalized DuckDB database, 16 Parquet tables, CSV results, four figures in PNG/PDF/SVG and an executable reviewer notebook.
+
+![Award population counts under four definitions](reports/figures/population_definition_counts.png)
+
+## What the findings mean
+
+For tuberculosis, the selected primary topics return **5,425 awards**, any selected topic **7,698**, and keywords **5,988**. Research definition changes the observed population before any monetary calculation. These are exact query counts at their recorded observation times, not complete disease coverage.
+
+Among the 580 sampled awards, 49 recorded children/components are excluded from the conservative monetary summary; 47 remaining awards lack USD amounts. Counts of publications cannot substitute for funding amounts. The first-pass classification review found examples of incidental disease mentions and service grants without an evident research component.
+
+**This is not a global expenditure estimate.** The topic crosswalk is provisional, samples overlap, missingness is source-dependent, and nominal award commitments are not annual disbursements. Funder, recipient, investigator and author-affiliation locations are analyzed separately; implementation locations remain unknown. Human classification and correction adjudication are still required. No 150,000–300,000-record census has been completed.
+
+## Reproduce
+
+Use Python 3.12 and install [requirements.txt](requirements.txt). New raw responses and databases remain local under `data/landscape/`; the released tables and notebook can be reviewed without API access.
+
+```sh
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests
+python study/check_notebooks.py
+# With the saved new raw responses:
+python -m landscape.database
+python -m landscape.analyze
+python -m landscape.external
+python -m landscape.figures
+python -m landscape.validate
+```
+
+[Acquisition and restart instructions](landscape/README.md) · [Query manifest](reports/query_manifest.json) · [Topic crosswalk](reports/topic_crosswalk.json) · [Data dictionary](reports/DATA_DICTIONARY.md) · [Repository audit and plan](reports/REPOSITORY_AUDIT.md)
+
+Collection uses anonymous free access with a conservative usage cap. Larger cursor downloads require a free-only API key or supplied raw files. No monetary charges were incurred. API usage and measured scale projections are recorded in the scalability report; large-volume ingestion remains untested.
+
+## Existing study and proposal relevance
+
+The original **1,000-award maternal-health study and 1,081 linked works** remain preserved and separately reproducible: [frozen study guide](FROZEN_PILOT.md), [report](research/REPORT.md), [offline dashboard](pilot.html). [index.html](index.html) remains a clearly labeled synthetic demonstration and local file viewer. Synthetic fixtures never enter research results.
+
+The [OpenAlex call](https://blog.openalex.org/call-for-proposals-health-research-funding-landscape/) seeks a reusable global funding framework and ongoing metadata-quality collaboration; applications close January 8, 2027. This repository supplies executed feasibility evidence, explicit limitations and a concrete investigation workflow. Applicant eligibility must be established separately.
+
+Independent project, developed with AI assistance. No corrections have been submitted or changes published externally. Original software: [MIT](LICENSE). OpenAlex metadata: CC0; external source material retains its own terms. See [CITATION.cff](CITATION.cff) and [CONTRIBUTING.md](CONTRIBUTING.md).

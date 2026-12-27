@@ -1,0 +1,27 @@
+.env
+*.key
+__pycache__/
+*.pyc
+data/openalex_pilot.json
+data/raw/
+.DS_Store
+
+# Only synthetic fixtures may be shared without review.
+data/*.json
+!data/demo.json
+*.checkpoint.json
+*.checkpoint.json.tmp
+.env.*
+/output/maternal_health/
+/output/pdf/maternal_health.pdf
+/output/maternal_health.zip
+/tmp/pdfs/
+/output/equity/
+*.evidence.json
+/data/**
+!/data/demo.json
+/output/
+/.venv/
+**/.ipynb_checkpoints/
+*.pem
+node_modules/
