@@ -1,0 +1,15 @@
+{
+  "dataset": "frozen-pilot-reanalysis-v2",
+  "new_awards_acquired": 0,
+  "unique_awards": 580,
+  "sample_memberships": 600,
+  "review_unique_awards": 90,
+  "incomplete_groups": 19,
+  "issue_observations": 429,
+  "candidate_observations": 174,
+  "exact_within_funder_identifier_collisions": 0,
+  "eligible_awards": 531,
+  "known_amount_awards": 484,
+  "observed_nominal_usd": "507639041.95",
+  "human_reviews_completed": 0
+}

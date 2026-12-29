@@ -1,0 +1,220 @@
+code,local_income,source_code,source_income,status
+AD,High income,AD,High income,agreement
+AE,High income,AE,High income,agreement
+AF,Low income,AF,Low income,agreement
+AG,High income,AG,High income,agreement
+AL,Upper middle income,AL,Upper middle income,agreement
+AM,Upper middle income,AM,Upper middle income,agreement
+AO,Lower middle income,AO,Lower middle income,agreement
+AR,Upper middle income,AR,Upper middle income,agreement
+AS,High income,AS,High income,agreement
+AT,High income,AT,High income,agreement
+AU,High income,AU,High income,agreement
+AW,High income,AW,High income,agreement
+AZ,Upper middle income,AZ,Upper middle income,agreement
+BA,Upper middle income,BA,Upper middle income,agreement
+BB,High income,BB,High income,agreement
+BD,Lower middle income,BD,Lower middle income,agreement
+BE,High income,BE,High income,agreement
+BF,Low income,BF,Low income,agreement
+BG,High income,BG,High income,agreement
+BH,High income,BH,High income,agreement
+BI,Low income,BI,Low income,agreement
+BJ,Lower middle income,BJ,Lower middle income,agreement
+BM,High income,BM,High income,agreement
+BN,High income,BN,High income,agreement
+BO,Lower middle income,BO,Lower middle income,agreement
+BR,Upper middle income,BR,Upper middle income,agreement
+BS,High income,BS,High income,agreement
+BT,Lower middle income,BT,Lower middle income,agreement
+BW,Upper middle income,BW,Upper middle income,agreement
+BY,Upper middle income,BY,Upper middle income,agreement
+BZ,Upper middle income,BZ,Upper middle income,agreement
+CA,High income,CA,High income,agreement
+CD,Low income,CD,Low income,agreement
+CF,Low income,CF,Low income,agreement
+CG,Lower middle income,CG,Lower middle income,agreement
+CH,High income,CH,High income,agreement
+CI,Lower middle income,CI,Lower middle income,agreement
+CL,High income,CL,High income,agreement
+CM,Lower middle income,CM,Lower middle income,agreement
+CN,Upper middle income,CN,Upper middle income,agreement
+CO,Upper middle income,CO,Upper middle income,agreement
+CR,High income,CR,High income,agreement
+CU,Upper middle income,CU,Upper middle income,agreement
+CV,Upper middle income,CV,Upper middle income,agreement
+CW,High income,CW,High income,agreement
+CY,High income,CY,High income,agreement
+CZ,High income,CZ,High income,agreement
+DE,High income,DE,High income,agreement
+DJ,Lower middle income,DJ,Lower middle income,agreement
+DK,High income,DK,High income,agreement
+DM,Upper middle income,DM,Upper middle income,agreement
+DO,Upper middle income,DO,Upper middle income,agreement
+DZ,Upper middle income,DZ,Upper middle income,agreement
+EC,Upper middle income,EC,Upper middle income,agreement
+EE,High income,EE,High income,agreement
+EG,Lower middle income,EG,Lower middle income,agreement
+ER,Low income,ER,Low income,agreement
+ES,High income,ES,High income,agreement
+ET,Low income,ET,Low income,agreement
+FI,High income,FI,High income,agreement
+FJ,Upper middle income,FJ,Upper middle income,agreement
+FM,Upper middle income,FM,Upper middle income,agreement
+FO,High income,FO,High income,agreement
+FR,High income,FR,High income,agreement
+GA,Upper middle income,GA,Upper middle income,agreement
+GB,High income,GB,High income,agreement
+GD,Upper middle income,GD,Upper middle income,agreement
+GE,Upper middle income,GE,Upper middle income,agreement
+GG,High income,JG,High income,agreement
+GH,Lower middle income,GH,Lower middle income,agreement
+GI,High income,GI,High income,agreement
+GL,High income,GL,High income,agreement
+GM,Low income,GM,Low income,agreement
+GN,Lower middle income,GN,Lower middle income,agreement
+GQ,Upper middle income,GQ,Upper middle income,agreement
+GR,High income,GR,High income,agreement
+GT,Upper middle income,GT,Upper middle income,agreement
+GU,High income,GU,High income,agreement
+GW,Low income,GW,Low income,agreement
+GY,High income,GY,High income,agreement
+HK,High income,HK,High income,agreement
+HN,Lower middle income,HN,Lower middle income,agreement
+HR,High income,HR,High income,agreement
+HT,Lower middle income,HT,Lower middle income,agreement
+HU,High income,HU,High income,agreement
+ID,Upper middle income,ID,Upper middle income,agreement
+IE,High income,IE,High income,agreement
+IL,High income,IL,High income,agreement
+IM,High income,IM,High income,agreement
+IN,Lower middle income,IN,Lower middle income,agreement
+IQ,Upper middle income,IQ,Upper middle income,agreement
+IR,Upper middle income,IR,Upper middle income,agreement
+IS,High income,IS,High income,agreement
+IT,High income,IT,High income,agreement
+JE,High income,JG,High income,agreement
+JM,Upper middle income,JM,Upper middle income,agreement
+JO,Upper middle income,JO,Upper middle income,agreement
+JP,High income,JP,High income,agreement
+KE,Lower middle income,KE,Lower middle income,agreement
+KG,Lower middle income,KG,Lower middle income,agreement
+KH,Lower middle income,KH,Lower middle income,agreement
+KI,Lower middle income,KI,Lower middle income,agreement
+KM,Lower middle income,KM,Lower middle income,agreement
+KN,High income,KN,High income,agreement
+KP,Low income,KP,Low income,agreement
+KR,High income,KR,High income,agreement
+KW,High income,KW,High income,agreement
+KY,High income,KY,High income,agreement
+KZ,Upper middle income,KZ,Upper middle income,agreement
+LA,Lower middle income,LA,Lower middle income,agreement
+LB,Lower middle income,LB,Lower middle income,agreement
+LC,Upper middle income,LC,Upper middle income,agreement
+LI,High income,LI,High income,agreement
+LK,Upper middle income,LK,Upper middle income,agreement
+LR,Low income,LR,Low income,agreement
+LS,Lower middle income,LS,Lower middle income,agreement
+LT,High income,LT,High income,agreement
+LU,High income,LU,High income,agreement
+LV,High income,LV,High income,agreement
+LY,Upper middle income,LY,Upper middle income,agreement
+MA,Lower middle income,MA,Lower middle income,agreement
+MC,High income,MC,High income,agreement
+MD,Upper middle income,MD,Upper middle income,agreement
+ME,Upper middle income,ME,Upper middle income,agreement
+MF,High income,MF,High income,agreement
+MG,Low income,MG,Low income,agreement
+MH,Upper middle income,MH,Upper middle income,agreement
+MK,Upper middle income,MK,Upper middle income,agreement
+ML,Low income,ML,Low income,agreement
+MM,Lower middle income,MM,Lower middle income,agreement
+MN,Upper middle income,MN,Upper middle income,agreement
+MO,High income,MO,High income,agreement
+MP,High income,MP,High income,agreement
+MR,Lower middle income,MR,Lower middle income,agreement
+MT,High income,MT,High income,agreement
+MU,Upper middle income,MU,Upper middle income,agreement
+MV,Upper middle income,MV,Upper middle income,agreement
+MW,Low income,MW,Low income,agreement
+MX,Upper middle income,MX,Upper middle income,agreement
+MY,Upper middle income,MY,Upper middle income,agreement
+MZ,Low income,MZ,Low income,agreement
+NA,Lower middle income,NA,Lower middle income,agreement
+NC,High income,NC,High income,agreement
+NE,Low income,NE,Low income,agreement
+NG,Lower middle income,NG,Lower middle income,agreement
+NI,Lower middle income,NI,Lower middle income,agreement
+NL,High income,NL,High income,agreement
+NO,High income,NO,High income,agreement
+NP,Lower middle income,NP,Lower middle income,agreement
+NR,High income,NR,High income,agreement
+NZ,High income,NZ,High income,agreement
+OM,High income,OM,High income,agreement
+PA,High income,PA,High income,agreement
+PE,Upper middle income,PE,Upper middle income,agreement
+PF,High income,PF,High income,agreement
+PG,Lower middle income,PG,Lower middle income,agreement
+PH,Upper middle income,PH,Upper middle income,agreement
+PK,Lower middle income,PK,Lower middle income,agreement
+PL,High income,PL,High income,agreement
+PR,High income,PR,High income,agreement
+PS,Lower middle income,PS,Lower middle income,agreement
+PT,High income,PT,High income,agreement
+PW,High income,PW,High income,agreement
+PY,Upper middle income,PY,Upper middle income,agreement
+QA,High income,QA,High income,agreement
+RO,High income,RO,High income,agreement
+RS,Upper middle income,RS,Upper middle income,agreement
+RU,High income,RU,High income,agreement
+RW,Low income,RW,Low income,agreement
+SA,High income,SA,High income,agreement
+SB,Lower middle income,SB,Lower middle income,agreement
+SC,High income,SC,High income,agreement
+SD,Low income,SD,Low income,agreement
+SE,High income,SE,High income,agreement
+SG,High income,SG,High income,agreement
+SI,High income,SI,High income,agreement
+SK,High income,SK,High income,agreement
+SL,Low income,SL,Low income,agreement
+SM,High income,SM,High income,agreement
+SN,Lower middle income,SN,Lower middle income,agreement
+SO,Low income,SO,Low income,agreement
+SR,Upper middle income,SR,Upper middle income,agreement
+SS,Low income,SS,Low income,agreement
+ST,Lower middle income,ST,Lower middle income,agreement
+SV,Upper middle income,SV,Upper middle income,agreement
+SX,High income,SX,High income,agreement
+SY,Low income,SY,Low income,agreement
+SZ,Lower middle income,SZ,Lower middle income,agreement
+TC,High income,TC,High income,agreement
+TD,Low income,TD,Low income,agreement
+TG,Lower middle income,TG,Lower middle income,agreement
+TH,Upper middle income,TH,Upper middle income,agreement
+TJ,Lower middle income,TJ,Lower middle income,agreement
+TL,Lower middle income,TL,Lower middle income,agreement
+TM,Upper middle income,TM,Upper middle income,agreement
+TN,Lower middle income,TN,Lower middle income,agreement
+TO,Upper middle income,TO,Upper middle income,agreement
+TR,Upper middle income,TR,Upper middle income,agreement
+TT,High income,TT,High income,agreement
+TV,Upper middle income,TV,Upper middle income,agreement
+TW,High income,TW,,not_in_api_reference
+TZ,Lower middle income,TZ,Lower middle income,agreement
+UA,Upper middle income,UA,Upper middle income,agreement
+UG,Low income,UG,Low income,agreement
+US,High income,US,High income,agreement
+UY,High income,UY,High income,agreement
+UZ,Lower middle income,UZ,Lower middle income,agreement
+VC,Upper middle income,VC,Upper middle income,agreement
+VE,Lower middle income,VE,Lower middle income,agreement
+VG,High income,VG,High income,agreement
+VI,High income,VI,High income,agreement
+VN,Upper middle income,VN,Upper middle income,agreement
+VU,Lower middle income,VU,Lower middle income,agreement
+WS,Upper middle income,WS,Upper middle income,agreement
+XK,Upper middle income,XK,Upper middle income,agreement
+YE,Low income,YE,Low income,agreement
+ZA,Upper middle income,ZA,Upper middle income,agreement
+ZM,Lower middle income,ZM,Lower middle income,agreement
+ZW,Lower middle income,ZW,Lower middle income,agreement

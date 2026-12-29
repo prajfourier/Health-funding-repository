@@ -1,0 +1,16 @@
+domain_a,domain_b,shared_unique_awards,union_unique_awards
+maternal_newborn,hiv,2,198
+maternal_newborn,tuberculosis,0,200
+maternal_newborn,malaria,0,200
+maternal_newborn,cancer,0,200
+maternal_newborn,mental_health,3,197
+hiv,tuberculosis,5,195
+hiv,malaria,1,199
+hiv,cancer,2,198
+hiv,mental_health,5,195
+tuberculosis,malaria,1,199
+tuberculosis,cancer,0,200
+tuberculosis,mental_health,1,199
+malaria,cancer,0,200
+malaria,mental_health,0,200
+cancer,mental_health,2,198

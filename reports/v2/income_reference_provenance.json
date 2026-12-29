@@ -1,0 +1,13 @@
+{
+  "source": "https://api.worldbank.org/v2/country?format=json&per_page=400",
+  "accessed": "2026-12-29",
+  "raw_sha256": "c9acf3932785191a649cbc04c3056af4cf64a236e5c3b49d49be25ddb0440bce",
+  "classification": "FY2027 fixed snapshot; current API comparison, not historical validation",
+  "local_codes": 219,
+  "agreements": 218,
+  "unmatched": [
+    "TW"
+  ],
+  "discrepancies": 0,
+  "special_mapping": "GG and JE compared with World Bank Channel Islands JG; TW checked separately against the country/lending groups page."
+}

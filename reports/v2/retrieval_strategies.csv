@@ -1,0 +1,13 @@
+entity,domain,topic,keyword,intersection,union_cross_query_estimate,bounds_valid,observation_start,observation_end,status
+awards,maternal_newborn,9250,21391,4962,25679,True,2026-12-27T11:34:23.483918+00:00,2026-12-27T11:34:29.675066+00:00,not_simultaneous_union_census
+awards,hiv,27931,29339,20327,36943,True,2026-12-27T11:34:39.684107+00:00,2026-12-27T11:34:45.841818+00:00,not_simultaneous_union_census
+awards,tuberculosis,7698,5988,4550,9136,True,2026-12-27T11:34:55.659091+00:00,2026-12-27T11:35:00.810702+00:00,not_simultaneous_union_census
+awards,malaria,5033,5489,3836,6686,True,2026-12-27T11:35:09.762204+00:00,2026-12-27T11:35:14.621254+00:00,not_simultaneous_union_census
+awards,cancer,151942,128241,78846,201337,True,2026-12-27T11:35:24.547252+00:00,2026-12-27T11:35:30.275231+00:00,not_simultaneous_union_census
+awards,mental_health,36191,43687,12895,66983,True,2026-12-27T11:35:41.874948+00:00,2026-12-27T11:35:47.996307+00:00,not_simultaneous_union_census
+works,maternal_newborn,406759,2393887,239767,2560879,True,2026-12-27T11:34:31.797463+00:00,2026-12-27T11:34:37.914905+00:00,not_simultaneous_union_census
+works,hiv,349717,2384979,251844,2482852,True,2026-12-27T11:34:47.612692+00:00,2026-12-27T11:34:53.402379+00:00,not_simultaneous_union_census
+works,tuberculosis,226231,677427,156103,747555,True,2026-12-27T11:35:02.629375+00:00,2026-12-27T11:35:08.012668+00:00,not_simultaneous_union_census
+works,malaria,91967,428062,71484,448545,True,2026-12-27T11:35:16.805871+00:00,2026-12-27T11:35:22.587622+00:00,not_simultaneous_union_census
+works,cancer,4195649,7079068,2526136,8748581,True,2026-12-27T11:35:33.455006+00:00,2026-12-27T11:35:40.145247+00:00,not_simultaneous_union_census
+works,mental_health,1269470,4384916,618226,5036160,True,2026-12-27T11:35:49.937924+00:00,2026-12-27T11:35:56.630497+00:00,not_simultaneous_union_census

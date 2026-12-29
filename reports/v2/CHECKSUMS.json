@@ -1,0 +1,12 @@
+{
+  "aggregate_audit.csv": "2cb0f4d8a4d00d1dd7b3506eb68fca16853c47357096061f546147f7f5d3be3e",
+  "annual_amounts.csv": "cf738372f47c9e4b5b78eaab0f467bc062b36e8ac6526b0ac9f05c5bfd417bdb",
+  "cohorts.csv": "4e095030f8b028d4cbc1c7b4d5bd0b03c202c5349cd9da75c6cf1afc96e74c6f",
+  "domain_overlap.csv": "67d7c483cf844fe7a71209e2b50bb56f997018cedf831cdf0148997f609118e6",
+  "funder_amounts.csv": "3e6e9614cc5cae16c38fd7e67f8810f0c40a6a3783c19de113a0384d5112bac9",
+  "income_mapping_validation.csv": "5992ab3bfd1f6355e56372cfcec338d3da7dacb63f82feb20583484289ff577e",
+  "recipient_country_amounts.csv": "c850ad8d4faa3dbdd78eb89ca84b693495675c76ffda68bcc21544fe6a67e5ad",
+  "recipient_income_amounts.csv": "0eb0392d0efa551b399929262d3f4af0a9e2bac0cc39e790f7954e24877170de",
+  "retrieval_strategies.csv": "5f4c6cbe24573e072675bb113ae3a66f759e1b29d37272858339ff7836f095e3",
+  "review_sampling.csv": "f39ea0272ae6bd153c8101f5f5d41478f7b0db993470aa332e248ba34f63eabd"
+}

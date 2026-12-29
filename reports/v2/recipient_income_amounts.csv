@@ -1,0 +1,6 @@
+income_group,n,excluded_children,known_usd,missing_usd,observed_nominal_usd,negative_values,research_true,fractional_awards,fractional_eligible,fractional_known,fractional_nominal_usd,denominator,classification
+High income,447,37,379,31,371760177.15,0,411,446.5,409.5,378.5,371310177.15,580,FY2027 fixed; not historical
+Low income,4,2,2,0,5160234.85,0,2,4.0,2.0,2.0,5160234.85,580,FY2027 fixed; not historical
+Lower middle income,11,1,9,1,4514075.45,0,11,10.5,9.5,8.5,4064075.45,580,FY2027 fixed; not historical
+Unknown,99,6,92,1,124507841.94,0,57,99.0,93.0,92.0,124507841.94,580,FY2027 fixed; not historical
+Upper middle income,20,3,3,14,2596712.56,0,18,20.0,17.0,3.0,2596712.56,580,FY2027 fixed; not historical
