@@ -1,6 +1,7 @@
 # Frozen-pilot reanalysis, version 2
 
-This extension uses the real December 27 snapshot. It acquired no new OpenAlex awards and preserves previous results. Run `python -m landscape.strengthen` with the frozen inputs to rebuild these tables and the private review artifacts. Run `python scripts/reproduce_brief.py` from a fresh clone to recalculate principal aggregate findings without credentials.
+Run `python -m landscape.strengthen` with the frozen inputs to rebuild these tables and the private review artifacts. 
+Run `python scripts/reproduce_brief.py` from a fresh clone to recalculate principal aggregate findings without credentials.
 
 ## Outputs and denominators
 
@@ -17,13 +18,12 @@ This extension uses the real December 27 snapshot. It acquired no new OpenAlex a
 
 ## Interpretation
 
-Recorded eligible sample amounts range from USD 63.28 million in mental health to USD 122.47 million in tuberculosis. These equal-size samples and differing missingness do not establish disease funding priorities or population totals. Complete-case monetary rankings can be biased in either direction; without information about missing amounts, neither a corrected total nor a finite upper bound is supported. Report availability alongside every amount, and retain funder/country stratification.
+Recorded eligible sample amounts range from USD 63.28 million in mental health to USD 122.47 million in tuberculosis. These equal-size samples and differing missingness do not establish disease funding priorities or population totals. Complete-case monetary rankings can be biased in either direction; without information about missing amounts, neither a corrected total nor a finite upper bound is supported. 
 
-The World Bank mapping is a fixed FY2027 analytical grouping applied retrospectively to all award years. Current API agreement is not evidence of historically correct income status. Channel Islands API code JG maps explicitly to GG/JE; Taiwan is checked against the [official country/lending table](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups). Historical sensitivity remains proposed work.
+The World Bank mapping is a fixed FY2027 analytical grouping applied retrospectively to all award years. Current API agreement is not evidence of historically correct income status. Channel Islands API code JG maps explicitly to GG/JE; Taiwan is checked against the [official country/lending table](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519-world-bank-country-and-lending-groups). 
 
 Recipient-institution countries yield 446.5 high-income, 20 upper-middle-income, 10.5 lower-middle-income, 4 low-income and 99 unknown fractional awards, summing to 580. The corresponding recorded fractional nominal amounts are USD 371.31m, 2.60m, 4.06m, 5.16m and 124.51m. Small counts and source-dependent missingness prohibit population inference. Funder, investigator, recipient and author locations remain separate in the original [geography table](../tables/equity_country.csv); implementation geography remains unknown.
 
-Nepal illustrates the distinction: the work sample includes one Nepal-affiliated work out of 505, but the award sample has no recorded Nepal recipient-institution country. Zero observed in this sample is not zero funding, and author affiliation is not a study-site indicator. A Nepal research team could use the workflow to identify missing recipient links and design a country-specific registry comparison; that follow-up has not been completed.
 
 ## Deposit and release status
 
