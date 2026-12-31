@@ -1,0 +1,79 @@
+{
+  "started_utc": "2026-12-31T14:31:43.424528+00:00",
+  "ended_utc": "2026-12-31T14:32:37.210579+00:00",
+  "stages": [
+    {
+      "stage": "audit",
+      "status": "passed",
+      "utc": "2026-12-31T14:31:58.486153+00:00"
+    },
+    {
+      "stage": "analysis",
+      "status": "passed",
+      "utc": "2026-12-31T14:31:59.176605+00:00"
+    },
+    {
+      "stage": "missingness",
+      "status": "passed",
+      "utc": "2026-12-31T14:32:09.669773+00:00"
+    },
+    {
+      "stage": "topic_supplement",
+      "status": "passed",
+      "utc": "2026-12-31T14:32:09.791443+00:00"
+    },
+    {
+      "stage": "review",
+      "status": "passed",
+      "utc": "2026-12-31T14:32:09.947049+00:00"
+    },
+    {
+      "stage": "model_pipeline",
+      "status": "passed",
+      "utc": "2026-12-31T14:32:12.398702+00:00"
+    },
+    {
+      "stage": "geography",
+      "status": "passed",
+      "utc": "2026-12-31T14:32:22.727369+00:00"
+    },
+    {
+      "stage": "burden",
+      "status": "passed",
+      "utc": "2026-12-31T14:32:22.737134+00:00"
+    },
+    {
+      "stage": "independent_check",
+      "status": "passed",
+      "utc": "2026-12-31T14:32:22.997232+00:00"
+    },
+    {
+      "stage": "report",
+      "status": "passed",
+      "utc": "2026-12-31T14:32:23.496491+00:00"
+    },
+    {
+      "stage": "figures",
+      "status": "passed",
+      "utc": "2026-12-31T14:32:36.467087+00:00"
+    }
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.6.0",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.0",
+    "openpyxl": "3.1.5",
+    "pycountry": "26.2.16",
+    "nbformat": "5.10.4",
+    "nbclient": "0.11.0",
+    "jsonschema": "4.26.0"
+  },
+  "frozen_files_preserved": 742,
+  "runner_network_requests": 0,
+  "runner_model_calls": 0,
+  "separate_prior_acquisition_manifest": "new_acquisition/topic_probe/execution.json",
+  "paid_api_charges_usd": 0
+}

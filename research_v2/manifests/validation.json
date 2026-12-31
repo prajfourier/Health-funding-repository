@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-31T14:38:47.166267+00:00",
+  "tests": [
+    {
+      "suite": "v2",
+      "n": 33,
+      "exit_code": 0
+    },
+    {
+      "suite": "existing",
+      "n": 36,
+      "exit_code": 0
+    }
+  ],
+  "claim_count": 96,
+  "notebook": "executed_no_errors",
+  "original_files_unchanged": 742,
+  "figures": 7,
+  "formats_per_figure": 3,
+  "workbook_text_roundtrip": true,
+  "status": "passed",
+  "limits": "Automated independent implementations and rendered previews do not replace independent human adjudication or native Excel review."
+}

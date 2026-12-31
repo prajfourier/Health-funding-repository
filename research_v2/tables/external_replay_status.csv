@@ -1,0 +1,7 @@
+status,n
+candidate_date_discrepancy,1
+candidate_enrichment_scope_mismatch,2
+normalization_difference_not_error,2
+source_agreement,21
+source_inaccessible,2
+unresolved_source_omission,1

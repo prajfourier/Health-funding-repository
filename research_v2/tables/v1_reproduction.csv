@@ -1,0 +1,17 @@
+table,equal,comparison
+completeness.csv,True,parsed_cells
+count_overlap_proxies.csv,True,parsed_cells
+definition_counts.csv,True,parsed_cells
+domain_sample_overlap.csv,True,parsed_cells
+exact_membership_cells.csv,True,parsed_cells
+exact_sample_overlap.csv,True,parsed_cells
+external_evidence_status.csv,True,parsed_cells
+geographic_sensitivity.csv,True,parsed_cells
+identification_flow.csv,True,parsed_cells
+inclusion_sensitivity.csv,True,parsed_cells
+input_lineage.csv,True,parsed_cells_except_input_path
+missing_amount_scenarios.csv,True,parsed_cells
+review_strata.csv,True,parsed_cells
+snapshot_consistency.csv,True,parsed_cells
+strategy_money.csv,True,parsed_cells
+stratified_money.csv,True,parsed_cells

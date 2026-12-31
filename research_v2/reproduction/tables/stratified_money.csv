@@ -1,0 +1,242 @@
+dimension,group,label,sample_n,excluded_child_n,n,known_amount_n,missing_amount_n,known_amount_fraction,observed_sum_usd,known_mean_usd,known_median_usd,negative_amount_n,zero_amount_n
+overall,deduplicated_union,deduplicated_union,580,49,531,484,47,0.911487758945386,507639041.95,1048840.995764462809917355372,320797.5,0,10
+domain,maternal_newborn,maternal_newborn,100,5,95,88,7,0.9263157894736842,105109237.70,1194423.155681818181818181818,230582.09,0,1
+domain,hiv,hiv,100,21,79,75,4,0.9493670886075949,66136625.06,881821.6674666666666666666667,359937.0,0,1
+domain,tuberculosis,tuberculosis,100,10,90,84,6,0.9333333333333333,122470050.61,1457976.792976190476190476190,413187.5,0,2
+domain,malaria,malaria,100,5,95,89,6,0.9368421052631579,97983896.86,1100942.661348314606741573034,420974.0,0,2
+domain,cancer,cancer,100,9,91,79,12,0.8681318681318682,74830618.25,947223.0158227848101265822785,277173.39,0,1
+domain,mental_health,mental_health,100,0,100,86,14,0.86,63279968.64,735813.5888372093023255813953,98447.595,0,3
+funder,https://openalex.org/F2461203286,National Science and Technology Council,20,0,20,20,0,1.0,1224272.57,61213.6285,42949.74,0,0
+funder,https://openalex.org/F4320306076,National Science Foundation,12,0,12,12,0,1.0,6992461.0,582705.0833333333333333333333,207025.0,0,0
+funder,https://openalex.org/F4320306078,U.S. Department of Defense,6,0,6,6,0,1.0,14243376.57,2373896.095,592210.285,0,0
+funder,https://openalex.org/F4320306089,American Diabetes Association,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320306095,American Cancer Society,5,0,5,5,0,1.0,3498000.0,699600.0,792000.0,0,0
+funder,https://openalex.org/F4320306100,National Endowment for the Humanities,1,0,1,1,0,1.0,6000.0,6000.0,6000.0,0,0
+funder,https://openalex.org/F4320306115,United States Agency for International Development,3,0,3,3,0,1.0,10847667.0,3615889.0,2580000.0,0,0
+funder,https://openalex.org/F4320306122,Institute of Museum and Library Services,1,0,1,1,0,1.0,50000.0,50000.0,50000.0,0,0
+funder,https://openalex.org/F4320306127,U.S. Department of Veterans Affairs,10,0,10,0,10,0.0,,,,0,0
+funder,https://openalex.org/F4320306137,Bill and Melinda Gates Foundation,21,0,21,21,0,1.0,37266556.0,1774597.904761904761904761905,943134.0,0,0
+funder,https://openalex.org/F4320306139,Robert Wood Johnson Foundation,1,0,1,1,0,1.0,420000.0,420000.0,420000.0,0,0
+funder,https://openalex.org/F4320306230,American Heart Association,4,0,4,4,0,1.0,468604.0,117151.0,91958.0,0,0
+funder,https://openalex.org/F4320306239,Conquer Cancer Foundation,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320306260,Breast Cancer Research Foundation,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320306590,Rita Allen Foundation,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320307873,William and Flora Hewlett Foundation,1,0,1,1,0,1.0,600000.0,600000.0,600000.0,0,0
+funder,https://openalex.org/F4320308269,Alexander von Humboldt-Stiftung,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320308380,Yale University,3,3,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320308668,University of Southern California,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320308927,Patient-Centered Outcomes Research Institute,1,0,1,1,0,1.0,48100.0,48100.0,48100.0,0,0
+funder,https://openalex.org/F4320308987,American Parkinson Disease Association,1,0,1,1,0,1.0,50000.0,50000.0,50000.0,0,0
+funder,https://openalex.org/F4320309070,Brown University,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320309133,Duke University,2,2,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320309370,University of Pennsylvania,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320309412,Lung Cancer Research Foundation,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320309468,Memorial Sloan-Kettering Cancer Center,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320309475,Northwestern University,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320309565,Boston University,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320309622,Harvard University,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320309626,University of Chicago,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320309636,University of Minnesota,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320309764,Fundación BBVA,1,0,1,1,0,1.0,217740.0,217740.0,217740.0,0,0
+funder,https://openalex.org/F4320310094,University of Washington,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320310129,Baylor College of Medicine,2,2,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320310169,University of Texas Southwestern Medical Center,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320310174,University of Pittsburgh,2,2,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320310334,RTI International,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320310585,University of Arkansas for Medical Sciences,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320310810,Research Manitoba,1,0,1,1,0,1.0,9419.31,9419.31,9419.31,0,0
+funder,https://openalex.org/F4320311904,Wellcome Trust,11,0,11,11,0,1.0,7599414.32,690855.8472727272727272727273,357703.84,0,2
+funder,https://openalex.org/F4320312041,Health Research Board,1,0,1,1,0,1.0,110039.17,110039.17,110039.17,0,0
+funder,https://openalex.org/F4320312116,Seattle Children’s Hospital,3,3,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320312240,American University,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320312581,"Rutgers, The State University of New Jersey",2,2,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320313345,Maudsley Charity,1,0,1,1,0,1.0,90683.21,90683.21,90683.21,0,0
+funder,https://openalex.org/F4320314607,Government of Ontario,2,0,2,2,0,1.0,267707.21,133853.605,133853.605,0,0
+funder,https://openalex.org/F4320314718,Garfield Weston Foundation,1,0,1,1,0,1.0,13584.54,13584.54,13584.54,0,0
+funder,https://openalex.org/F4320315977,Barts Charity,1,0,1,1,0,1.0,292530.18,292530.18,292530.18,0,0
+funder,https://openalex.org/F4320319949,International Development Research Centre,1,0,1,1,0,1.0,317861.46,317861.46,317861.46,0,0
+funder,https://openalex.org/F4320319985,Cancer Research UK,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320319990,National Institute for Health and Care Research,5,0,5,5,0,1.0,2886727.25,577345.45,561413.89,0,1
+funder,https://openalex.org/F4320319994,Department of Health and Social Care,2,0,2,1,1,0.5,3667683.25,3667683.25,3667683.25,0,0
+funder,https://openalex.org/F4320320000,Sir Jules Thorn Charitable Trust,1,0,1,1,0,1.0,1370.77,1370.77,1370.77,0,0
+funder,https://openalex.org/F4320320176,Chief Scientist Office,1,0,1,1,0,1.0,30472.97,30472.97,30472.97,0,0
+funder,https://openalex.org/F4320320265,Health Foundation,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320320300,European Commission,6,0,6,6,0,1.0,10496534.53,1749422.421666666666666666667,1229883.88,0,0
+funder,https://openalex.org/F4320320338,Human Frontier Science Program,1,0,1,1,0,1.0,900000.0,900000.0,900000.0,0,0
+funder,https://openalex.org/F4320320438,National Breast Cancer Foundation,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320320720,Indian Council of Medical Research,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320320879,Deutsche Forschungsgemeinschaft,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320320882,Volkswagen Foundation,1,0,1,1,0,1.0,142097.45,142097.45,142097.45,0,0
+funder,https://openalex.org/F4320320883,Agence Nationale de la Recherche,4,0,4,4,0,1.0,1011575.76,252893.94,225319.975,0,0
+funder,https://openalex.org/F4320320924,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,6,0,6,6,0,1.0,1999294.07,333215.6783333333333333333333,88363.29,0,0
+funder,https://openalex.org/F4320320940,Stiftelsen för Strategisk Forskning,1,0,1,1,0,1.0,301911.08,301911.08,301911.08,0,0
+funder,https://openalex.org/F4320320997,Fundação de Amparo à Pesquisa do Estado de São Paulo,12,0,12,0,12,0.0,,,,0,0
+funder,https://openalex.org/F4320321007,ZonMw,2,0,2,0,2,0.0,,,,0,0
+funder,https://openalex.org/F4320321056,Irish Research Council,2,0,2,0,2,0.0,,,,0,0
+funder,https://openalex.org/F4320321181,Austrian Science Fund,3,0,3,3,0,1.0,1293377.42,431125.8066666666666666666667,424578.37,0,0
+funder,https://openalex.org/F4320321454,Belgian Federal Science Policy Office,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320321592,"Research Grants Council, University Grants Committee",2,0,2,2,0,1.0,313822.17,156911.085,156911.085,0,0
+funder,https://openalex.org/F4320321730,Fonds Wetenschappelijk Onderzoek,4,0,4,0,4,0.0,,,,0,0
+funder,https://openalex.org/F4320321800,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,1,0,1,1,0,1.0,27176.45,27176.45,27176.45,0,0
+funder,https://openalex.org/F4320321873,"Ministero dell’Istruzione, dell’Università e della Ricerca",1,0,1,1,0,1.0,214135.99,214135.99,214135.99,0,0
+funder,https://openalex.org/F4320322252,Israel Science Foundation,1,0,1,1,0,1.0,32378.02,32378.02,32378.02,0,0
+funder,https://openalex.org/F4320322511,Narodowe Centrum Nauki,5,0,5,5,0,1.0,1700243.77,340048.754,274920.16,0,0
+funder,https://openalex.org/F4320322581,Vetenskapsrådet,5,0,5,5,0,1.0,1425319.27,285063.854,230164.18,0,0
+funder,https://openalex.org/F4320322626,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,1,0,1,0,1,0.0,,,,0,0
+funder,https://openalex.org/F4320322928,Danmarks Frie Forskningsfond,2,0,2,2,0,1.0,976152.46,488076.23,488076.23,0,0
+funder,https://openalex.org/F4320323299,Norges Forskningsråd,4,0,4,4,0,1.0,2595600.52,648900.13,683979.735,0,0
+funder,https://openalex.org/F4320323807,Institut National Du Cancer,1,0,1,1,0,1.0,487460.87,487460.87,487460.87,0,0
+funder,https://openalex.org/F4320324004,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",1,0,1,1,0,1.0,397253.08,397253.08,397253.08,0,0
+funder,https://openalex.org/F4320324424,TrygFonden,1,0,1,1,0,1.0,651691.04,651691.04,651691.04,0,0
+funder,https://openalex.org/F4320325580,The Wellcome Trust DBT India Alliance,2,0,2,2,0,1.0,801892.64,400946.32,400946.32,0,0
+funder,https://openalex.org/F4320327239,Templeton World Charity Foundation,1,0,1,1,0,1.0,999977.0,999977.0,999977.0,0,0
+funder,https://openalex.org/F4320327336,Vlaamse regering,2,0,2,0,2,0.0,,,,0,0
+funder,https://openalex.org/F4320331165,Fonds de recherche du Québec,2,0,2,2,0,1.0,70761.96,35380.98,35380.98,0,0
+funder,https://openalex.org/F4320332161,National Institutes of Health,20,0,20,20,0,1.0,15281098.0,764054.9,410912.0,0,0
+funder,https://openalex.org/F4320332162,Centers for Disease Control and Prevention,17,0,17,17,0,1.0,26690958.82,1570056.401176470588235294118,380354.0,0,0
+funder,https://openalex.org/F4320332163,U.S. Food and Drug Administration,1,0,1,1,0,1.0,50000.0,50000.0,50000.0,0,0
+funder,https://openalex.org/F4320332175,Health Resources and Services Administration,14,0,14,14,0,1.0,40970573.0,2926469.5,1245178.0,0,0
+funder,https://openalex.org/F4320332177,Agency for Healthcare Research and Quality,2,0,2,2,0,1.0,473118.0,236559.0,236559.0,0,0
+funder,https://openalex.org/F4320332513,Weill Cornell Medical College,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320332521,University of Texas MD Anderson Cancer Center,1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320332603,"University of California, San Diego",1,1,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320332622,"University of California, San Francisco",2,2,0,0,0,,,,,0,0
+funder,https://openalex.org/F4320333677,"Office of the President, University of California",1,0,1,1,0,1.0,193906.0,193906.0,193906.0,0,0
+funder,https://openalex.org/F4320334506,Canadian Institutes of Health Research,26,0,26,26,0,1.0,13140013.70,505385.1423076923076923076923,78127.06,0,0
+funder,https://openalex.org/F4320334576,Canadian Cancer Society Research Institute,1,0,1,1,0,1.0,139001.87,139001.87,139001.87,0,0
+funder,https://openalex.org/F4320334593,Natural Sciences and Engineering Research Council of Canada,2,0,2,2,0,1.0,140077.59,70038.795,70038.795,0,0
+funder,https://openalex.org/F4320334609,Arts and Humanities Research Council,2,0,2,2,0,1.0,102282.19,51141.095,51141.095,0,1
+funder,https://openalex.org/F4320334617,Social Sciences and Humanities Research Council of Canada,5,0,5,5,0,1.0,367009.64,73401.928,53896.26,0,0
+funder,https://openalex.org/F4320334626,Medical Research Council,14,0,14,14,0,1.0,14318410.84,1022743.631428571428571428571,718324.055,0,2
+funder,https://openalex.org/F4320334627,Engineering and Physical Sciences Research Council,1,0,1,1,0,1.0,277173.39,277173.39,277173.39,0,0
+funder,https://openalex.org/F4320334629,Biotechnology and Biological Sciences Research Council,10,0,10,10,0,1.0,3623553.38,362355.338,359417.49,0,2
+funder,https://openalex.org/F4320334630,Economic and Social Research Council,2,0,2,2,0,1.0,0.0,0.0,0.0,0,2
+funder,https://openalex.org/F4320334704,Australian Research Council,1,0,1,1,0,1.0,339633.27,339633.27,339633.27,0,0
+funder,https://openalex.org/F4320334705,National Health and Medical Research Council,3,0,3,3,0,1.0,5802065.13,1934021.71,506398.13,0,0
+funder,https://openalex.org/F4320334749,Health Research Council of New Zealand,2,0,2,2,0,1.0,329424.25,164712.125,164712.125,0,0
+funder,https://openalex.org/F4320334764,Japan Society for the Promotion of Science,44,0,44,44,0,1.0,4252919.90,96657.27045454545454545454545,38930.62,0,0
+funder,https://openalex.org/F4320334779,Fundação para a Ciência e a Tecnologia,3,0,3,2,1,0.6666666666666666,819228.98,409614.49,409614.49,0,0
+funder,https://openalex.org/F4320334923,Instituto de Salud Carlos III,2,0,2,2,0,1.0,241136.4,120568.2,120568.2,0,0
+funder,https://openalex.org/F4320335055,Health and Medical Research Fund,1,0,1,1,0,1.0,190825.25,190825.25,190825.25,0,0
+funder,https://openalex.org/F4320335087,Innovate UK,5,0,5,5,0,1.0,1700892.07,340178.414,142016.51,0,0
+funder,https://openalex.org/F4320335551,Erasmus+,5,0,5,5,0,1.0,232775.64,46555.128,43945.43,0,0
+funder,https://openalex.org/F4320335598,Agencia Estatal de Investigación,3,0,3,3,0,1.0,475587.09,158529.03,113031.73,0,0
+funder,https://openalex.org/F4320337337,National Institute on Aging,2,1,1,1,0,1.0,2620814.0,2620814.0,2620814.0,0,0
+funder,https://openalex.org/F4320337338,"National Heart, Lung, and Blood Institute",4,2,2,2,0,1.0,5165354.0,2582677.0,2582677.0,0,0
+funder,https://openalex.org/F4320337346,National Institute of Mental Health,14,0,14,14,0,1.0,23210001.0,1657857.214285714285714285714,1993713.0,0,0
+funder,https://openalex.org/F4320337347,National Institute on Drug Abuse,6,0,6,6,0,1.0,7624635.0,1270772.5,854483.5,0,0
+funder,https://openalex.org/F4320337348,National Human Genome Research Institute,1,0,1,1,0,1.0,2201478.0,2201478.0,2201478.0,0,0
+funder,https://openalex.org/F4320337351,National Cancer Institute,20,4,16,16,0,1.0,37467004.0,2341687.75,1836196.0,0,0
+funder,https://openalex.org/F4320337352,National Institute on Deafness and Other Communication Disorders,3,0,3,3,0,1.0,3742227.0,1247409.0,1620315.0,0,0
+funder,https://openalex.org/F4320337353,National Institute of Nursing Research,2,0,2,2,0,1.0,5658071.0,2829035.5,2829035.5,0,0
+funder,https://openalex.org/F4320337354,National Institute of General Medical Sciences,3,1,2,2,0,1.0,3231539.0,1615769.5,1615769.5,0,0
+funder,https://openalex.org/F4320337355,National Institute of Allergy and Infectious Diseases,61,5,56,56,0,1.0,117382849.0,2096122.303571428571428571429,501726.5,0,0
+funder,https://openalex.org/F4320337356,Fogarty International Center,2,0,2,2,0,1.0,3132343.0,1566171.5,1566171.5,0,0
+funder,https://openalex.org/F4320337357,National Institute of Diabetes and Digestive and Kidney Diseases,3,0,3,3,0,1.0,9086143.0,3028714.333333333333333333333,2490774.0,0,0
+funder,https://openalex.org/F4320337359,National Institute of Neurological Disorders and Stroke,4,0,4,4,0,1.0,2451668.0,612917.0,264682.5,0,0
+funder,https://openalex.org/F4320337362,National Institute of Arthritis and Musculoskeletal and Skin Diseases,1,0,1,1,0,1.0,60000.0,60000.0,60000.0,0,0
+funder,https://openalex.org/F4320337419,Agency for Toxic Substances and Disease Registry,1,0,1,1,0,1.0,1000000.0,1000000.0,1000000.0,0,0
+funder,https://openalex.org/F4320337534,National Institute on Minority Health and Health Disparities,3,1,2,2,0,1.0,1753004.0,876502.0,876502.0,0,0
+funder,https://openalex.org/F4320337611,Eunice Kennedy Shriver National Institute of Child Health and Human Development,13,2,11,11,0,1.0,17865570.0,1624142.727272727272727272727,1006254.0,0,0
+funder,https://openalex.org/F4320338126,Medical Research Foundation,2,0,2,2,0,1.0,139674.38,69837.19,69837.19,0,0
+funder,https://openalex.org/F4320338273,Congressionally Directed Medical Research Programs,4,0,4,4,0,1.0,1889014.0,472253.5,438535.5,0,0
+funder,https://openalex.org/F4320338335,H2020 European Research Council,2,0,2,2,0,1.0,3961000.0,1980500.0,1980500.0,0,0
+funder,https://openalex.org/F4320338438,HORIZON EUROPE Marie Sklodowska-Curie Actions,1,0,1,1,0,1.0,182670.82,182670.82,182670.82,0,0
+funder,https://openalex.org/F4320338453,HORIZON EUROPE European Research Council,2,0,2,2,0,1.0,4059587.99,2029793.995,2029793.995,0,0
+funder,https://openalex.org/F4320338462,European and Developing Countries Clinical Trials Partnership,3,0,3,3,0,1.0,4512061.51,1504020.503333333333333333333,184440.66,0,0
+funder,https://openalex.org/F4906014721,Medical Research Future Fund,1,0,1,1,0,1.0,1031742.52,1031742.52,1031742.52,0,0
+year,2015,2015,57,4,53,48,5,0.9056603773584906,55227341.10,1150569.60625,263455.54,0,0
+year,2016,2016,58,3,55,53,2,0.9636363636363636,27293642.99,514974.3960377358490566037736,163500.0,0,2
+year,2017,2017,51,9,42,37,5,0.8809523809523809,35091320.59,948414.07,159269.52,0,0
+year,2018,2018,45,3,42,42,0,1.0,30889175.60,735456.5619047619047619047619,168136.87,0,0
+year,2019,2019,50,0,50,44,6,0.88,79147461.44,1798805.941818181818181818182,428375.0,0,2
+year,2020,2020,58,8,50,45,5,0.9,36339778.76,807550.6391111111111111111111,165205.45,0,0
+year,2021,2021,59,6,53,49,4,0.9245283018867925,39097771.86,797913.7114285714285714285714,164606.5,0,2
+year,2022,2022,57,5,52,46,6,0.8846153846153846,70348811.57,1529321.990652173913043478261,483350.95,0,1
+year,2023,2023,51,5,46,38,8,0.8260869565217391,51259088.15,1348923.372368421052631578947,572623.575,0,1
+year,2024,2024,54,0,54,51,3,0.9444444444444444,48466237.56,950318.3835294117647058823529,416625.0,0,2
+year,2025,2025,40,6,34,31,3,0.9117647058823529,34478412.33,1112206.849354838709677419355,681114.17,0,0
+provenance,ada_research_database,ada_research_database,1,0,1,0,1,0.0,,,,0,0
+provenance,aei_finder,aei_finder,3,0,3,3,0,1.0,475587.09,158529.03,113031.73,0,0
+provenance,aha_report_builder,aha_report_builder,4,0,4,4,0,1.0,468604.0,117151.0,91958.0,0,0
+provenance,anr_opendata,anr_opendata,4,0,4,4,0,1.0,1011575.76,252893.94,225319.975,0,0
+provenance,arc,arc,1,0,1,1,0,1.0,339633.27,339633.27,339633.27,0,0
+provenance,bbva_frontiers,bbva_frontiers,1,0,1,1,0,1.0,217740.0,217740.0,217740.0,0,0
+provenance,bcrf_researchers,bcrf_researchers,1,0,1,0,1,0.0,,,,0,0
+provenance,belspo_fris,belspo_fris,1,0,1,0,1,0.0,,,,0,0
+provenance,ccs_funding_results,ccs_funding_results,1,0,1,1,0,1.0,139001.87,139001.87,139001.87,0,0
+provenance,cihr_opendata,cihr_opendata,26,0,26,26,0,1.0,13140013.70,505385.1423076923076923076923,78127.06,0,0
+provenance,conquer_cancer_recipients_db,conquer_cancer_recipients_db,1,0,1,0,1,0.0,,,,0,0
+provenance,cordis,cordis,7,0,7,7,0,1.0,10679205.35,1525600.764285714285714285714,299836.71,0,0
+provenance,crossref_work,crossref_work,10,0,10,10,0,1.0,7154753.28,715475.328,815000.0,0,0
+provenance,dimensions_cdmrp,dimensions_cdmrp,4,0,4,4,0,1.0,1889014.0,472253.5,438535.5,0,0
+provenance,edctp_grants_portal,edctp_grants_portal,3,0,3,3,0,1.0,4512061.51,1504020.503333333333333333333,184440.66,0,0
+provenance,erasmus_plus,erasmus_plus,5,0,5,5,0,1.0,232775.64,46555.128,43945.43,0,0
+provenance,erc,erc,4,0,4,4,0,1.0,8020587.99,2005146.9975,1980500.0,0,0
+provenance,europepmc_grants,europepmc_grants,10,0,10,7,3,0.7,1945684.34,277954.9057142857142857142857,292530.18,0,0
+provenance,fapesp_bv,fapesp_bv,12,0,12,0,12,0.0,,,,0,0
+provenance,fct,fct,3,0,3,2,1,0.6666666666666666,819228.98,409614.49,409614.49,0,0
+provenance,forskningsportal_dk,forskningsportal_dk,2,0,2,2,0,1.0,976152.46,488076.23,488076.23,0,0
+provenance,forte,forte,1,0,1,1,0,1.0,397253.08,397253.08,397253.08,0,0
+provenance,frqs,frqs,1,0,1,1,0,1.0,15422.76,15422.76,15422.76,0,0
+provenance,fwf_open_api,fwf_open_api,3,0,3,3,0,1.0,1293377.42,431125.8066666666666666666667,424578.37,0,0
+provenance,fwo_fris,fwo_fris,4,0,4,0,4,0.0,,,,0,0
+provenance,garfield_weston_foundation,garfield_weston_foundation,1,0,1,1,0,1.0,13584.54,13584.54,13584.54,0,0
+provenance,gates_foundation,gates_foundation,21,0,21,21,0,1.0,37266556.0,1774597.904761904761904761905,943134.0,0,0
+provenance,gateway_to_research,gateway_to_research,29,0,29,29,0,1.0,18321419.80,631773.0965517241379310344828,391625.09,0,7
+provenance,gepris,gepris,1,0,1,0,1,0.0,,,,0,0
+provenance,grb_most_projects,grb_most_projects,18,0,18,18,0,1.0,1029926.76,57218.15333333333333333333333,38305.71,0,0
+provenance,grb_nstc_projects,grb_nstc_projects,2,0,2,2,0,1.0,194345.81,97172.905,97172.905,0,0
+provenance,health_foundation,health_foundation,1,0,1,0,1,0.0,,,,0,0
+provenance,hewlett_facetwp,hewlett_facetwp,1,0,1,1,0,1.0,600000.0,600000.0,600000.0,0,0
+provenance,hmrf,hmrf,1,0,1,1,0,1.0,190825.25,190825.25,190825.25,0,0
+provenance,hrb_ireland,hrb_ireland,1,0,1,1,0,1.0,110039.17,110039.17,110039.17,0,0
+provenance,hrc_research_repository,hrc_research_repository,2,0,2,2,0,1.0,329424.25,164712.125,164712.125,0,0
+provenance,hrsa_data_warehouse,hrsa_data_warehouse,14,0,14,14,0,1.0,40970573.0,2926469.5,1245178.0,0,0
+provenance,humboldt,humboldt,1,0,1,0,1,0.0,,,,0,0
+provenance,icmr_approved_projects,icmr_approved_projects,1,0,1,0,1,0.0,,,,0,0
+provenance,idrc_iati,idrc_iati,1,0,1,1,0,1.0,317861.46,317861.46,317861.46,0,0
+provenance,imls_awarded_grants,imls_awarded_grants,1,0,1,1,0,1.0,50000.0,50000.0,50000.0,0,0
+provenance,inca,inca,1,0,1,1,0,1.0,487460.87,487460.87,487460.87,0,0
+provenance,innovate_uk,innovate_uk,5,0,5,5,0,1.0,1700892.07,340178.414,142016.51,0,0
+provenance,irc_awardees_database,irc_awardees_database,2,0,2,0,2,0.0,,,,0,0
+provenance,isf_grant_search,isf_grant_search,1,0,1,1,0,1.0,32378.02,32378.02,32378.02,0,0
+provenance,kaken,kaken,44,0,44,44,0,1.0,4252919.90,96657.27045454545454545454545,38930.62,0,0
+provenance,lcrf,lcrf,1,0,1,0,1,0.0,,,,0,0
+provenance,maudsley_360giving,maudsley_360giving,1,0,1,1,0,1.0,90683.21,90683.21,90683.21,0,0
+provenance,mrff,mrff,1,0,1,1,0,1.0,1031742.52,1031742.52,1031742.52,0,0
+provenance,mur_prin_portal,mur_prin_portal,1,0,1,1,0,1.0,214135.99,214135.99,214135.99,0,0
+provenance,nbcf_research_projects,nbcf_research_projects,1,0,1,0,1,0.0,,,,0,0
+provenance,neh_open_data,neh_open_data,1,0,1,1,0,1.0,6000.0,6000.0,6000.0,0,0
+provenance,nhmrc,nhmrc,3,0,3,3,0,1.0,5802065.13,1934021.71,506398.13,0,0
+provenance,nih_exporter,nih_exporter,184,16,168,158,10,0.9404761904761905,261984427.0,1658129.284810126582278481013,681841.0,0,0
+provenance,nihr,nihr,4,0,4,4,0,1.0,2205613.08,551403.27,363010.195,0,1
+provenance,nihr_ods_dhsc,nihr_ods_dhsc,2,0,2,1,1,0.5,3667683.25,3667683.25,3667683.25,0,0
+provenance,nserc_open_data,nserc_open_data,2,0,2,2,0,1.0,140077.59,70038.795,70038.795,0,0
+provenance,nsf_award_search,nsf_award_search,12,0,12,12,0,1.0,6992461.0,582705.0833333333333333333333,207025.0,0,0
+provenance,nwopen,nwopen,1,0,1,1,0,1.0,27176.45,27176.45,27176.45,0,0
+provenance,ontario_research_funding_summary,ontario_research_funding_summary,2,0,2,2,0,1.0,267707.21,133853.605,133853.605,0,0
+provenance,pcori,pcori,1,0,1,1,0,1.0,48100.0,48100.0,48100.0,0,0
+provenance,polon_ncn,polon_ncn,5,0,5,5,0,1.0,1700243.77,340048.754,274920.16,0,0
+provenance,portal_fis_isciii,portal_fis_isciii,2,0,2,2,0,1.0,241136.4,120568.2,120568.2,0,0
+provenance,research_council_norway_project_bank,research_council_norway_project_bank,4,0,4,4,0,1.0,2595600.52,648900.13,683979.735,0,0
+provenance,research_manitoba,research_manitoba,1,0,1,1,0,1.0,9419.31,9419.31,9419.31,0,0
+provenance,rgc_hk_project_enquiry,rgc_hk_project_enquiry,2,0,2,2,0,1.0,313822.17,156911.085,156911.085,0,0
+provenance,rita_allen_scholars,rita_allen_scholars,1,0,1,0,1,0.0,,,,0,0
+provenance,rwjf_grants_explorer,rwjf_grants_explorer,1,0,1,1,0,1.0,420000.0,420000.0,420000.0,0,0
+provenance,sir_jules_thorn_360giving,sir_jules_thorn_360giving,1,0,1,1,0,1.0,1370.77,1370.77,1370.77,0,0
+provenance,snsf,snsf,6,0,6,6,0,1.0,1999294.07,333215.6783333333333333333333,88363.29,0,0
+provenance,ssf,ssf,1,0,1,1,0,1.0,301911.08,301911.08,301911.08,0,0
+provenance,sshrc_opendata,sshrc_opendata,5,0,5,5,0,1.0,367009.64,73401.928,53896.26,0,0
+provenance,swedish_research_council,swedish_research_council,5,0,5,5,0,1.0,1425319.27,285063.854,230164.18,0,0
+provenance,trdizin_tubitak_projects,trdizin_tubitak_projects,1,0,1,0,1,0.0,,,,0,0
+provenance,trygfonden_donations_api,trygfonden_donations_api,1,0,1,1,0,1.0,651691.04,651691.04,651691.04,0,0
+provenance,twcf_project_database,twcf_project_database,1,0,1,1,0,1.0,999977.0,999977.0,999977.0,0,0
+provenance,ucop_grants,ucop_grants,1,0,1,1,0,1.0,193906.0,193906.0,193906.0,0,0
+provenance,usaspending,usaspending,6,0,6,6,0,1.0,14243376.57,2373896.095,592210.285,0,0
+provenance,usaspending_cdc,usaspending_cdc,9,0,9,9,0,1.0,24163447.82,2684827.535555555555555555556,1170000.0,0,0
+provenance,usaspending_subaward,usaspending_subaward,33,33,0,0,0,,,,,0,0
+provenance,usaspending_usaid,usaspending_usaid,3,0,3,3,0,1.0,10847667.0,3615889.0,2580000.0,0,0
+provenance,vlaamse_regering_fris,vlaamse_regering_fris,2,0,2,0,2,0.0,,,,0,0
+provenance,volkswagen_foundation_projektdatenbank,volkswagen_foundation_projektdatenbank,1,0,1,1,0,1.0,142097.45,142097.45,142097.45,0,0
+provenance,wellcome_trust,wellcome_trust,9,0,9,9,0,1.0,4948000.24,549777.8044444444444444444444,350450.48,0,2

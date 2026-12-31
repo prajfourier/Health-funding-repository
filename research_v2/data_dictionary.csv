@@ -1,0 +1,151 @@
+table,field,unit,definition,missing
+classifier_agreement.csv,domain,category,"One of six operational domains, or unique-award union",Blank is unavailable/undefined; never silently zero
+classifier_agreement.csv,method_a,category,First classifier,Blank is unavailable/undefined; never silently zero
+classifier_agreement.csv,method_b,category,Second classifier,Blank is unavailable/undefined; never silently zero
+classifier_agreement.csv,frame_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+classifier_agreement.csv,both_positive_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+classifier_agreement.csv,a_only_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+classifier_agreement.csv,b_only_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+classifier_agreement.csv,both_negative_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+classifier_agreement.csv,jaccard,proportion,Intersection/union; undefined for empty union,Blank is unavailable/undefined; never silently zero
+classifier_agreement.csv,raw_agreement,proportion,Binary agreement including joint negatives; not accuracy,Blank is unavailable/undefined; never silently zero
+classifier_agreement.csv,interpretation,text,Required interpretation of the reported statistic,Blank is unavailable/undefined; never silently zero
+cohort_flow.csv,metric,category,Name of scalar count or budget-control metric,Blank is unavailable/undefined; never silently zero
+cohort_flow.csv,value,mixed,Scalar value for the named metric,Blank is unavailable/undefined; never silently zero
+domain_allocation.csv,domain,category,"One of six operational domains, or unique-award union",Blank is unavailable/undefined; never silently zero
+domain_allocation.csv,eligible_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+domain_allocation.csv,known_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+domain_allocation.csv,full_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+domain_allocation.csv,fractional_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+domain_allocation.csv,interpretation,text,Required interpretation of the reported statistic,Blank is unavailable/undefined; never silently zero
+external_replay_counts.csv,metric,category,Name of scalar count or budget-control metric,Blank is unavailable/undefined; never silently zero
+external_replay_counts.csv,n,count,Number of awards or observations in the explicitly named frame/group,Blank is unavailable/undefined; never silently zero
+external_replay_status.csv,status,category,"Computation/evidence state, not an accuracy judgment",Blank is unavailable/undefined; never silently zero
+external_replay_status.csv,n,count,Number of awards or observations in the explicitly named frame/group,Blank is unavailable/undefined; never silently zero
+geographic_coverage.csv,group,category,Stratum value within the named dimension,Blank is unavailable/undefined; never silently zero
+geographic_coverage.csv,n,count,Number of awards or observations in the explicitly named frame/group,Blank is unavailable/undefined; never silently zero
+geographic_coverage.csv,country_mention_candidate_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+geographic_coverage.csv,institution_country_available_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+geographic_coverage.csv,recipient_country_available_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+geographic_coverage.csv,candidate_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+geographic_coverage.csv,validated_implementation_recovery_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+geographic_coverage.csv,status,category,"Computation/evidence state, not an accuracy judgment",Blank is unavailable/undefined; never silently zero
+missingness_logistic.csv,outcome,category,"Missingness outcome, with missing=1",Blank is unavailable/undefined; never silently zero
+missingness_logistic.csv,term,category,Regression term; see Methods for reference categories,Blank is unavailable/undefined; never silently zero
+missingness_logistic.csv,log_odds,log odds,Fitted logistic coefficient,Blank is unavailable/undefined; never silently zero
+missingness_logistic.csv,se,log odds,Model-based standard error of logistic coefficient,Blank is unavailable/undefined; never silently zero
+missingness_logistic.csv,odds_ratio,ratio,Exponentiated logistic coefficient,Blank is unavailable/undefined; never silently zero
+missingness_logistic.csv,ci95_lower,ratio,Lower model-based 95% Wald odds-ratio limit,Blank is unavailable/undefined; never silently zero
+missingness_logistic.csv,ci95_upper,ratio,Upper model-based 95% Wald odds-ratio limit,Blank is unavailable/undefined; never silently zero
+missingness_logistic.csv,n,count,Number of awards or observations in the explicitly named frame/group,Blank is unavailable/undefined; never silently zero
+missingness_logistic.csv,events,count,Missing outcomes,Blank is unavailable/undefined; never silently zero
+missingness_logistic.csv,ci_method,category,Confidence interval construction,Blank is unavailable/undefined; never silently zero
+missingness_strata.csv,dimension,category,Grouping variable; domain groups overlap,Blank is unavailable/undefined; never silently zero
+missingness_strata.csv,group,category,Stratum value within the named dimension,Blank is unavailable/undefined; never silently zero
+missingness_strata.csv,field,category,Metadata field being assessed,Blank is unavailable/undefined; never silently zero
+missingness_strata.csv,n,count,Number of awards or observations in the explicitly named frame/group,Blank is unavailable/undefined; never silently zero
+missingness_strata.csv,missing_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+missingness_strata.csv,available_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+missingness_strata.csv,missing_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,domain,category,"One of six operational domains, or unique-award union",Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,frame,category,Analytical frame; must accompany interpretation,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,rule,category,Eligibility or sensitivity rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,topic_only_observability,category,Whether topic-only cells are observable in this frame,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,count_jaccard,proportion,Exact record intersection/union in named frame,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,monetary_jaccard,proportion,Known-amount intersection/union in named eligible frame,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,intersection_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,intersection_known_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,intersection_missing_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,intersection_known_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,intersection_observed_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,topic_only_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,topic_only_known_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,topic_only_missing_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,topic_only_known_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,topic_only_observed_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,keyword_only_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,keyword_only_known_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,keyword_only_missing_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,keyword_only_known_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,keyword_only_observed_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,union_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,union_known_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,union_missing_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,union_known_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+monetary_overlap.csv,union_observed_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+regression_calibration.csv,outcome,category,"Missingness outcome, with missing=1",Blank is unavailable/undefined; never silently zero
+regression_calibration.csv,bin,integer,Ordered equal-sized predicted-risk bin,Blank is unavailable/undefined; never silently zero
+regression_calibration.csv,n,count,Number of awards or observations in the explicitly named frame/group,Blank is unavailable/undefined; never silently zero
+regression_calibration.csv,mean_predicted,proportion,Mean predicted missingness probability,Blank is unavailable/undefined; never silently zero
+regression_calibration.csv,observed_missing,proportion,Observed missing fraction in calibration bin,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,outcome,category,"Missingness outcome, with missing=1",Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,frame_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,model_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,excluded_missing_predictor_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,events,count,Missing outcomes,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,nonevents,count,Available outcomes,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,parameters,count,Fitted coefficient count including intercept,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,minority_events_per_parameter,ratio,Smaller outcome class count divided by parameter count,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,predictor_missingness_handling,category,Rule for incomplete predictor records,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,status,category,"Computation/evidence state, not an accuracy judgment",Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,converged,boolean,Numerical fitting convergence indicator,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,iterations,count,GLM iterations,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,information_condition,ratio,Information matrix condition number,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,max_abs_score,score,Maximum absolute likelihood score component,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,brier,score,Mean squared prediction error on fitted data,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,apparent_auc,ratio,Within-sample discrimination; not external validation,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,aic,model statistic,Akaike information criterion; apparent fit,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,deviance,model statistic,Fitted binomial deviance,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,max_leverage,ratio,Maximum diagonal of GLM hat matrix,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,max_cooks_distance,score,Maximum case influence diagnostic,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,warnings,text,Captured fitting warning; blank means none recorded,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,limitations,text,Scope and interpretive limitations,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,influence_removed_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,influence_refit_status,category,Whether influence-deletion refit remained stable,Blank is unavailable/undefined; never silently zero
+regression_diagnostics.csv,reason,text,Reason an attempted model was withheld,Blank is unavailable/undefined; never silently zero
+review_design.csv,stratum,category,"Coordinator design stratum, hidden from reviewers",Blank is unavailable/undefined; never silently zero
+review_design.csv,N,count,Design stratum frame size; appendix describes selected records only,Blank is unavailable/undefined; never silently zero
+review_design.csv,n,count,Number of awards or observations in the explicitly named frame/group,Blank is unavailable/undefined; never silently zero
+review_design.csv,inclusion_probability,probability,n/N in frozen probability design; appendix unit weights,Blank is unavailable/undefined; never silently zero
+review_design.csv,weight,weight,Inverse inclusion probability; selected appendix weight one,Blank is unavailable/undefined; never silently zero
+robustness.csv,domain,category,"One of six operational domains, or unique-award union",Blank is unavailable/undefined; never silently zero
+robustness.csv,rule,category,Eligibility or sensitivity rule,Blank is unavailable/undefined; never silently zero
+robustness.csv,n,count,Number of awards or observations in the explicitly named frame/group,Blank is unavailable/undefined; never silently zero
+robustness.csv,known_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+robustness.csv,missing_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+robustness.csv,known_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+robustness.csv,observed_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+robustness.csv,baseline_observed_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+robustness.csv,difference_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+robustness.csv,relative_change,proportion,Signed change from matching nonchild baseline,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,domain,category,"One of six operational domains, or unique-award union",Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,frame,category,Analytical frame; must accompany interpretation,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,rule,category,Eligibility or sensitivity rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,topic_only_observability,category,Whether topic-only cells are observable in this frame,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,count_jaccard,proportion,Exact record intersection/union in named frame,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,monetary_jaccard,proportion,Known-amount intersection/union in named eligible frame,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,intersection_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,intersection_known_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,intersection_missing_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,intersection_known_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,intersection_observed_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,topic_only_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,topic_only_known_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,topic_only_missing_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,topic_only_known_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,topic_only_observed_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,keyword_only_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,keyword_only_known_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,keyword_only_missing_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,keyword_only_known_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,keyword_only_observed_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,union_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,union_known_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,union_missing_n,count,Number of awards/observations in the category indicated by prefix; use the table-specific frame and eligibility rule,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,union_known_fraction,proportion,Named numerator divided by its matching group denominator; blank if undefined,Blank is unavailable/undefined; never silently zero
+topic_sample_overlap.csv,union_observed_usd,nominal USD,Observed amount or signed monetary contrast indicated by prefix; never disbursement. Free-allowance metering is explicitly named separately.,Blank is unavailable/undefined; never silently zero
+topic_supplement_counts.csv,metric,category,Name of scalar count or budget-control metric,Blank is unavailable/undefined; never silently zero
+topic_supplement_counts.csv,n,count,Number of awards or observations in the explicitly named frame/group,Blank is unavailable/undefined; never silently zero
+v1_reproduction.csv,table,path,Prior table checked during reproduction,Blank is unavailable/undefined; never silently zero
+v1_reproduction.csv,equal,boolean,Parsed V1/V2 replay values agree,Blank is unavailable/undefined; never silently zero
+v1_reproduction.csv,comparison,category,Comparison method used,Blank is unavailable/undefined; never silently zero

@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-31T14:32:09.784384+00:00",
+  "sample_n": 200,
+  "verified_keyword_matches": 97,
+  "topic_only_n": 103,
+  "selected_n": 30,
+  "requests": 3,
+  "metered_free_allowance_usd": "0.0021",
+  "paid_charges_usd": 0,
+  "authentication": "anonymous_no_credentials",
+  "temporal_scope": "2026-12-31; separate from 2026-12-27 frozen analysis",
+  "selection": "30 deterministic hash-ordered unique topic-only candidates; descriptive validation appendix only",
+  "complete_population": false,
+  "status": "passed",
+  "query_manifest": "new_acquisition/topic_probe/execution.json"
+}

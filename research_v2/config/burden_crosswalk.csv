@@ -1,0 +1,7 @@
+domain,gbd_candidate_categories,who_candidate_categories,source_cause_ids,edition,approval_status,caveat
+maternal_newborn,Maternal disorders + Neonatal disorders,Maternal conditions + Neonatal conditions,,,requires_expert_and_edition_specific_review,Exclude older-child causes unless neonatal component separable; research prevention is broader than morbidity
+hiv,HIV/AIDS,HIV/AIDS,,,requires_expert_and_edition_specific_review,Do not include all sexually transmitted infections
+tuberculosis,Tuberculosis,Tuberculosis,,,requires_expert_and_edition_specific_review,Do not include all respiratory infections
+malaria,Malaria,Malaria,,,requires_expert_and_edition_specific_review,Do not include all neglected tropical diseases
+cancer,Malignant neoplasms (selected causes),Malignant neoplasms,,,requires_expert_and_edition_specific_review,Exclude benign neoplasms; validate edition-specific hierarchy and residual categories
+mental_health,Mental disorders + Substance use disorders,Mental and substance use disorders (edition-specific),,,requires_expert_and_edition_specific_review,Boundary must match rubric; do not silently omit substance use

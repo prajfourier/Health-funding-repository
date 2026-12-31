@@ -1,0 +1,50 @@
+[
+  {
+    "task": "Independent human validation",
+    "status": "awaiting_user",
+    "required": "Two independent reviewers, completed domain/purpose/geographic decisions and adjudication",
+    "prepared": "270 blinded awards and 100 geography records"
+  },
+  {
+    "task": "LLM semantic and geographic extraction",
+    "status": "prepared_not_executed",
+    "required": "Specified free/local model with explicit no-cost authorization and model version",
+    "prepared": "610 records, two prompts, strict schema, evidence checks and immutable logs"
+  },
+  {
+    "task": "Complete bounded populations",
+    "status": "not_acquired",
+    "required": "Authorized suitable API access and declared bounded frame, prioritizing maternal/newborn and tuberculosis",
+    "prepared": "Offline completeness/overlap importer; separate 200-record topic supplement is not a census"
+  },
+  {
+    "task": "Reviewed disagreement/error analysis",
+    "status": "awaiting_human_evidence",
+    "required": "Independent labels and adjudicated taxonomy/evidence",
+    "prepared": "Rubric, error taxonomy and guarded aggregation module"
+  },
+  {
+    "task": "Validated implementation geography recovery",
+    "status": "awaiting_model_and_human_evidence",
+    "required": "Actual extracted roles and independent manual reference",
+    "prepared": "Role schema, country normalization, 100-record validation sample; lexical candidates reported separately"
+  },
+  {
+    "task": "Further external validation",
+    "status": "limited_to_dated_replay",
+    "required": "Authoritative registry field review, particularly large/component awards and UKRI cases",
+    "prepared": "Dated field-level ledger and replay of 29 observations/8 NIH fields"
+  },
+  {
+    "task": "Funding-burden alignment",
+    "status": "blocked_by_design",
+    "required": "Complete bounded funding, adequate monetary coverage, defensible geography, approved edition-specific burden crosswalk and matched data",
+    "prepared": "Candidate crosswalk, gated integration and templates"
+  },
+  {
+    "task": "Publication",
+    "status": "author_review_required",
+    "required": "Taxonomy/statistical review, authorship and declarations, target-journal requirements and separate release approval",
+    "prepared": "Expanded manuscript and traceable results; no push or public raw-data release"
+  }
+]

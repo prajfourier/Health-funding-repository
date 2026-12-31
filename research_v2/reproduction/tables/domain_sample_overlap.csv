@@ -1,0 +1,16 @@
+domain_a,domain_b,n_a,n_b,intersection_n,union_n,a_only_n,b_only_n,jaccard,signed_difference_b_minus_a,absolute_difference,relative_difference_b_vs_a
+maternal_newborn,hiv,100,100,2,198,98,98,0.010101010101010102,0,0,0.0
+maternal_newborn,tuberculosis,100,100,0,200,100,100,0.0,0,0,0.0
+maternal_newborn,malaria,100,100,0,200,100,100,0.0,0,0,0.0
+maternal_newborn,cancer,100,100,0,200,100,100,0.0,0,0,0.0
+maternal_newborn,mental_health,100,100,3,197,97,97,0.015228426395939087,0,0,0.0
+hiv,tuberculosis,100,100,5,195,95,95,0.02564102564102564,0,0,0.0
+hiv,malaria,100,100,1,199,99,99,0.005025125628140704,0,0,0.0
+hiv,cancer,100,100,2,198,98,98,0.010101010101010102,0,0,0.0
+hiv,mental_health,100,100,5,195,95,95,0.02564102564102564,0,0,0.0
+tuberculosis,malaria,100,100,1,199,99,99,0.005025125628140704,0,0,0.0
+tuberculosis,cancer,100,100,0,200,100,100,0.0,0,0,0.0
+tuberculosis,mental_health,100,100,1,199,99,99,0.005025125628140704,0,0,0.0
+malaria,cancer,100,100,0,200,100,100,0.0,0,0,0.0
+malaria,mental_health,100,100,0,200,100,100,0.0,0,0,0.0
+cancer,mental_health,100,100,2,198,98,98,0.010101010101010102,0,0,0.0

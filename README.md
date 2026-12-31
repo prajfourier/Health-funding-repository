@@ -4,6 +4,17 @@
 
 [Pilot study](reports/PILOT_STUDY.md) · [Funding landscape](reports/FUNDING_LANDSCAPE.md) · [Metadata audit](reports/METADATA_QUALITY_AUDIT.md) · [Sensitivity](reports/SENSITIVITY_ANALYSIS.md) · [Scale and limits](reports/SCALABILITY_AND_LIMITATIONS.md)
 
+## Methodological expansion — December 31, 2026
+
+Read the [expanded manuscript](research_v2/MANUSCRIPT_V2.md), [results](research_v2/RESULTS_V2.md), [file index](research_v2/FILE_INDEX.md) and [readiness assessment](research_v2/LIMITATIONS_V2.md).
+
+- Maternal/newborn sample agreement is **0.242 by count**, versus **0.503 weighted by known funding**. Research-only eligibility reduces observed commitments by **19.1%**; excluding the largest 1% of known awards reduces them by **16.5%**.
+- **270 blinded awards**, including 30 separately dated topic-only records, and a **100-award geographic review set** are prepared. Independent human decisions remain outstanding.
+- Missingness models, seven figure sets, 96 traceable claims and a disabled semantic/geographic model pipeline are available. **No model inference or paid calls occurred.** Three anonymous requests used USD 0.0021 of free allowance.
+- Local verification passed **69 tests** and notebook execution, preserving 742 original files. This is local evidence, not a GitHub CI result. Run `python -m research_v2.verify_public` for aggregate checks requiring neither private data nor external packages.
+
+See [version history](research_v2/VERSION_HISTORY.md) to distinguish this expansion from the preserved December 29 `reports/v2/` package. Raw responses, populated review workbooks, coordinator keys and record-level model requests remain private. This is a descriptive methods-study draft; validated classifiers, complete funding populations and defensible implementation geography remain outstanding.
+
 ## Application evidence — December 29, 2026
 
 Read the five-minute [application brief](reports/APPLICATION_BRIEF.md) and [version 2 methods and tables](reports/v2/README.md). Reanalysis of the frozen real sample confirms **USD 507.64 million in recorded nominal commitments across 484 awards with amounts**, after excluding 49 recorded components; **47/531 eligible awards lack amounts**. This is a sample total, not global expenditure or annual disbursement.

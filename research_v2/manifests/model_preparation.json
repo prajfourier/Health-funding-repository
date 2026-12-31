@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-31T14:32:12.390656+00:00",
+  "records": 610,
+  "variants": [
+    "core",
+    "evidence_first"
+  ],
+  "calls": 0,
+  "status": "Prepared only; model access not supplied; user instructed no paid calls"
+}

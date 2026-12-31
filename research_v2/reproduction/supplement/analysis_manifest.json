@@ -1,0 +1,13 @@
+{
+  "analysis_version": "manuscript-v1",
+  "snapshot": "2026-12-27",
+  "new_acquisition": false,
+  "scope": "six-domain keyword feasibility samples plus observed count queries",
+  "random_seed": "review-v2",
+  "python": "3.12.10",
+  "manifest_sha256": "4043688ed13db172c9febc3ef9ac86491bc74c32a9b27fc62eb05242c643d202",
+  "crosswalk_sha256": "84fda6ad0fc912d83519dce5047b800de1d07a64d457e30414816849ab4ee50f",
+  "code_sha256": "de9bd4c325f65a7e8a3bff7d8bf14e431a60bcd65d041677f7ca2315dc383c92",
+  "no_population_inference": true,
+  "local_source_evidence_available": true
+}

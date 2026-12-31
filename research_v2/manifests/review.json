@@ -1,0 +1,13 @@
+{
+  "seed": 20261231,
+  "legacy_preserved": 90,
+  "additional": 150,
+  "total": 270,
+  "frame_n": 580,
+  "geography_review_n": 100,
+  "independent_reviews_completed": 0,
+  "new_topic_only_awards": 30,
+  "topic_only_blocker": "Complete population retrieval remains unexecuted; supplementary topic-only frame is separately dated.",
+  "legacy_sha256": "05b7f67fc34722b43d00840d331fe5cccd8284ba2f88d0624f1902733f2b9145",
+  "design": "Conditional fixed legacy certainty stratum plus stratified SRS of the remaining frame"
+}

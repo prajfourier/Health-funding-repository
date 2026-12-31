@@ -1,0 +1,2233 @@
+dimension,group,field,n,missing_n,available_n,missing_fraction
+overall,unique_awards,amount_usd,580,63,517,0.10862068965517241
+overall,unique_awards,recipient_country,580,485,95,0.8362068965517241
+overall,unique_awards,institution_country,580,99,481,0.1706896551724138
+overall,unique_awards,recipient_institution,580,99,481,0.1706896551724138
+overall,unique_awards,description,580,74,506,0.12758620689655173
+overall,unique_awards,research_classification,580,53,527,0.09137931034482759
+overall,unique_awards,primary_topic,580,5,575,0.008620689655172414
+overall,unique_awards,start_date,580,33,547,0.056896551724137934
+overall,unique_awards,end_date,580,91,489,0.15689655172413794
+domain,maternal_newborn,amount_usd,100,11,89,0.11
+domain,maternal_newborn,recipient_country,100,89,11,0.89
+domain,maternal_newborn,institution_country,100,15,85,0.15
+domain,maternal_newborn,recipient_institution,100,15,85,0.15
+domain,maternal_newborn,description,100,16,84,0.16
+domain,maternal_newborn,research_classification,100,11,89,0.11
+domain,maternal_newborn,primary_topic,100,0,100,0.0
+domain,maternal_newborn,start_date,100,5,95,0.05
+domain,maternal_newborn,end_date,100,9,91,0.09
+domain,hiv,amount_usd,100,9,91,0.09
+domain,hiv,recipient_country,100,91,9,0.91
+domain,hiv,institution_country,100,18,82,0.18
+domain,hiv,recipient_institution,100,18,82,0.18
+domain,hiv,description,100,26,74,0.26
+domain,hiv,research_classification,100,16,84,0.16
+domain,hiv,primary_topic,100,1,99,0.01
+domain,hiv,start_date,100,4,96,0.04
+domain,hiv,end_date,100,24,76,0.24
+domain,tuberculosis,amount_usd,100,7,93,0.07
+domain,tuberculosis,recipient_country,100,79,21,0.79
+domain,tuberculosis,institution_country,100,16,84,0.16
+domain,tuberculosis,recipient_institution,100,16,84,0.16
+domain,tuberculosis,description,100,15,85,0.15
+domain,tuberculosis,research_classification,100,10,90,0.1
+domain,tuberculosis,primary_topic,100,0,100,0.0
+domain,tuberculosis,start_date,100,6,94,0.06
+domain,tuberculosis,end_date,100,18,82,0.18
+domain,malaria,amount_usd,100,8,92,0.08
+domain,malaria,recipient_country,100,63,37,0.63
+domain,malaria,institution_country,100,12,88,0.12
+domain,malaria,recipient_institution,100,12,88,0.12
+domain,malaria,description,100,6,94,0.06
+domain,malaria,research_classification,100,6,94,0.06
+domain,malaria,primary_topic,100,1,99,0.01
+domain,malaria,start_date,100,1,99,0.01
+domain,malaria,end_date,100,6,94,0.06
+domain,cancer,amount_usd,100,16,84,0.16
+domain,cancer,recipient_country,100,90,10,0.9
+domain,cancer,institution_country,100,18,82,0.18
+domain,cancer,recipient_institution,100,18,82,0.18
+domain,cancer,description,100,10,90,0.1
+domain,cancer,research_classification,100,6,94,0.06
+domain,cancer,primary_topic,100,1,99,0.01
+domain,cancer,start_date,100,11,89,0.11
+domain,cancer,end_date,100,22,78,0.22
+domain,mental_health,amount_usd,100,14,86,0.14
+domain,mental_health,recipient_country,100,91,9,0.91
+domain,mental_health,institution_country,100,21,79,0.21
+domain,mental_health,recipient_institution,100,21,79,0.21
+domain,mental_health,description,100,4,96,0.04
+domain,mental_health,research_classification,100,6,94,0.06
+domain,mental_health,primary_topic,100,2,98,0.02
+domain,mental_health,start_date,100,7,93,0.07
+domain,mental_health,end_date,100,14,86,0.14
+funder,Centers for Disease Control and Prevention,amount_usd,17,0,17,0.0
+funder,Centers for Disease Control and Prevention,recipient_country,17,8,9,0.47058823529411764
+funder,Centers for Disease Control and Prevention,institution_country,17,11,6,0.6470588235294118
+funder,Centers for Disease Control and Prevention,recipient_institution,17,11,6,0.6470588235294118
+funder,Centers for Disease Control and Prevention,description,17,3,14,0.17647058823529413
+funder,Centers for Disease Control and Prevention,research_classification,17,8,9,0.47058823529411764
+funder,Centers for Disease Control and Prevention,primary_topic,17,0,17,0.0
+funder,Centers for Disease Control and Prevention,start_date,17,0,17,0.0
+funder,Centers for Disease Control and Prevention,end_date,17,0,17,0.0
+start_year,2018,amount_usd,45,2,43,0.044444444444444446
+start_year,2018,recipient_country,45,41,4,0.9111111111111111
+start_year,2018,institution_country,45,6,39,0.13333333333333333
+start_year,2018,recipient_institution,45,6,39,0.13333333333333333
+start_year,2018,description,45,1,44,0.022222222222222223
+start_year,2018,research_classification,45,4,41,0.08888888888888889
+start_year,2018,primary_topic,45,1,44,0.022222222222222223
+start_year,2018,start_date,45,2,43,0.044444444444444446
+start_year,2018,end_date,45,6,39,0.13333333333333333
+provenance,"""nih_exporter""",amount_usd,184,26,158,0.14130434782608695
+provenance,"""nih_exporter""",recipient_country,184,184,0,1.0
+provenance,"""nih_exporter""",institution_country,184,10,174,0.05434782608695652
+provenance,"""nih_exporter""",recipient_institution,184,10,174,0.05434782608695652
+provenance,"""nih_exporter""",description,184,6,178,0.03260869565217391
+provenance,"""nih_exporter""",research_classification,184,8,176,0.043478260869565216
+provenance,"""nih_exporter""",primary_topic,184,0,184,0.0
+provenance,"""nih_exporter""",start_date,184,0,184,0.0
+provenance,"""nih_exporter""",end_date,184,0,184,0.0
+research_flag,unknown,amount_usd,53,1,52,0.018867924528301886
+research_flag,unknown,recipient_country,53,45,8,0.8490566037735849
+research_flag,unknown,institution_country,53,13,40,0.24528301886792453
+research_flag,unknown,recipient_institution,53,13,40,0.24528301886792453
+research_flag,unknown,description,53,32,21,0.6037735849056604
+research_flag,unknown,research_classification,53,53,0,1.0
+research_flag,unknown,primary_topic,53,1,52,0.018867924528301886
+research_flag,unknown,start_date,53,1,52,0.018867924528301886
+research_flag,unknown,end_date,53,32,21,0.6037735849056604
+hierarchy,no_recorded_parent,amount_usd,531,47,484,0.08851224105461393
+hierarchy,no_recorded_parent,recipient_country,531,436,95,0.8210922787193974
+hierarchy,no_recorded_parent,institution_country,531,93,438,0.1751412429378531
+hierarchy,no_recorded_parent,recipient_institution,531,93,438,0.1751412429378531
+hierarchy,no_recorded_parent,description,531,39,492,0.07344632768361582
+hierarchy,no_recorded_parent,research_classification,531,25,506,0.047080979284369114
+hierarchy,no_recorded_parent,primary_topic,531,5,526,0.009416195856873822
+hierarchy,no_recorded_parent,start_date,531,33,498,0.062146892655367235
+hierarchy,no_recorded_parent,end_date,531,58,473,0.10922787193973635
+description_available,true,amount_usd,506,55,451,0.10869565217391304
+description_available,true,recipient_country,506,411,95,0.8122529644268774
+description_available,true,institution_country,506,77,429,0.15217391304347827
+description_available,true,recipient_institution,506,77,429,0.15217391304347827
+description_available,true,description,506,0,506,0.0
+description_available,true,research_classification,506,21,485,0.041501976284584984
+description_available,true,primary_topic,506,5,501,0.009881422924901186
+description_available,true,start_date,506,29,477,0.05731225296442688
+description_available,true,end_date,506,43,463,0.08498023715415019
+funder,National Institutes of Health,amount_usd,20,0,20,0.0
+funder,National Institutes of Health,recipient_country,20,20,0,1.0
+funder,National Institutes of Health,institution_country,20,2,18,0.1
+funder,National Institutes of Health,recipient_institution,20,2,18,0.1
+funder,National Institutes of Health,description,20,1,19,0.05
+funder,National Institutes of Health,research_classification,20,0,20,0.0
+funder,National Institutes of Health,primary_topic,20,0,20,0.0
+funder,National Institutes of Health,start_date,20,0,20,0.0
+funder,National Institutes of Health,end_date,20,0,20,0.0
+start_year,2025,amount_usd,40,3,37,0.075
+start_year,2025,recipient_country,40,28,12,0.7
+start_year,2025,institution_country,40,9,31,0.225
+start_year,2025,recipient_institution,40,9,31,0.225
+start_year,2025,description,40,7,33,0.175
+start_year,2025,research_classification,40,7,33,0.175
+start_year,2025,primary_topic,40,0,40,0.0
+start_year,2025,start_date,40,1,39,0.025
+start_year,2025,end_date,40,8,32,0.2
+research_flag,true,amount_usd,498,62,436,0.12449799196787148
+research_flag,true,recipient_country,498,419,79,0.8413654618473896
+research_flag,true,institution_country,498,57,441,0.1144578313253012
+research_flag,true,recipient_institution,498,57,441,0.1144578313253012
+research_flag,true,description,498,28,470,0.05622489959839357
+research_flag,true,research_classification,498,0,498,0.0
+research_flag,true,primary_topic,498,4,494,0.008032128514056224
+research_flag,true,start_date,498,32,466,0.0642570281124498
+research_flag,true,end_date,498,58,440,0.11646586345381527
+funder,Chief Scientist Office,amount_usd,1,0,1,0.0
+funder,Chief Scientist Office,recipient_country,1,1,0,1.0
+funder,Chief Scientist Office,institution_country,1,0,1,0.0
+funder,Chief Scientist Office,recipient_institution,1,0,1,0.0
+funder,Chief Scientist Office,description,1,1,0,1.0
+funder,Chief Scientist Office,research_classification,1,0,1,0.0
+funder,Chief Scientist Office,primary_topic,1,0,1,0.0
+funder,Chief Scientist Office,start_date,1,0,1,0.0
+funder,Chief Scientist Office,end_date,1,0,1,0.0
+start_year,2019,amount_usd,50,6,44,0.12
+start_year,2019,recipient_country,50,43,7,0.86
+start_year,2019,institution_country,50,6,44,0.12
+start_year,2019,recipient_institution,50,6,44,0.12
+start_year,2019,description,50,6,44,0.12
+start_year,2019,research_classification,50,1,49,0.02
+start_year,2019,primary_topic,50,0,50,0.0
+start_year,2019,start_date,50,5,45,0.1
+start_year,2019,end_date,50,8,42,0.16
+provenance,"""europepmc_grants""",amount_usd,10,3,7,0.3
+provenance,"""europepmc_grants""",recipient_country,10,10,0,1.0
+provenance,"""europepmc_grants""",institution_country,10,0,10,0.0
+provenance,"""europepmc_grants""",recipient_institution,10,0,10,0.0
+provenance,"""europepmc_grants""",description,10,3,7,0.3
+provenance,"""europepmc_grants""",research_classification,10,0,10,0.0
+provenance,"""europepmc_grants""",primary_topic,10,0,10,0.0
+provenance,"""europepmc_grants""",start_date,10,0,10,0.0
+provenance,"""europepmc_grants""",end_date,10,0,10,0.0
+description_available,false,amount_usd,74,8,66,0.10810810810810811
+description_available,false,recipient_country,74,74,0,1.0
+description_available,false,institution_country,74,22,52,0.2972972972972973
+description_available,false,recipient_institution,74,22,52,0.2972972972972973
+description_available,false,description,74,74,0,1.0
+description_available,false,research_classification,74,32,42,0.43243243243243246
+description_available,false,primary_topic,74,0,74,0.0
+description_available,false,start_date,74,4,70,0.05405405405405406
+description_available,false,end_date,74,48,26,0.6486486486486487
+funder,Health Resources and Services Administration,amount_usd,14,0,14,0.0
+funder,Health Resources and Services Administration,recipient_country,14,14,0,1.0
+funder,Health Resources and Services Administration,institution_country,14,14,0,1.0
+funder,Health Resources and Services Administration,recipient_institution,14,14,0,1.0
+funder,Health Resources and Services Administration,description,14,14,0,1.0
+funder,Health Resources and Services Administration,research_classification,14,0,14,0.0
+funder,Health Resources and Services Administration,primary_topic,14,0,14,0.0
+funder,Health Resources and Services Administration,start_date,14,0,14,0.0
+funder,Health Resources and Services Administration,end_date,14,0,14,0.0
+provenance,"""hrsa_data_warehouse""",amount_usd,14,0,14,0.0
+provenance,"""hrsa_data_warehouse""",recipient_country,14,14,0,1.0
+provenance,"""hrsa_data_warehouse""",institution_country,14,14,0,1.0
+provenance,"""hrsa_data_warehouse""",recipient_institution,14,14,0,1.0
+provenance,"""hrsa_data_warehouse""",description,14,14,0,1.0
+provenance,"""hrsa_data_warehouse""",research_classification,14,0,14,0.0
+provenance,"""hrsa_data_warehouse""",primary_topic,14,0,14,0.0
+provenance,"""hrsa_data_warehouse""",start_date,14,0,14,0.0
+provenance,"""hrsa_data_warehouse""",end_date,14,0,14,0.0
+research_flag,false,amount_usd,29,0,29,0.0
+research_flag,false,recipient_country,29,21,8,0.7241379310344828
+research_flag,false,institution_country,29,29,0,1.0
+research_flag,false,recipient_institution,29,29,0,1.0
+research_flag,false,description,29,14,15,0.4827586206896552
+research_flag,false,research_classification,29,0,29,0.0
+research_flag,false,primary_topic,29,0,29,0.0
+research_flag,false,start_date,29,0,29,0.0
+research_flag,false,end_date,29,1,28,0.034482758620689655
+funder,Agency for Healthcare Research and Quality,amount_usd,2,0,2,0.0
+funder,Agency for Healthcare Research and Quality,recipient_country,2,2,0,1.0
+funder,Agency for Healthcare Research and Quality,institution_country,2,0,2,0.0
+funder,Agency for Healthcare Research and Quality,recipient_institution,2,0,2,0.0
+funder,Agency for Healthcare Research and Quality,description,2,0,2,0.0
+funder,Agency for Healthcare Research and Quality,research_classification,2,0,2,0.0
+funder,Agency for Healthcare Research and Quality,primary_topic,2,0,2,0.0
+funder,Agency for Healthcare Research and Quality,start_date,2,0,2,0.0
+funder,Agency for Healthcare Research and Quality,end_date,2,0,2,0.0
+start_year,2017,amount_usd,51,8,43,0.1568627450980392
+start_year,2017,recipient_country,51,44,7,0.8627450980392157
+start_year,2017,institution_country,51,7,44,0.13725490196078433
+start_year,2017,recipient_institution,51,7,44,0.13725490196078433
+start_year,2017,description,51,11,40,0.21568627450980393
+start_year,2017,research_classification,51,4,47,0.0784313725490196
+start_year,2017,primary_topic,51,0,51,0.0
+start_year,2017,start_date,51,2,49,0.0392156862745098
+start_year,2017,end_date,51,12,39,0.23529411764705882
+funder,National Institute of Neurological Disorders and Stroke,amount_usd,4,0,4,0.0
+funder,National Institute of Neurological Disorders and Stroke,recipient_country,4,4,0,1.0
+funder,National Institute of Neurological Disorders and Stroke,institution_country,4,0,4,0.0
+funder,National Institute of Neurological Disorders and Stroke,recipient_institution,4,0,4,0.0
+funder,National Institute of Neurological Disorders and Stroke,description,4,0,4,0.0
+funder,National Institute of Neurological Disorders and Stroke,research_classification,4,0,4,0.0
+funder,National Institute of Neurological Disorders and Stroke,primary_topic,4,0,4,0.0
+funder,National Institute of Neurological Disorders and Stroke,start_date,4,0,4,0.0
+funder,National Institute of Neurological Disorders and Stroke,end_date,4,0,4,0.0
+start_year,2016,amount_usd,58,2,56,0.034482758620689655
+start_year,2016,recipient_country,58,48,10,0.8275862068965517
+start_year,2016,institution_country,58,8,50,0.13793103448275862
+start_year,2016,recipient_institution,58,8,50,0.13793103448275862
+start_year,2016,description,58,5,53,0.08620689655172414
+start_year,2016,research_classification,58,6,52,0.10344827586206896
+start_year,2016,primary_topic,58,1,57,0.017241379310344827
+start_year,2016,start_date,58,6,52,0.10344827586206896
+start_year,2016,end_date,58,9,49,0.15517241379310345
+funder,Bill and Melinda Gates Foundation,amount_usd,21,0,21,0.0
+funder,Bill and Melinda Gates Foundation,recipient_country,21,0,21,0.0
+funder,Bill and Melinda Gates Foundation,institution_country,21,5,16,0.23809523809523808
+funder,Bill and Melinda Gates Foundation,recipient_institution,21,5,16,0.23809523809523808
+funder,Bill and Melinda Gates Foundation,description,21,0,21,0.0
+funder,Bill and Melinda Gates Foundation,research_classification,21,4,17,0.19047619047619047
+funder,Bill and Melinda Gates Foundation,primary_topic,21,1,20,0.047619047619047616
+funder,Bill and Melinda Gates Foundation,start_date,21,0,21,0.0
+funder,Bill and Melinda Gates Foundation,end_date,21,0,21,0.0
+start_year,2015,amount_usd,57,6,51,0.10526315789473684
+start_year,2015,recipient_country,57,46,11,0.8070175438596491
+start_year,2015,institution_country,57,13,44,0.22807017543859648
+start_year,2015,recipient_institution,57,13,44,0.22807017543859648
+start_year,2015,description,57,8,49,0.14035087719298245
+start_year,2015,research_classification,57,6,51,0.10526315789473684
+start_year,2015,primary_topic,57,0,57,0.0
+start_year,2015,start_date,57,3,54,0.05263157894736842
+start_year,2015,end_date,57,8,49,0.14035087719298245
+provenance,"""gates_foundation""",amount_usd,21,0,21,0.0
+provenance,"""gates_foundation""",recipient_country,21,0,21,0.0
+provenance,"""gates_foundation""",institution_country,21,5,16,0.23809523809523808
+provenance,"""gates_foundation""",recipient_institution,21,5,16,0.23809523809523808
+provenance,"""gates_foundation""",description,21,0,21,0.0
+provenance,"""gates_foundation""",research_classification,21,4,17,0.19047619047619047
+provenance,"""gates_foundation""",primary_topic,21,1,20,0.047619047619047616
+provenance,"""gates_foundation""",start_date,21,0,21,0.0
+provenance,"""gates_foundation""",end_date,21,0,21,0.0
+funder,Japan Society for the Promotion of Science,amount_usd,44,0,44,0.0
+funder,Japan Society for the Promotion of Science,recipient_country,44,44,0,1.0
+funder,Japan Society for the Promotion of Science,institution_country,44,0,44,0.0
+funder,Japan Society for the Promotion of Science,recipient_institution,44,0,44,0.0
+funder,Japan Society for the Promotion of Science,description,44,0,44,0.0
+funder,Japan Society for the Promotion of Science,research_classification,44,0,44,0.0
+funder,Japan Society for the Promotion of Science,primary_topic,44,0,44,0.0
+funder,Japan Society for the Promotion of Science,start_date,44,0,44,0.0
+funder,Japan Society for the Promotion of Science,end_date,44,0,44,0.0
+provenance,"""kaken""",amount_usd,44,0,44,0.0
+provenance,"""kaken""",recipient_country,44,44,0,1.0
+provenance,"""kaken""",institution_country,44,0,44,0.0
+provenance,"""kaken""",recipient_institution,44,0,44,0.0
+provenance,"""kaken""",description,44,0,44,0.0
+provenance,"""kaken""",research_classification,44,0,44,0.0
+provenance,"""kaken""",primary_topic,44,0,44,0.0
+provenance,"""kaken""",start_date,44,0,44,0.0
+provenance,"""kaken""",end_date,44,0,44,0.0
+funder,American Diabetes Association,amount_usd,1,1,0,1.0
+funder,American Diabetes Association,recipient_country,1,1,0,1.0
+funder,American Diabetes Association,institution_country,1,0,1,0.0
+funder,American Diabetes Association,recipient_institution,1,0,1,0.0
+funder,American Diabetes Association,description,1,0,1,0.0
+funder,American Diabetes Association,research_classification,1,0,1,0.0
+funder,American Diabetes Association,primary_topic,1,0,1,0.0
+funder,American Diabetes Association,start_date,1,0,1,0.0
+funder,American Diabetes Association,end_date,1,0,1,0.0
+start_year,2023,amount_usd,51,8,43,0.1568627450980392
+start_year,2023,recipient_country,51,45,6,0.8823529411764706
+start_year,2023,institution_country,51,9,42,0.17647058823529413
+start_year,2023,recipient_institution,51,9,42,0.17647058823529413
+start_year,2023,description,51,8,43,0.1568627450980392
+start_year,2023,research_classification,51,8,43,0.1568627450980392
+start_year,2023,primary_topic,51,0,51,0.0
+start_year,2023,start_date,51,3,48,0.058823529411764705
+start_year,2023,end_date,51,9,42,0.17647058823529413
+provenance,"""ada_research_database""",amount_usd,1,1,0,1.0
+provenance,"""ada_research_database""",recipient_country,1,1,0,1.0
+provenance,"""ada_research_database""",institution_country,1,0,1,0.0
+provenance,"""ada_research_database""",recipient_institution,1,0,1,0.0
+provenance,"""ada_research_database""",description,1,0,1,0.0
+provenance,"""ada_research_database""",research_classification,1,0,1,0.0
+provenance,"""ada_research_database""",primary_topic,1,0,1,0.0
+provenance,"""ada_research_database""",start_date,1,0,1,0.0
+provenance,"""ada_research_database""",end_date,1,0,1,0.0
+start_year,2021,amount_usd,59,6,53,0.1016949152542373
+start_year,2021,recipient_country,59,54,5,0.9152542372881356
+start_year,2021,institution_country,59,13,46,0.22033898305084745
+start_year,2021,recipient_institution,59,13,46,0.22033898305084745
+start_year,2021,description,59,10,49,0.1694915254237288
+start_year,2021,research_classification,59,6,53,0.1016949152542373
+start_year,2021,primary_topic,59,0,59,0.0
+start_year,2021,start_date,59,4,55,0.06779661016949153
+start_year,2021,end_date,59,10,49,0.1694915254237288
+funder,Medical Research Future Fund,amount_usd,1,0,1,0.0
+funder,Medical Research Future Fund,recipient_country,1,1,0,1.0
+funder,Medical Research Future Fund,institution_country,1,0,1,0.0
+funder,Medical Research Future Fund,recipient_institution,1,0,1,0.0
+funder,Medical Research Future Fund,description,1,0,1,0.0
+funder,Medical Research Future Fund,research_classification,1,0,1,0.0
+funder,Medical Research Future Fund,primary_topic,1,0,1,0.0
+funder,Medical Research Future Fund,start_date,1,0,1,0.0
+funder,Medical Research Future Fund,end_date,1,0,1,0.0
+start_year,2020,amount_usd,58,9,49,0.15517241379310345
+start_year,2020,recipient_country,58,52,6,0.896551724137931
+start_year,2020,institution_country,58,7,51,0.1206896551724138
+start_year,2020,recipient_institution,58,7,51,0.1206896551724138
+start_year,2020,description,58,9,49,0.15517241379310345
+start_year,2020,research_classification,58,4,54,0.06896551724137931
+start_year,2020,primary_topic,58,0,58,0.0
+start_year,2020,start_date,58,3,55,0.05172413793103448
+start_year,2020,end_date,58,8,50,0.13793103448275862
+provenance,"""mrff""",amount_usd,1,0,1,0.0
+provenance,"""mrff""",recipient_country,1,1,0,1.0
+provenance,"""mrff""",institution_country,1,0,1,0.0
+provenance,"""mrff""",recipient_institution,1,0,1,0.0
+provenance,"""mrff""",description,1,0,1,0.0
+provenance,"""mrff""",research_classification,1,0,1,0.0
+provenance,"""mrff""",primary_topic,1,0,1,0.0
+provenance,"""mrff""",start_date,1,0,1,0.0
+provenance,"""mrff""",end_date,1,0,1,0.0
+funder,Government of Ontario,amount_usd,2,0,2,0.0
+funder,Government of Ontario,recipient_country,2,2,0,1.0
+funder,Government of Ontario,institution_country,2,0,2,0.0
+funder,Government of Ontario,recipient_institution,2,0,2,0.0
+funder,Government of Ontario,description,2,0,2,0.0
+funder,Government of Ontario,research_classification,2,2,0,1.0
+funder,Government of Ontario,primary_topic,2,0,2,0.0
+funder,Government of Ontario,start_date,2,0,2,0.0
+funder,Government of Ontario,end_date,2,2,0,1.0
+provenance,"""ontario_research_funding_summary""",amount_usd,2,0,2,0.0
+provenance,"""ontario_research_funding_summary""",recipient_country,2,2,0,1.0
+provenance,"""ontario_research_funding_summary""",institution_country,2,0,2,0.0
+provenance,"""ontario_research_funding_summary""",recipient_institution,2,0,2,0.0
+provenance,"""ontario_research_funding_summary""",description,2,0,2,0.0
+provenance,"""ontario_research_funding_summary""",research_classification,2,2,0,1.0
+provenance,"""ontario_research_funding_summary""",primary_topic,2,0,2,0.0
+provenance,"""ontario_research_funding_summary""",start_date,2,0,2,0.0
+provenance,"""ontario_research_funding_summary""",end_date,2,2,0,1.0
+funder,Health Research Council of New Zealand,amount_usd,2,0,2,0.0
+funder,Health Research Council of New Zealand,recipient_country,2,2,0,1.0
+funder,Health Research Council of New Zealand,institution_country,2,0,2,0.0
+funder,Health Research Council of New Zealand,recipient_institution,2,0,2,0.0
+funder,Health Research Council of New Zealand,description,2,0,2,0.0
+funder,Health Research Council of New Zealand,research_classification,2,0,2,0.0
+funder,Health Research Council of New Zealand,primary_topic,2,0,2,0.0
+funder,Health Research Council of New Zealand,start_date,2,2,0,1.0
+funder,Health Research Council of New Zealand,end_date,2,2,0,1.0
+provenance,"""hrc_research_repository""",amount_usd,2,0,2,0.0
+provenance,"""hrc_research_repository""",recipient_country,2,2,0,1.0
+provenance,"""hrc_research_repository""",institution_country,2,0,2,0.0
+provenance,"""hrc_research_repository""",recipient_institution,2,0,2,0.0
+provenance,"""hrc_research_repository""",description,2,0,2,0.0
+provenance,"""hrc_research_repository""",research_classification,2,0,2,0.0
+provenance,"""hrc_research_repository""",primary_topic,2,0,2,0.0
+provenance,"""hrc_research_repository""",start_date,2,2,0,1.0
+provenance,"""hrc_research_repository""",end_date,2,2,0,1.0
+funder,Congressionally Directed Medical Research Programs,amount_usd,4,0,4,0.0
+funder,Congressionally Directed Medical Research Programs,recipient_country,4,4,0,1.0
+funder,Congressionally Directed Medical Research Programs,institution_country,4,0,4,0.0
+funder,Congressionally Directed Medical Research Programs,recipient_institution,4,0,4,0.0
+funder,Congressionally Directed Medical Research Programs,description,4,0,4,0.0
+funder,Congressionally Directed Medical Research Programs,research_classification,4,0,4,0.0
+funder,Congressionally Directed Medical Research Programs,primary_topic,4,0,4,0.0
+funder,Congressionally Directed Medical Research Programs,start_date,4,0,4,0.0
+funder,Congressionally Directed Medical Research Programs,end_date,4,0,4,0.0
+provenance,"""dimensions_cdmrp""",amount_usd,4,0,4,0.0
+provenance,"""dimensions_cdmrp""",recipient_country,4,4,0,1.0
+provenance,"""dimensions_cdmrp""",institution_country,4,0,4,0.0
+provenance,"""dimensions_cdmrp""",recipient_institution,4,0,4,0.0
+provenance,"""dimensions_cdmrp""",description,4,0,4,0.0
+provenance,"""dimensions_cdmrp""",research_classification,4,0,4,0.0
+provenance,"""dimensions_cdmrp""",primary_topic,4,0,4,0.0
+provenance,"""dimensions_cdmrp""",start_date,4,0,4,0.0
+provenance,"""dimensions_cdmrp""",end_date,4,0,4,0.0
+funder,"National Heart, Lung, and Blood Institute",amount_usd,4,2,2,0.5
+funder,"National Heart, Lung, and Blood Institute",recipient_country,4,4,0,1.0
+funder,"National Heart, Lung, and Blood Institute",institution_country,4,0,4,0.0
+funder,"National Heart, Lung, and Blood Institute",recipient_institution,4,0,4,0.0
+funder,"National Heart, Lung, and Blood Institute",description,4,0,4,0.0
+funder,"National Heart, Lung, and Blood Institute",research_classification,4,0,4,0.0
+funder,"National Heart, Lung, and Blood Institute",primary_topic,4,0,4,0.0
+funder,"National Heart, Lung, and Blood Institute",start_date,4,0,4,0.0
+funder,"National Heart, Lung, and Blood Institute",end_date,4,0,4,0.0
+hierarchy,recorded_child,amount_usd,49,16,33,0.32653061224489793
+hierarchy,recorded_child,recipient_country,49,49,0,1.0
+hierarchy,recorded_child,institution_country,49,6,43,0.12244897959183673
+hierarchy,recorded_child,recipient_institution,49,6,43,0.12244897959183673
+hierarchy,recorded_child,description,49,35,14,0.7142857142857143
+hierarchy,recorded_child,research_classification,49,28,21,0.5714285714285714
+hierarchy,recorded_child,primary_topic,49,0,49,0.0
+hierarchy,recorded_child,start_date,49,0,49,0.0
+hierarchy,recorded_child,end_date,49,33,16,0.673469387755102
+funder,Health Foundation,amount_usd,1,1,0,1.0
+funder,Health Foundation,recipient_country,1,1,0,1.0
+funder,Health Foundation,institution_country,1,1,0,1.0
+funder,Health Foundation,recipient_institution,1,1,0,1.0
+funder,Health Foundation,description,1,0,1,0.0
+funder,Health Foundation,research_classification,1,1,0,1.0
+funder,Health Foundation,primary_topic,1,0,1,0.0
+funder,Health Foundation,start_date,1,1,0,1.0
+funder,Health Foundation,end_date,1,1,0,1.0
+start_year,2024,amount_usd,54,3,51,0.05555555555555555
+start_year,2024,recipient_country,54,39,15,0.7222222222222222
+start_year,2024,institution_country,54,10,44,0.18518518518518517
+start_year,2024,recipient_institution,54,10,44,0.18518518518518517
+start_year,2024,description,54,3,51,0.05555555555555555
+start_year,2024,research_classification,54,3,51,0.05555555555555555
+start_year,2024,primary_topic,54,2,52,0.037037037037037035
+start_year,2024,start_date,54,2,52,0.037037037037037035
+start_year,2024,end_date,54,3,51,0.05555555555555555
+provenance,"""health_foundation""",amount_usd,1,1,0,1.0
+provenance,"""health_foundation""",recipient_country,1,1,0,1.0
+provenance,"""health_foundation""",institution_country,1,1,0,1.0
+provenance,"""health_foundation""",recipient_institution,1,1,0,1.0
+provenance,"""health_foundation""",description,1,0,1,0.0
+provenance,"""health_foundation""",research_classification,1,1,0,1.0
+provenance,"""health_foundation""",primary_topic,1,0,1,0.0
+provenance,"""health_foundation""",start_date,1,1,0,1.0
+provenance,"""health_foundation""",end_date,1,1,0,1.0
+funder,ZonMw,amount_usd,2,2,0,1.0
+funder,ZonMw,recipient_country,2,2,0,1.0
+funder,ZonMw,institution_country,2,0,2,0.0
+funder,ZonMw,recipient_institution,2,0,2,0.0
+funder,ZonMw,description,2,0,2,0.0
+funder,ZonMw,research_classification,2,0,2,0.0
+funder,ZonMw,primary_topic,2,0,2,0.0
+funder,ZonMw,start_date,2,0,2,0.0
+funder,ZonMw,end_date,2,0,2,0.0
+funder,American Heart Association,amount_usd,4,0,4,0.0
+funder,American Heart Association,recipient_country,4,4,0,1.0
+funder,American Heart Association,institution_country,4,0,4,0.0
+funder,American Heart Association,recipient_institution,4,0,4,0.0
+funder,American Heart Association,description,4,0,4,0.0
+funder,American Heart Association,research_classification,4,0,4,0.0
+funder,American Heart Association,primary_topic,4,0,4,0.0
+funder,American Heart Association,start_date,4,0,4,0.0
+funder,American Heart Association,end_date,4,0,4,0.0
+provenance,"""aha_report_builder""",amount_usd,4,0,4,0.0
+provenance,"""aha_report_builder""",recipient_country,4,4,0,1.0
+provenance,"""aha_report_builder""",institution_country,4,0,4,0.0
+provenance,"""aha_report_builder""",recipient_institution,4,0,4,0.0
+provenance,"""aha_report_builder""",description,4,0,4,0.0
+provenance,"""aha_report_builder""",research_classification,4,0,4,0.0
+provenance,"""aha_report_builder""",primary_topic,4,0,4,0.0
+provenance,"""aha_report_builder""",start_date,4,0,4,0.0
+provenance,"""aha_report_builder""",end_date,4,0,4,0.0
+funder,Eunice Kennedy Shriver National Institute of Child Health and Human Development,amount_usd,13,2,11,0.15384615384615385
+funder,Eunice Kennedy Shriver National Institute of Child Health and Human Development,recipient_country,13,13,0,1.0
+funder,Eunice Kennedy Shriver National Institute of Child Health and Human Development,institution_country,13,0,13,0.0
+funder,Eunice Kennedy Shriver National Institute of Child Health and Human Development,recipient_institution,13,0,13,0.0
+funder,Eunice Kennedy Shriver National Institute of Child Health and Human Development,description,13,0,13,0.0
+funder,Eunice Kennedy Shriver National Institute of Child Health and Human Development,research_classification,13,0,13,0.0
+funder,Eunice Kennedy Shriver National Institute of Child Health and Human Development,primary_topic,13,0,13,0.0
+funder,Eunice Kennedy Shriver National Institute of Child Health and Human Development,start_date,13,0,13,0.0
+funder,Eunice Kennedy Shriver National Institute of Child Health and Human Development,end_date,13,0,13,0.0
+funder,Social Sciences and Humanities Research Council of Canada,amount_usd,5,0,5,0.0
+funder,Social Sciences and Humanities Research Council of Canada,recipient_country,5,5,0,1.0
+funder,Social Sciences and Humanities Research Council of Canada,institution_country,5,0,5,0.0
+funder,Social Sciences and Humanities Research Council of Canada,recipient_institution,5,0,5,0.0
+funder,Social Sciences and Humanities Research Council of Canada,description,5,5,0,1.0
+funder,Social Sciences and Humanities Research Council of Canada,research_classification,5,0,5,0.0
+funder,Social Sciences and Humanities Research Council of Canada,primary_topic,5,0,5,0.0
+funder,Social Sciences and Humanities Research Council of Canada,start_date,5,0,5,0.0
+funder,Social Sciences and Humanities Research Council of Canada,end_date,5,5,0,1.0
+provenance,"""sshrc_opendata""",amount_usd,5,0,5,0.0
+provenance,"""sshrc_opendata""",recipient_country,5,5,0,1.0
+provenance,"""sshrc_opendata""",institution_country,5,0,5,0.0
+provenance,"""sshrc_opendata""",recipient_institution,5,0,5,0.0
+provenance,"""sshrc_opendata""",description,5,5,0,1.0
+provenance,"""sshrc_opendata""",research_classification,5,0,5,0.0
+provenance,"""sshrc_opendata""",primary_topic,5,0,5,0.0
+provenance,"""sshrc_opendata""",start_date,5,0,5,0.0
+provenance,"""sshrc_opendata""",end_date,5,5,0,1.0
+funder,National Science Foundation,amount_usd,12,0,12,0.0
+funder,National Science Foundation,recipient_country,12,12,0,1.0
+funder,National Science Foundation,institution_country,12,1,11,0.08333333333333333
+funder,National Science Foundation,recipient_institution,12,1,11,0.08333333333333333
+funder,National Science Foundation,description,12,0,12,0.0
+funder,National Science Foundation,research_classification,12,0,12,0.0
+funder,National Science Foundation,primary_topic,12,0,12,0.0
+funder,National Science Foundation,start_date,12,0,12,0.0
+funder,National Science Foundation,end_date,12,0,12,0.0
+provenance,"""nsf_award_search""",amount_usd,12,0,12,0.0
+provenance,"""nsf_award_search""",recipient_country,12,12,0,1.0
+provenance,"""nsf_award_search""",institution_country,12,1,11,0.08333333333333333
+provenance,"""nsf_award_search""",recipient_institution,12,1,11,0.08333333333333333
+provenance,"""nsf_award_search""",description,12,0,12,0.0
+provenance,"""nsf_award_search""",research_classification,12,0,12,0.0
+provenance,"""nsf_award_search""",primary_topic,12,0,12,0.0
+provenance,"""nsf_award_search""",start_date,12,0,12,0.0
+provenance,"""nsf_award_search""",end_date,12,0,12,0.0
+funder,"Research Grants Council, University Grants Committee",amount_usd,2,0,2,0.0
+funder,"Research Grants Council, University Grants Committee",recipient_country,2,2,0,1.0
+funder,"Research Grants Council, University Grants Committee",institution_country,2,0,2,0.0
+funder,"Research Grants Council, University Grants Committee",recipient_institution,2,0,2,0.0
+funder,"Research Grants Council, University Grants Committee",description,2,0,2,0.0
+funder,"Research Grants Council, University Grants Committee",research_classification,2,0,2,0.0
+funder,"Research Grants Council, University Grants Committee",primary_topic,2,0,2,0.0
+funder,"Research Grants Council, University Grants Committee",start_date,2,2,0,1.0
+funder,"Research Grants Council, University Grants Committee",end_date,2,0,2,0.0
+provenance,"""rgc_hk_project_enquiry""",amount_usd,2,0,2,0.0
+provenance,"""rgc_hk_project_enquiry""",recipient_country,2,2,0,1.0
+provenance,"""rgc_hk_project_enquiry""",institution_country,2,0,2,0.0
+provenance,"""rgc_hk_project_enquiry""",recipient_institution,2,0,2,0.0
+provenance,"""rgc_hk_project_enquiry""",description,2,0,2,0.0
+provenance,"""rgc_hk_project_enquiry""",research_classification,2,0,2,0.0
+provenance,"""rgc_hk_project_enquiry""",primary_topic,2,0,2,0.0
+provenance,"""rgc_hk_project_enquiry""",start_date,2,2,0,1.0
+provenance,"""rgc_hk_project_enquiry""",end_date,2,0,2,0.0
+funder,Biotechnology and Biological Sciences Research Council,amount_usd,10,0,10,0.0
+funder,Biotechnology and Biological Sciences Research Council,recipient_country,10,0,10,0.0
+funder,Biotechnology and Biological Sciences Research Council,institution_country,10,3,7,0.3
+funder,Biotechnology and Biological Sciences Research Council,recipient_institution,10,3,7,0.3
+funder,Biotechnology and Biological Sciences Research Council,description,10,0,10,0.0
+funder,Biotechnology and Biological Sciences Research Council,research_classification,10,0,10,0.0
+funder,Biotechnology and Biological Sciences Research Council,primary_topic,10,0,10,0.0
+funder,Biotechnology and Biological Sciences Research Council,start_date,10,0,10,0.0
+funder,Biotechnology and Biological Sciences Research Council,end_date,10,0,10,0.0
+provenance,"""gateway_to_research""",amount_usd,29,0,29,0.0
+provenance,"""gateway_to_research""",recipient_country,29,1,28,0.034482758620689655
+provenance,"""gateway_to_research""",institution_country,29,9,20,0.3103448275862069
+provenance,"""gateway_to_research""",recipient_institution,29,9,20,0.3103448275862069
+provenance,"""gateway_to_research""",description,29,0,29,0.0
+provenance,"""gateway_to_research""",research_classification,29,0,29,0.0
+provenance,"""gateway_to_research""",primary_topic,29,0,29,0.0
+provenance,"""gateway_to_research""",start_date,29,0,29,0.0
+provenance,"""gateway_to_research""",end_date,29,0,29,0.0
+funder,National Institute of Nursing Research,amount_usd,2,0,2,0.0
+funder,National Institute of Nursing Research,recipient_country,2,2,0,1.0
+funder,National Institute of Nursing Research,institution_country,2,0,2,0.0
+funder,National Institute of Nursing Research,recipient_institution,2,0,2,0.0
+funder,National Institute of Nursing Research,description,2,0,2,0.0
+funder,National Institute of Nursing Research,research_classification,2,0,2,0.0
+funder,National Institute of Nursing Research,primary_topic,2,0,2,0.0
+funder,National Institute of Nursing Research,start_date,2,0,2,0.0
+funder,National Institute of Nursing Research,end_date,2,0,2,0.0
+funder,National Institute on Deafness and Other Communication Disorders,amount_usd,3,0,3,0.0
+funder,National Institute on Deafness and Other Communication Disorders,recipient_country,3,3,0,1.0
+funder,National Institute on Deafness and Other Communication Disorders,institution_country,3,0,3,0.0
+funder,National Institute on Deafness and Other Communication Disorders,recipient_institution,3,0,3,0.0
+funder,National Institute on Deafness and Other Communication Disorders,description,3,0,3,0.0
+funder,National Institute on Deafness and Other Communication Disorders,research_classification,3,0,3,0.0
+funder,National Institute on Deafness and Other Communication Disorders,primary_topic,3,0,3,0.0
+funder,National Institute on Deafness and Other Communication Disorders,start_date,3,0,3,0.0
+funder,National Institute on Deafness and Other Communication Disorders,end_date,3,0,3,0.0
+start_year,2022,amount_usd,57,10,47,0.17543859649122806
+start_year,2022,recipient_country,57,45,12,0.7894736842105263
+start_year,2022,institution_country,57,11,46,0.19298245614035087
+start_year,2022,recipient_institution,57,11,46,0.19298245614035087
+start_year,2022,description,57,6,51,0.10526315789473684
+start_year,2022,research_classification,57,4,53,0.07017543859649122
+start_year,2022,primary_topic,57,1,56,0.017543859649122806
+start_year,2022,start_date,57,2,55,0.03508771929824561
+start_year,2022,end_date,57,10,47,0.17543859649122806
+funder,United States Agency for International Development,amount_usd,3,0,3,0.0
+funder,United States Agency for International Development,recipient_country,3,0,3,0.0
+funder,United States Agency for International Development,institution_country,3,3,0,1.0
+funder,United States Agency for International Development,recipient_institution,3,3,0,1.0
+funder,United States Agency for International Development,description,3,0,3,0.0
+funder,United States Agency for International Development,research_classification,3,3,0,1.0
+funder,United States Agency for International Development,primary_topic,3,0,3,0.0
+funder,United States Agency for International Development,start_date,3,0,3,0.0
+funder,United States Agency for International Development,end_date,3,0,3,0.0
+provenance,"""usaspending_usaid""",amount_usd,3,0,3,0.0
+provenance,"""usaspending_usaid""",recipient_country,3,0,3,0.0
+provenance,"""usaspending_usaid""",institution_country,3,3,0,1.0
+provenance,"""usaspending_usaid""",recipient_institution,3,3,0,1.0
+provenance,"""usaspending_usaid""",description,3,0,3,0.0
+provenance,"""usaspending_usaid""",research_classification,3,3,0,1.0
+provenance,"""usaspending_usaid""",primary_topic,3,0,3,0.0
+provenance,"""usaspending_usaid""",start_date,3,0,3,0.0
+provenance,"""usaspending_usaid""",end_date,3,0,3,0.0
+funder,National Institute of Arthritis and Musculoskeletal and Skin Diseases,amount_usd,1,0,1,0.0
+funder,National Institute of Arthritis and Musculoskeletal and Skin Diseases,recipient_country,1,1,0,1.0
+funder,National Institute of Arthritis and Musculoskeletal and Skin Diseases,institution_country,1,0,1,0.0
+funder,National Institute of Arthritis and Musculoskeletal and Skin Diseases,recipient_institution,1,0,1,0.0
+funder,National Institute of Arthritis and Musculoskeletal and Skin Diseases,description,1,0,1,0.0
+funder,National Institute of Arthritis and Musculoskeletal and Skin Diseases,research_classification,1,0,1,0.0
+funder,National Institute of Arthritis and Musculoskeletal and Skin Diseases,primary_topic,1,0,1,0.0
+funder,National Institute of Arthritis and Musculoskeletal and Skin Diseases,start_date,1,0,1,0.0
+funder,National Institute of Arthritis and Musculoskeletal and Skin Diseases,end_date,1,0,1,0.0
+funder,National Institute of Mental Health,amount_usd,14,0,14,0.0
+funder,National Institute of Mental Health,recipient_country,14,14,0,1.0
+funder,National Institute of Mental Health,institution_country,14,0,14,0.0
+funder,National Institute of Mental Health,recipient_institution,14,0,14,0.0
+funder,National Institute of Mental Health,description,14,0,14,0.0
+funder,National Institute of Mental Health,research_classification,14,0,14,0.0
+funder,National Institute of Mental Health,primary_topic,14,0,14,0.0
+funder,National Institute of Mental Health,start_date,14,0,14,0.0
+funder,National Institute of Mental Health,end_date,14,0,14,0.0
+funder,William and Flora Hewlett Foundation,amount_usd,1,0,1,0.0
+funder,William and Flora Hewlett Foundation,recipient_country,1,1,0,1.0
+funder,William and Flora Hewlett Foundation,institution_country,1,0,1,0.0
+funder,William and Flora Hewlett Foundation,recipient_institution,1,0,1,0.0
+funder,William and Flora Hewlett Foundation,description,1,0,1,0.0
+funder,William and Flora Hewlett Foundation,research_classification,1,1,0,1.0
+funder,William and Flora Hewlett Foundation,primary_topic,1,0,1,0.0
+funder,William and Flora Hewlett Foundation,start_date,1,0,1,0.0
+funder,William and Flora Hewlett Foundation,end_date,1,0,1,0.0
+provenance,"""hewlett_facetwp""",amount_usd,1,0,1,0.0
+provenance,"""hewlett_facetwp""",recipient_country,1,1,0,1.0
+provenance,"""hewlett_facetwp""",institution_country,1,0,1,0.0
+provenance,"""hewlett_facetwp""",recipient_institution,1,0,1,0.0
+provenance,"""hewlett_facetwp""",description,1,0,1,0.0
+provenance,"""hewlett_facetwp""",research_classification,1,1,0,1.0
+provenance,"""hewlett_facetwp""",primary_topic,1,0,1,0.0
+provenance,"""hewlett_facetwp""",start_date,1,0,1,0.0
+provenance,"""hewlett_facetwp""",end_date,1,0,1,0.0
+funder,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",amount_usd,1,0,1,0.0
+funder,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",recipient_country,1,1,0,1.0
+funder,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",institution_country,1,0,1,0.0
+funder,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",recipient_institution,1,0,1,0.0
+funder,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",description,1,0,1,0.0
+funder,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",research_classification,1,0,1,0.0
+funder,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",primary_topic,1,0,1,0.0
+funder,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",start_date,1,0,1,0.0
+funder,"Forskningsrådet om Hälsa, Arbetsliv och Välfärd",end_date,1,0,1,0.0
+provenance,"""forte""",amount_usd,1,0,1,0.0
+provenance,"""forte""",recipient_country,1,1,0,1.0
+provenance,"""forte""",institution_country,1,0,1,0.0
+provenance,"""forte""",recipient_institution,1,0,1,0.0
+provenance,"""forte""",description,1,0,1,0.0
+provenance,"""forte""",research_classification,1,0,1,0.0
+provenance,"""forte""",primary_topic,1,0,1,0.0
+provenance,"""forte""",start_date,1,0,1,0.0
+provenance,"""forte""",end_date,1,0,1,0.0
+funder,National Human Genome Research Institute,amount_usd,1,0,1,0.0
+funder,National Human Genome Research Institute,recipient_country,1,1,0,1.0
+funder,National Human Genome Research Institute,institution_country,1,0,1,0.0
+funder,National Human Genome Research Institute,recipient_institution,1,0,1,0.0
+funder,National Human Genome Research Institute,description,1,0,1,0.0
+funder,National Human Genome Research Institute,research_classification,1,0,1,0.0
+funder,National Human Genome Research Institute,primary_topic,1,0,1,0.0
+funder,National Human Genome Research Institute,start_date,1,0,1,0.0
+funder,National Human Genome Research Institute,end_date,1,0,1,0.0
+funder,Economic and Social Research Council,amount_usd,2,0,2,0.0
+funder,Economic and Social Research Council,recipient_country,2,0,2,0.0
+funder,Economic and Social Research Council,institution_country,2,2,0,1.0
+funder,Economic and Social Research Council,recipient_institution,2,2,0,1.0
+funder,Economic and Social Research Council,description,2,0,2,0.0
+funder,Economic and Social Research Council,research_classification,2,0,2,0.0
+funder,Economic and Social Research Council,primary_topic,2,0,2,0.0
+funder,Economic and Social Research Council,start_date,2,0,2,0.0
+funder,Economic and Social Research Council,end_date,2,0,2,0.0
+funder,Canadian Institutes of Health Research,amount_usd,26,0,26,0.0
+funder,Canadian Institutes of Health Research,recipient_country,26,26,0,1.0
+funder,Canadian Institutes of Health Research,institution_country,26,4,22,0.15384615384615385
+funder,Canadian Institutes of Health Research,recipient_institution,26,4,22,0.15384615384615385
+funder,Canadian Institutes of Health Research,description,26,0,26,0.0
+funder,Canadian Institutes of Health Research,research_classification,26,0,26,0.0
+funder,Canadian Institutes of Health Research,primary_topic,26,0,26,0.0
+funder,Canadian Institutes of Health Research,start_date,26,0,26,0.0
+funder,Canadian Institutes of Health Research,end_date,26,0,26,0.0
+provenance,"""cihr_opendata""",amount_usd,26,0,26,0.0
+provenance,"""cihr_opendata""",recipient_country,26,26,0,1.0
+provenance,"""cihr_opendata""",institution_country,26,4,22,0.15384615384615385
+provenance,"""cihr_opendata""",recipient_institution,26,4,22,0.15384615384615385
+provenance,"""cihr_opendata""",description,26,0,26,0.0
+provenance,"""cihr_opendata""",research_classification,26,0,26,0.0
+provenance,"""cihr_opendata""",primary_topic,26,0,26,0.0
+provenance,"""cihr_opendata""",start_date,26,0,26,0.0
+provenance,"""cihr_opendata""",end_date,26,0,26,0.0
+funder,Natural Sciences and Engineering Research Council of Canada,amount_usd,2,0,2,0.0
+funder,Natural Sciences and Engineering Research Council of Canada,recipient_country,2,2,0,1.0
+funder,Natural Sciences and Engineering Research Council of Canada,institution_country,2,0,2,0.0
+funder,Natural Sciences and Engineering Research Council of Canada,recipient_institution,2,0,2,0.0
+funder,Natural Sciences and Engineering Research Council of Canada,description,2,0,2,0.0
+funder,Natural Sciences and Engineering Research Council of Canada,research_classification,2,0,2,0.0
+funder,Natural Sciences and Engineering Research Council of Canada,primary_topic,2,0,2,0.0
+funder,Natural Sciences and Engineering Research Council of Canada,start_date,2,0,2,0.0
+funder,Natural Sciences and Engineering Research Council of Canada,end_date,2,0,2,0.0
+provenance,"""nserc_open_data""",amount_usd,2,0,2,0.0
+provenance,"""nserc_open_data""",recipient_country,2,2,0,1.0
+provenance,"""nserc_open_data""",institution_country,2,0,2,0.0
+provenance,"""nserc_open_data""",recipient_institution,2,0,2,0.0
+provenance,"""nserc_open_data""",description,2,0,2,0.0
+provenance,"""nserc_open_data""",research_classification,2,0,2,0.0
+provenance,"""nserc_open_data""",primary_topic,2,0,2,0.0
+provenance,"""nserc_open_data""",start_date,2,0,2,0.0
+provenance,"""nserc_open_data""",end_date,2,0,2,0.0
+funder,National Institute of General Medical Sciences,amount_usd,3,1,2,0.3333333333333333
+funder,National Institute of General Medical Sciences,recipient_country,3,3,0,1.0
+funder,National Institute of General Medical Sciences,institution_country,3,0,3,0.0
+funder,National Institute of General Medical Sciences,recipient_institution,3,0,3,0.0
+funder,National Institute of General Medical Sciences,description,3,0,3,0.0
+funder,National Institute of General Medical Sciences,research_classification,3,0,3,0.0
+funder,National Institute of General Medical Sciences,primary_topic,3,0,3,0.0
+funder,National Institute of General Medical Sciences,start_date,3,0,3,0.0
+funder,National Institute of General Medical Sciences,end_date,3,0,3,0.0
+funder,National Institute on Minority Health and Health Disparities,amount_usd,3,1,2,0.3333333333333333
+funder,National Institute on Minority Health and Health Disparities,recipient_country,3,3,0,1.0
+funder,National Institute on Minority Health and Health Disparities,institution_country,3,1,2,0.3333333333333333
+funder,National Institute on Minority Health and Health Disparities,recipient_institution,3,1,2,0.3333333333333333
+funder,National Institute on Minority Health and Health Disparities,description,3,0,3,0.0
+funder,National Institute on Minority Health and Health Disparities,research_classification,3,0,3,0.0
+funder,National Institute on Minority Health and Health Disparities,primary_topic,3,0,3,0.0
+funder,National Institute on Minority Health and Health Disparities,start_date,3,0,3,0.0
+funder,National Institute on Minority Health and Health Disparities,end_date,3,0,3,0.0
+funder,Vetenskapsrådet,amount_usd,5,0,5,0.0
+funder,Vetenskapsrådet,recipient_country,5,5,0,1.0
+funder,Vetenskapsrådet,institution_country,5,0,5,0.0
+funder,Vetenskapsrådet,recipient_institution,5,0,5,0.0
+funder,Vetenskapsrådet,description,5,0,5,0.0
+funder,Vetenskapsrådet,research_classification,5,0,5,0.0
+funder,Vetenskapsrådet,primary_topic,5,0,5,0.0
+funder,Vetenskapsrådet,start_date,5,0,5,0.0
+funder,Vetenskapsrådet,end_date,5,0,5,0.0
+provenance,"""swedish_research_council""",amount_usd,5,0,5,0.0
+provenance,"""swedish_research_council""",recipient_country,5,5,0,1.0
+provenance,"""swedish_research_council""",institution_country,5,0,5,0.0
+provenance,"""swedish_research_council""",recipient_institution,5,0,5,0.0
+provenance,"""swedish_research_council""",description,5,0,5,0.0
+provenance,"""swedish_research_council""",research_classification,5,0,5,0.0
+provenance,"""swedish_research_council""",primary_topic,5,0,5,0.0
+provenance,"""swedish_research_council""",start_date,5,0,5,0.0
+provenance,"""swedish_research_council""",end_date,5,0,5,0.0
+provenance,"""usaspending_cdc""",amount_usd,9,0,9,0.0
+provenance,"""usaspending_cdc""",recipient_country,9,0,9,0.0
+provenance,"""usaspending_cdc""",institution_country,9,9,0,1.0
+provenance,"""usaspending_cdc""",recipient_institution,9,9,0,1.0
+provenance,"""usaspending_cdc""",description,9,0,9,0.0
+provenance,"""usaspending_cdc""",research_classification,9,1,8,0.1111111111111111
+provenance,"""usaspending_cdc""",primary_topic,9,0,9,0.0
+provenance,"""usaspending_cdc""",start_date,9,0,9,0.0
+provenance,"""usaspending_cdc""",end_date,9,0,9,0.0
+funder,National Science and Technology Council,amount_usd,20,0,20,0.0
+funder,National Science and Technology Council,recipient_country,20,20,0,1.0
+funder,National Science and Technology Council,institution_country,20,13,7,0.65
+funder,National Science and Technology Council,recipient_institution,20,13,7,0.65
+funder,National Science and Technology Council,description,20,1,19,0.05
+funder,National Science and Technology Council,research_classification,20,0,20,0.0
+funder,National Science and Technology Council,primary_topic,20,0,20,0.0
+funder,National Science and Technology Council,start_date,20,20,0,1.0
+funder,National Science and Technology Council,end_date,20,20,0,1.0
+provenance,"""grb_most_projects""",amount_usd,18,0,18,0.0
+provenance,"""grb_most_projects""",recipient_country,18,18,0,1.0
+provenance,"""grb_most_projects""",institution_country,18,11,7,0.6111111111111112
+provenance,"""grb_most_projects""",recipient_institution,18,11,7,0.6111111111111112
+provenance,"""grb_most_projects""",description,18,1,17,0.05555555555555555
+provenance,"""grb_most_projects""",research_classification,18,0,18,0.0
+provenance,"""grb_most_projects""",primary_topic,18,0,18,0.0
+provenance,"""grb_most_projects""",start_date,18,18,0,1.0
+provenance,"""grb_most_projects""",end_date,18,18,0,1.0
+funder,Fundação de Amparo à Pesquisa do Estado de São Paulo,amount_usd,12,12,0,1.0
+funder,Fundação de Amparo à Pesquisa do Estado de São Paulo,recipient_country,12,12,0,1.0
+funder,Fundação de Amparo à Pesquisa do Estado de São Paulo,institution_country,12,0,12,0.0
+funder,Fundação de Amparo à Pesquisa do Estado de São Paulo,recipient_institution,12,0,12,0.0
+funder,Fundação de Amparo à Pesquisa do Estado de São Paulo,description,12,1,11,0.08333333333333333
+funder,Fundação de Amparo à Pesquisa do Estado de São Paulo,research_classification,12,0,12,0.0
+funder,Fundação de Amparo à Pesquisa do Estado de São Paulo,primary_topic,12,1,11,0.08333333333333333
+funder,Fundação de Amparo à Pesquisa do Estado de São Paulo,start_date,12,0,12,0.0
+funder,Fundação de Amparo à Pesquisa do Estado de São Paulo,end_date,12,0,12,0.0
+provenance,"""fapesp_bv""",amount_usd,12,12,0,1.0
+provenance,"""fapesp_bv""",recipient_country,12,12,0,1.0
+provenance,"""fapesp_bv""",institution_country,12,0,12,0.0
+provenance,"""fapesp_bv""",recipient_institution,12,0,12,0.0
+provenance,"""fapesp_bv""",description,12,1,11,0.08333333333333333
+provenance,"""fapesp_bv""",research_classification,12,0,12,0.0
+provenance,"""fapesp_bv""",primary_topic,12,1,11,0.08333333333333333
+provenance,"""fapesp_bv""",start_date,12,0,12,0.0
+provenance,"""fapesp_bv""",end_date,12,0,12,0.0
+funder,National Health and Medical Research Council,amount_usd,3,0,3,0.0
+funder,National Health and Medical Research Council,recipient_country,3,3,0,1.0
+funder,National Health and Medical Research Council,institution_country,3,0,3,0.0
+funder,National Health and Medical Research Council,recipient_institution,3,0,3,0.0
+funder,National Health and Medical Research Council,description,3,0,3,0.0
+funder,National Health and Medical Research Council,research_classification,3,0,3,0.0
+funder,National Health and Medical Research Council,primary_topic,3,0,3,0.0
+funder,National Health and Medical Research Council,start_date,3,0,3,0.0
+funder,National Health and Medical Research Council,end_date,3,0,3,0.0
+provenance,"""nhmrc""",amount_usd,3,0,3,0.0
+provenance,"""nhmrc""",recipient_country,3,3,0,1.0
+provenance,"""nhmrc""",institution_country,3,0,3,0.0
+provenance,"""nhmrc""",recipient_institution,3,0,3,0.0
+provenance,"""nhmrc""",description,3,0,3,0.0
+provenance,"""nhmrc""",research_classification,3,0,3,0.0
+provenance,"""nhmrc""",primary_topic,3,0,3,0.0
+provenance,"""nhmrc""",start_date,3,0,3,0.0
+provenance,"""nhmrc""",end_date,3,0,3,0.0
+funder,European Commission,amount_usd,6,0,6,0.0
+funder,European Commission,recipient_country,6,0,6,0.0
+funder,European Commission,institution_country,6,2,4,0.3333333333333333
+funder,European Commission,recipient_institution,6,2,4,0.3333333333333333
+funder,European Commission,description,6,0,6,0.0
+funder,European Commission,research_classification,6,0,6,0.0
+funder,European Commission,primary_topic,6,0,6,0.0
+funder,European Commission,start_date,6,0,6,0.0
+funder,European Commission,end_date,6,0,6,0.0
+provenance,"""cordis""",amount_usd,7,0,7,0.0
+provenance,"""cordis""",recipient_country,7,0,7,0.0
+provenance,"""cordis""",institution_country,7,2,5,0.2857142857142857
+provenance,"""cordis""",recipient_institution,7,2,5,0.2857142857142857
+provenance,"""cordis""",description,7,0,7,0.0
+provenance,"""cordis""",research_classification,7,0,7,0.0
+provenance,"""cordis""",primary_topic,7,0,7,0.0
+provenance,"""cordis""",start_date,7,0,7,0.0
+provenance,"""cordis""",end_date,7,0,7,0.0
+funder,National Institute for Health and Care Research,amount_usd,5,0,5,0.0
+funder,National Institute for Health and Care Research,recipient_country,5,5,0,1.0
+funder,National Institute for Health and Care Research,institution_country,5,0,5,0.0
+funder,National Institute for Health and Care Research,recipient_institution,5,0,5,0.0
+funder,National Institute for Health and Care Research,description,5,0,5,0.0
+funder,National Institute for Health and Care Research,research_classification,5,0,5,0.0
+funder,National Institute for Health and Care Research,primary_topic,5,0,5,0.0
+funder,National Institute for Health and Care Research,start_date,5,0,5,0.0
+funder,National Institute for Health and Care Research,end_date,5,0,5,0.0
+provenance,"""nihr""",amount_usd,4,0,4,0.0
+provenance,"""nihr""",recipient_country,4,4,0,1.0
+provenance,"""nihr""",institution_country,4,0,4,0.0
+provenance,"""nihr""",recipient_institution,4,0,4,0.0
+provenance,"""nihr""",description,4,0,4,0.0
+provenance,"""nihr""",research_classification,4,0,4,0.0
+provenance,"""nihr""",primary_topic,4,0,4,0.0
+provenance,"""nihr""",start_date,4,0,4,0.0
+provenance,"""nihr""",end_date,4,0,4,0.0
+funder,U.S. Food and Drug Administration,amount_usd,1,0,1,0.0
+funder,U.S. Food and Drug Administration,recipient_country,1,1,0,1.0
+funder,U.S. Food and Drug Administration,institution_country,1,1,0,1.0
+funder,U.S. Food and Drug Administration,recipient_institution,1,1,0,1.0
+funder,U.S. Food and Drug Administration,description,1,0,1,0.0
+funder,U.S. Food and Drug Administration,research_classification,1,0,1,0.0
+funder,U.S. Food and Drug Administration,primary_topic,1,0,1,0.0
+funder,U.S. Food and Drug Administration,start_date,1,0,1,0.0
+funder,U.S. Food and Drug Administration,end_date,1,0,1,0.0
+funder,Northwestern University,amount_usd,1,0,1,0.0
+funder,Northwestern University,recipient_country,1,1,0,1.0
+funder,Northwestern University,institution_country,1,0,1,0.0
+funder,Northwestern University,recipient_institution,1,0,1,0.0
+funder,Northwestern University,description,1,1,0,1.0
+funder,Northwestern University,research_classification,1,1,0,1.0
+funder,Northwestern University,primary_topic,1,0,1,0.0
+funder,Northwestern University,start_date,1,0,1,0.0
+funder,Northwestern University,end_date,1,1,0,1.0
+provenance,"""usaspending_subaward""",amount_usd,33,0,33,0.0
+provenance,"""usaspending_subaward""",recipient_country,33,33,0,1.0
+provenance,"""usaspending_subaward""",institution_country,33,4,29,0.12121212121212122
+provenance,"""usaspending_subaward""",recipient_institution,33,4,29,0.12121212121212122
+provenance,"""usaspending_subaward""",description,33,33,0,1.0
+provenance,"""usaspending_subaward""",research_classification,33,28,5,0.8484848484848485
+provenance,"""usaspending_subaward""",primary_topic,33,0,33,0.0
+provenance,"""usaspending_subaward""",start_date,33,0,33,0.0
+provenance,"""usaspending_subaward""",end_date,33,33,0,1.0
+funder,Austrian Science Fund,amount_usd,3,0,3,0.0
+funder,Austrian Science Fund,recipient_country,3,3,0,1.0
+funder,Austrian Science Fund,institution_country,3,0,3,0.0
+funder,Austrian Science Fund,recipient_institution,3,0,3,0.0
+funder,Austrian Science Fund,description,3,0,3,0.0
+funder,Austrian Science Fund,research_classification,3,0,3,0.0
+funder,Austrian Science Fund,primary_topic,3,0,3,0.0
+funder,Austrian Science Fund,start_date,3,0,3,0.0
+funder,Austrian Science Fund,end_date,3,0,3,0.0
+provenance,"""fwf_open_api""",amount_usd,3,0,3,0.0
+provenance,"""fwf_open_api""",recipient_country,3,3,0,1.0
+provenance,"""fwf_open_api""",institution_country,3,0,3,0.0
+provenance,"""fwf_open_api""",recipient_institution,3,0,3,0.0
+provenance,"""fwf_open_api""",description,3,0,3,0.0
+provenance,"""fwf_open_api""",research_classification,3,0,3,0.0
+provenance,"""fwf_open_api""",primary_topic,3,0,3,0.0
+provenance,"""fwf_open_api""",start_date,3,0,3,0.0
+provenance,"""fwf_open_api""",end_date,3,0,3,0.0
+funder,National Institute of Allergy and Infectious Diseases,amount_usd,61,5,56,0.08196721311475409
+funder,National Institute of Allergy and Infectious Diseases,recipient_country,61,61,0,1.0
+funder,National Institute of Allergy and Infectious Diseases,institution_country,61,2,59,0.03278688524590164
+funder,National Institute of Allergy and Infectious Diseases,recipient_institution,61,2,59,0.03278688524590164
+funder,National Institute of Allergy and Infectious Diseases,description,61,0,61,0.0
+funder,National Institute of Allergy and Infectious Diseases,research_classification,61,0,61,0.0
+funder,National Institute of Allergy and Infectious Diseases,primary_topic,61,0,61,0.0
+funder,National Institute of Allergy and Infectious Diseases,start_date,61,0,61,0.0
+funder,National Institute of Allergy and Infectious Diseases,end_date,61,0,61,0.0
+funder,Norges Forskningsråd,amount_usd,4,0,4,0.0
+funder,Norges Forskningsråd,recipient_country,4,4,0,1.0
+funder,Norges Forskningsråd,institution_country,4,0,4,0.0
+funder,Norges Forskningsråd,recipient_institution,4,0,4,0.0
+funder,Norges Forskningsråd,description,4,0,4,0.0
+funder,Norges Forskningsråd,research_classification,4,0,4,0.0
+funder,Norges Forskningsråd,primary_topic,4,0,4,0.0
+funder,Norges Forskningsråd,start_date,4,0,4,0.0
+funder,Norges Forskningsråd,end_date,4,0,4,0.0
+provenance,"""research_council_norway_project_bank""",amount_usd,4,0,4,0.0
+provenance,"""research_council_norway_project_bank""",recipient_country,4,4,0,1.0
+provenance,"""research_council_norway_project_bank""",institution_country,4,0,4,0.0
+provenance,"""research_council_norway_project_bank""",recipient_institution,4,0,4,0.0
+provenance,"""research_council_norway_project_bank""",description,4,0,4,0.0
+provenance,"""research_council_norway_project_bank""",research_classification,4,0,4,0.0
+provenance,"""research_council_norway_project_bank""",primary_topic,4,0,4,0.0
+provenance,"""research_council_norway_project_bank""",start_date,4,0,4,0.0
+provenance,"""research_council_norway_project_bank""",end_date,4,0,4,0.0
+funder,Baylor College of Medicine,amount_usd,2,0,2,0.0
+funder,Baylor College of Medicine,recipient_country,2,2,0,1.0
+funder,Baylor College of Medicine,institution_country,2,0,2,0.0
+funder,Baylor College of Medicine,recipient_institution,2,0,2,0.0
+funder,Baylor College of Medicine,description,2,2,0,1.0
+funder,Baylor College of Medicine,research_classification,2,2,0,1.0
+funder,Baylor College of Medicine,primary_topic,2,0,2,0.0
+funder,Baylor College of Medicine,start_date,2,0,2,0.0
+funder,Baylor College of Medicine,end_date,2,2,0,1.0
+funder,Seattle Children’s Hospital,amount_usd,3,0,3,0.0
+funder,Seattle Children’s Hospital,recipient_country,3,3,0,1.0
+funder,Seattle Children’s Hospital,institution_country,3,0,3,0.0
+funder,Seattle Children’s Hospital,recipient_institution,3,0,3,0.0
+funder,Seattle Children’s Hospital,description,3,3,0,1.0
+funder,Seattle Children’s Hospital,research_classification,3,3,0,1.0
+funder,Seattle Children’s Hospital,primary_topic,3,0,3,0.0
+funder,Seattle Children’s Hospital,start_date,3,0,3,0.0
+funder,Seattle Children’s Hospital,end_date,3,3,0,1.0
+funder,National Institute on Aging,amount_usd,2,1,1,0.5
+funder,National Institute on Aging,recipient_country,2,2,0,1.0
+funder,National Institute on Aging,institution_country,2,0,2,0.0
+funder,National Institute on Aging,recipient_institution,2,0,2,0.0
+funder,National Institute on Aging,description,2,0,2,0.0
+funder,National Institute on Aging,research_classification,2,0,2,0.0
+funder,National Institute on Aging,primary_topic,2,0,2,0.0
+funder,National Institute on Aging,start_date,2,0,2,0.0
+funder,National Institute on Aging,end_date,2,0,2,0.0
+funder,Duke University,amount_usd,2,0,2,0.0
+funder,Duke University,recipient_country,2,2,0,1.0
+funder,Duke University,institution_country,2,1,1,0.5
+funder,Duke University,recipient_institution,2,1,1,0.5
+funder,Duke University,description,2,2,0,1.0
+funder,Duke University,research_classification,2,2,0,1.0
+funder,Duke University,primary_topic,2,0,2,0.0
+funder,Duke University,start_date,2,0,2,0.0
+funder,Duke University,end_date,2,2,0,1.0
+funder,Fogarty International Center,amount_usd,2,0,2,0.0
+funder,Fogarty International Center,recipient_country,2,2,0,1.0
+funder,Fogarty International Center,institution_country,2,0,2,0.0
+funder,Fogarty International Center,recipient_institution,2,0,2,0.0
+funder,Fogarty International Center,description,2,0,2,0.0
+funder,Fogarty International Center,research_classification,2,0,2,0.0
+funder,Fogarty International Center,primary_topic,2,0,2,0.0
+funder,Fogarty International Center,start_date,2,0,2,0.0
+funder,Fogarty International Center,end_date,2,0,2,0.0
+funder,Narodowe Centrum Nauki,amount_usd,5,0,5,0.0
+funder,Narodowe Centrum Nauki,recipient_country,5,5,0,1.0
+funder,Narodowe Centrum Nauki,institution_country,5,0,5,0.0
+funder,Narodowe Centrum Nauki,recipient_institution,5,0,5,0.0
+funder,Narodowe Centrum Nauki,description,5,0,5,0.0
+funder,Narodowe Centrum Nauki,research_classification,5,0,5,0.0
+funder,Narodowe Centrum Nauki,primary_topic,5,0,5,0.0
+funder,Narodowe Centrum Nauki,start_date,5,0,5,0.0
+funder,Narodowe Centrum Nauki,end_date,5,0,5,0.0
+provenance,"""polon_ncn""",amount_usd,5,0,5,0.0
+provenance,"""polon_ncn""",recipient_country,5,5,0,1.0
+provenance,"""polon_ncn""",institution_country,5,0,5,0.0
+provenance,"""polon_ncn""",recipient_institution,5,0,5,0.0
+provenance,"""polon_ncn""",description,5,0,5,0.0
+provenance,"""polon_ncn""",research_classification,5,0,5,0.0
+provenance,"""polon_ncn""",primary_topic,5,0,5,0.0
+provenance,"""polon_ncn""",start_date,5,0,5,0.0
+provenance,"""polon_ncn""",end_date,5,0,5,0.0
+funder,University of Pittsburgh,amount_usd,2,0,2,0.0
+funder,University of Pittsburgh,recipient_country,2,2,0,1.0
+funder,University of Pittsburgh,institution_country,2,0,2,0.0
+funder,University of Pittsburgh,recipient_institution,2,0,2,0.0
+funder,University of Pittsburgh,description,2,2,0,1.0
+funder,University of Pittsburgh,research_classification,2,2,0,1.0
+funder,University of Pittsburgh,primary_topic,2,0,2,0.0
+funder,University of Pittsburgh,start_date,2,0,2,0.0
+funder,University of Pittsburgh,end_date,2,2,0,1.0
+funder,University of Minnesota,amount_usd,1,0,1,0.0
+funder,University of Minnesota,recipient_country,1,1,0,1.0
+funder,University of Minnesota,institution_country,1,1,0,1.0
+funder,University of Minnesota,recipient_institution,1,1,0,1.0
+funder,University of Minnesota,description,1,1,0,1.0
+funder,University of Minnesota,research_classification,1,1,0,1.0
+funder,University of Minnesota,primary_topic,1,0,1,0.0
+funder,University of Minnesota,start_date,1,0,1,0.0
+funder,University of Minnesota,end_date,1,1,0,1.0
+funder,"Rutgers, The State University of New Jersey",amount_usd,2,0,2,0.0
+funder,"Rutgers, The State University of New Jersey",recipient_country,2,2,0,1.0
+funder,"Rutgers, The State University of New Jersey",institution_country,2,1,1,0.5
+funder,"Rutgers, The State University of New Jersey",recipient_institution,2,1,1,0.5
+funder,"Rutgers, The State University of New Jersey",description,2,2,0,1.0
+funder,"Rutgers, The State University of New Jersey",research_classification,2,2,0,1.0
+funder,"Rutgers, The State University of New Jersey",primary_topic,2,0,2,0.0
+funder,"Rutgers, The State University of New Jersey",start_date,2,0,2,0.0
+funder,"Rutgers, The State University of New Jersey",end_date,2,2,0,1.0
+funder,Medical Research Council,amount_usd,14,0,14,0.0
+funder,Medical Research Council,recipient_country,14,1,13,0.07142857142857142
+funder,Medical Research Council,institution_country,14,3,11,0.21428571428571427
+funder,Medical Research Council,recipient_institution,14,3,11,0.21428571428571427
+funder,Medical Research Council,description,14,0,14,0.0
+funder,Medical Research Council,research_classification,14,0,14,0.0
+funder,Medical Research Council,primary_topic,14,0,14,0.0
+funder,Medical Research Council,start_date,14,0,14,0.0
+funder,Medical Research Council,end_date,14,0,14,0.0
+funder,Irish Research Council,amount_usd,2,2,0,1.0
+funder,Irish Research Council,recipient_country,2,2,0,1.0
+funder,Irish Research Council,institution_country,2,0,2,0.0
+funder,Irish Research Council,recipient_institution,2,0,2,0.0
+funder,Irish Research Council,description,2,2,0,1.0
+funder,Irish Research Council,research_classification,2,0,2,0.0
+funder,Irish Research Council,primary_topic,2,0,2,0.0
+funder,Irish Research Council,start_date,2,0,2,0.0
+funder,Irish Research Council,end_date,2,2,0,1.0
+provenance,"""irc_awardees_database""",amount_usd,2,2,0,1.0
+provenance,"""irc_awardees_database""",recipient_country,2,2,0,1.0
+provenance,"""irc_awardees_database""",institution_country,2,0,2,0.0
+provenance,"""irc_awardees_database""",recipient_institution,2,0,2,0.0
+provenance,"""irc_awardees_database""",description,2,2,0,1.0
+provenance,"""irc_awardees_database""",research_classification,2,0,2,0.0
+provenance,"""irc_awardees_database""",primary_topic,2,0,2,0.0
+provenance,"""irc_awardees_database""",start_date,2,0,2,0.0
+provenance,"""irc_awardees_database""",end_date,2,2,0,1.0
+funder,National Cancer Institute,amount_usd,20,4,16,0.2
+funder,National Cancer Institute,recipient_country,20,20,0,1.0
+funder,National Cancer Institute,institution_country,20,2,18,0.1
+funder,National Cancer Institute,recipient_institution,20,2,18,0.1
+funder,National Cancer Institute,description,20,2,18,0.1
+funder,National Cancer Institute,research_classification,20,0,20,0.0
+funder,National Cancer Institute,primary_topic,20,0,20,0.0
+funder,National Cancer Institute,start_date,20,0,20,0.0
+funder,National Cancer Institute,end_date,20,0,20,0.0
+funder,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,amount_usd,1,0,1,0.0
+funder,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,recipient_country,1,1,0,1.0
+funder,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,institution_country,1,0,1,0.0
+funder,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,recipient_institution,1,0,1,0.0
+funder,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,description,1,0,1,0.0
+funder,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,research_classification,1,0,1,0.0
+funder,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,primary_topic,1,0,1,0.0
+funder,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,start_date,1,0,1,0.0
+funder,Nederlandse Organisatie voor Wetenschappelijk Onderzoek,end_date,1,0,1,0.0
+provenance,"""nwopen""",amount_usd,1,0,1,0.0
+provenance,"""nwopen""",recipient_country,1,1,0,1.0
+provenance,"""nwopen""",institution_country,1,0,1,0.0
+provenance,"""nwopen""",recipient_institution,1,0,1,0.0
+provenance,"""nwopen""",description,1,0,1,0.0
+provenance,"""nwopen""",research_classification,1,0,1,0.0
+provenance,"""nwopen""",primary_topic,1,0,1,0.0
+provenance,"""nwopen""",start_date,1,0,1,0.0
+provenance,"""nwopen""",end_date,1,0,1,0.0
+funder,"Office of the President, University of California",amount_usd,1,0,1,0.0
+funder,"Office of the President, University of California",recipient_country,1,1,0,1.0
+funder,"Office of the President, University of California",institution_country,1,1,0,1.0
+funder,"Office of the President, University of California",recipient_institution,1,1,0,1.0
+funder,"Office of the President, University of California",description,1,1,0,1.0
+funder,"Office of the President, University of California",research_classification,1,0,1,0.0
+funder,"Office of the President, University of California",primary_topic,1,0,1,0.0
+funder,"Office of the President, University of California",start_date,1,0,1,0.0
+funder,"Office of the President, University of California",end_date,1,0,1,0.0
+provenance,"""ucop_grants""",amount_usd,1,0,1,0.0
+provenance,"""ucop_grants""",recipient_country,1,1,0,1.0
+provenance,"""ucop_grants""",institution_country,1,1,0,1.0
+provenance,"""ucop_grants""",recipient_institution,1,1,0,1.0
+provenance,"""ucop_grants""",description,1,1,0,1.0
+provenance,"""ucop_grants""",research_classification,1,0,1,0.0
+provenance,"""ucop_grants""",primary_topic,1,0,1,0.0
+provenance,"""ucop_grants""",start_date,1,0,1,0.0
+provenance,"""ucop_grants""",end_date,1,0,1,0.0
+funder,Health Research Board,amount_usd,1,0,1,0.0
+funder,Health Research Board,recipient_country,1,1,0,1.0
+funder,Health Research Board,institution_country,1,0,1,0.0
+funder,Health Research Board,recipient_institution,1,0,1,0.0
+funder,Health Research Board,description,1,0,1,0.0
+funder,Health Research Board,research_classification,1,0,1,0.0
+funder,Health Research Board,primary_topic,1,0,1,0.0
+funder,Health Research Board,start_date,1,1,0,1.0
+funder,Health Research Board,end_date,1,1,0,1.0
+provenance,"""hrb_ireland""",amount_usd,1,0,1,0.0
+provenance,"""hrb_ireland""",recipient_country,1,1,0,1.0
+provenance,"""hrb_ireland""",institution_country,1,0,1,0.0
+provenance,"""hrb_ireland""",recipient_institution,1,0,1,0.0
+provenance,"""hrb_ireland""",description,1,0,1,0.0
+provenance,"""hrb_ireland""",research_classification,1,0,1,0.0
+provenance,"""hrb_ireland""",primary_topic,1,0,1,0.0
+provenance,"""hrb_ireland""",start_date,1,1,0,1.0
+provenance,"""hrb_ireland""",end_date,1,1,0,1.0
+funder,Rita Allen Foundation,amount_usd,1,1,0,1.0
+funder,Rita Allen Foundation,recipient_country,1,1,0,1.0
+funder,Rita Allen Foundation,institution_country,1,0,1,0.0
+funder,Rita Allen Foundation,recipient_institution,1,0,1,0.0
+funder,Rita Allen Foundation,description,1,0,1,0.0
+funder,Rita Allen Foundation,research_classification,1,0,1,0.0
+funder,Rita Allen Foundation,primary_topic,1,0,1,0.0
+funder,Rita Allen Foundation,start_date,1,0,1,0.0
+funder,Rita Allen Foundation,end_date,1,1,0,1.0
+provenance,"""rita_allen_scholars""",amount_usd,1,1,0,1.0
+provenance,"""rita_allen_scholars""",recipient_country,1,1,0,1.0
+provenance,"""rita_allen_scholars""",institution_country,1,0,1,0.0
+provenance,"""rita_allen_scholars""",recipient_institution,1,0,1,0.0
+provenance,"""rita_allen_scholars""",description,1,0,1,0.0
+provenance,"""rita_allen_scholars""",research_classification,1,0,1,0.0
+provenance,"""rita_allen_scholars""",primary_topic,1,0,1,0.0
+provenance,"""rita_allen_scholars""",start_date,1,0,1,0.0
+provenance,"""rita_allen_scholars""",end_date,1,1,0,1.0
+funder,National Institute on Drug Abuse,amount_usd,6,0,6,0.0
+funder,National Institute on Drug Abuse,recipient_country,6,6,0,1.0
+funder,National Institute on Drug Abuse,institution_country,6,0,6,0.0
+funder,National Institute on Drug Abuse,recipient_institution,6,0,6,0.0
+funder,National Institute on Drug Abuse,description,6,0,6,0.0
+funder,National Institute on Drug Abuse,research_classification,6,0,6,0.0
+funder,National Institute on Drug Abuse,primary_topic,6,0,6,0.0
+funder,National Institute on Drug Abuse,start_date,6,0,6,0.0
+funder,National Institute on Drug Abuse,end_date,6,0,6,0.0
+funder,American University,amount_usd,1,0,1,0.0
+funder,American University,recipient_country,1,1,0,1.0
+funder,American University,institution_country,1,0,1,0.0
+funder,American University,recipient_institution,1,0,1,0.0
+funder,American University,description,1,1,0,1.0
+funder,American University,research_classification,1,1,0,1.0
+funder,American University,primary_topic,1,0,1,0.0
+funder,American University,start_date,1,0,1,0.0
+funder,American University,end_date,1,1,0,1.0
+funder,Department of Health and Social Care,amount_usd,2,1,1,0.5
+funder,Department of Health and Social Care,recipient_country,2,2,0,1.0
+funder,Department of Health and Social Care,institution_country,2,0,2,0.0
+funder,Department of Health and Social Care,recipient_institution,2,0,2,0.0
+funder,Department of Health and Social Care,description,2,0,2,0.0
+funder,Department of Health and Social Care,research_classification,2,0,2,0.0
+funder,Department of Health and Social Care,primary_topic,2,0,2,0.0
+funder,Department of Health and Social Care,start_date,2,0,2,0.0
+funder,Department of Health and Social Care,end_date,2,0,2,0.0
+provenance,"""nihr_ods_dhsc""",amount_usd,2,1,1,0.5
+provenance,"""nihr_ods_dhsc""",recipient_country,2,2,0,1.0
+provenance,"""nihr_ods_dhsc""",institution_country,2,0,2,0.0
+provenance,"""nihr_ods_dhsc""",recipient_institution,2,0,2,0.0
+provenance,"""nihr_ods_dhsc""",description,2,0,2,0.0
+provenance,"""nihr_ods_dhsc""",research_classification,2,0,2,0.0
+provenance,"""nihr_ods_dhsc""",primary_topic,2,0,2,0.0
+provenance,"""nihr_ods_dhsc""",start_date,2,0,2,0.0
+provenance,"""nihr_ods_dhsc""",end_date,2,0,2,0.0
+funder,University of Pennsylvania,amount_usd,1,0,1,0.0
+funder,University of Pennsylvania,recipient_country,1,1,0,1.0
+funder,University of Pennsylvania,institution_country,1,0,1,0.0
+funder,University of Pennsylvania,recipient_institution,1,0,1,0.0
+funder,University of Pennsylvania,description,1,1,0,1.0
+funder,University of Pennsylvania,research_classification,1,0,1,0.0
+funder,University of Pennsylvania,primary_topic,1,0,1,0.0
+funder,University of Pennsylvania,start_date,1,0,1,0.0
+funder,University of Pennsylvania,end_date,1,1,0,1.0
+funder,Patient-Centered Outcomes Research Institute,amount_usd,1,0,1,0.0
+funder,Patient-Centered Outcomes Research Institute,recipient_country,1,1,0,1.0
+funder,Patient-Centered Outcomes Research Institute,institution_country,1,1,0,1.0
+funder,Patient-Centered Outcomes Research Institute,recipient_institution,1,1,0,1.0
+funder,Patient-Centered Outcomes Research Institute,description,1,1,0,1.0
+funder,Patient-Centered Outcomes Research Institute,research_classification,1,0,1,0.0
+funder,Patient-Centered Outcomes Research Institute,primary_topic,1,0,1,0.0
+funder,Patient-Centered Outcomes Research Institute,start_date,1,0,1,0.0
+funder,Patient-Centered Outcomes Research Institute,end_date,1,1,0,1.0
+provenance,"""pcori""",amount_usd,1,0,1,0.0
+provenance,"""pcori""",recipient_country,1,1,0,1.0
+provenance,"""pcori""",institution_country,1,1,0,1.0
+provenance,"""pcori""",recipient_institution,1,1,0,1.0
+provenance,"""pcori""",description,1,1,0,1.0
+provenance,"""pcori""",research_classification,1,0,1,0.0
+provenance,"""pcori""",primary_topic,1,0,1,0.0
+provenance,"""pcori""",start_date,1,0,1,0.0
+provenance,"""pcori""",end_date,1,1,0,1.0
+funder,Australian Research Council,amount_usd,1,0,1,0.0
+funder,Australian Research Council,recipient_country,1,1,0,1.0
+funder,Australian Research Council,institution_country,1,0,1,0.0
+funder,Australian Research Council,recipient_institution,1,0,1,0.0
+funder,Australian Research Council,description,1,0,1,0.0
+funder,Australian Research Council,research_classification,1,0,1,0.0
+funder,Australian Research Council,primary_topic,1,0,1,0.0
+funder,Australian Research Council,start_date,1,0,1,0.0
+funder,Australian Research Council,end_date,1,0,1,0.0
+provenance,"""arc""",amount_usd,1,0,1,0.0
+provenance,"""arc""",recipient_country,1,1,0,1.0
+provenance,"""arc""",institution_country,1,0,1,0.0
+provenance,"""arc""",recipient_institution,1,0,1,0.0
+provenance,"""arc""",description,1,0,1,0.0
+provenance,"""arc""",research_classification,1,0,1,0.0
+provenance,"""arc""",primary_topic,1,0,1,0.0
+provenance,"""arc""",start_date,1,0,1,0.0
+provenance,"""arc""",end_date,1,0,1,0.0
+funder,Weill Cornell Medical College,amount_usd,1,0,1,0.0
+funder,Weill Cornell Medical College,recipient_country,1,1,0,1.0
+funder,Weill Cornell Medical College,institution_country,1,0,1,0.0
+funder,Weill Cornell Medical College,recipient_institution,1,0,1,0.0
+funder,Weill Cornell Medical College,description,1,1,0,1.0
+funder,Weill Cornell Medical College,research_classification,1,1,0,1.0
+funder,Weill Cornell Medical College,primary_topic,1,0,1,0.0
+funder,Weill Cornell Medical College,start_date,1,0,1,0.0
+funder,Weill Cornell Medical College,end_date,1,1,0,1.0
+funder,University of Chicago,amount_usd,1,0,1,0.0
+funder,University of Chicago,recipient_country,1,1,0,1.0
+funder,University of Chicago,institution_country,1,0,1,0.0
+funder,University of Chicago,recipient_institution,1,0,1,0.0
+funder,University of Chicago,description,1,1,0,1.0
+funder,University of Chicago,research_classification,1,1,0,1.0
+funder,University of Chicago,primary_topic,1,0,1,0.0
+funder,University of Chicago,start_date,1,0,1,0.0
+funder,University of Chicago,end_date,1,1,0,1.0
+funder,International Development Research Centre,amount_usd,1,0,1,0.0
+funder,International Development Research Centre,recipient_country,1,1,0,1.0
+funder,International Development Research Centre,institution_country,1,0,1,0.0
+funder,International Development Research Centre,recipient_institution,1,0,1,0.0
+funder,International Development Research Centre,description,1,0,1,0.0
+funder,International Development Research Centre,research_classification,1,0,1,0.0
+funder,International Development Research Centre,primary_topic,1,0,1,0.0
+funder,International Development Research Centre,start_date,1,0,1,0.0
+funder,International Development Research Centre,end_date,1,0,1,0.0
+provenance,"""idrc_iati""",amount_usd,1,0,1,0.0
+provenance,"""idrc_iati""",recipient_country,1,1,0,1.0
+provenance,"""idrc_iati""",institution_country,1,0,1,0.0
+provenance,"""idrc_iati""",recipient_institution,1,0,1,0.0
+provenance,"""idrc_iati""",description,1,0,1,0.0
+provenance,"""idrc_iati""",research_classification,1,0,1,0.0
+provenance,"""idrc_iati""",primary_topic,1,0,1,0.0
+provenance,"""idrc_iati""",start_date,1,0,1,0.0
+provenance,"""idrc_iati""",end_date,1,0,1,0.0
+funder,Indian Council of Medical Research,amount_usd,1,1,0,1.0
+funder,Indian Council of Medical Research,recipient_country,1,1,0,1.0
+funder,Indian Council of Medical Research,institution_country,1,0,1,0.0
+funder,Indian Council of Medical Research,recipient_institution,1,0,1,0.0
+funder,Indian Council of Medical Research,description,1,1,0,1.0
+funder,Indian Council of Medical Research,research_classification,1,0,1,0.0
+funder,Indian Council of Medical Research,primary_topic,1,0,1,0.0
+funder,Indian Council of Medical Research,start_date,1,1,0,1.0
+funder,Indian Council of Medical Research,end_date,1,1,0,1.0
+provenance,"""icmr_approved_projects""",amount_usd,1,1,0,1.0
+provenance,"""icmr_approved_projects""",recipient_country,1,1,0,1.0
+provenance,"""icmr_approved_projects""",institution_country,1,0,1,0.0
+provenance,"""icmr_approved_projects""",recipient_institution,1,0,1,0.0
+provenance,"""icmr_approved_projects""",description,1,1,0,1.0
+provenance,"""icmr_approved_projects""",research_classification,1,0,1,0.0
+provenance,"""icmr_approved_projects""",primary_topic,1,0,1,0.0
+provenance,"""icmr_approved_projects""",start_date,1,1,0,1.0
+provenance,"""icmr_approved_projects""",end_date,1,1,0,1.0
+funder,Robert Wood Johnson Foundation,amount_usd,1,0,1,0.0
+funder,Robert Wood Johnson Foundation,recipient_country,1,1,0,1.0
+funder,Robert Wood Johnson Foundation,institution_country,1,1,0,1.0
+funder,Robert Wood Johnson Foundation,recipient_institution,1,1,0,1.0
+funder,Robert Wood Johnson Foundation,description,1,1,0,1.0
+funder,Robert Wood Johnson Foundation,research_classification,1,1,0,1.0
+funder,Robert Wood Johnson Foundation,primary_topic,1,0,1,0.0
+funder,Robert Wood Johnson Foundation,start_date,1,0,1,0.0
+funder,Robert Wood Johnson Foundation,end_date,1,0,1,0.0
+provenance,"""rwjf_grants_explorer""",amount_usd,1,0,1,0.0
+provenance,"""rwjf_grants_explorer""",recipient_country,1,1,0,1.0
+provenance,"""rwjf_grants_explorer""",institution_country,1,1,0,1.0
+provenance,"""rwjf_grants_explorer""",recipient_institution,1,1,0,1.0
+provenance,"""rwjf_grants_explorer""",description,1,1,0,1.0
+provenance,"""rwjf_grants_explorer""",research_classification,1,1,0,1.0
+provenance,"""rwjf_grants_explorer""",primary_topic,1,0,1,0.0
+provenance,"""rwjf_grants_explorer""",start_date,1,0,1,0.0
+provenance,"""rwjf_grants_explorer""",end_date,1,0,1,0.0
+funder,Research Manitoba,amount_usd,1,0,1,0.0
+funder,Research Manitoba,recipient_country,1,1,0,1.0
+funder,Research Manitoba,institution_country,1,0,1,0.0
+funder,Research Manitoba,recipient_institution,1,0,1,0.0
+funder,Research Manitoba,description,1,1,0,1.0
+funder,Research Manitoba,research_classification,1,0,1,0.0
+funder,Research Manitoba,primary_topic,1,0,1,0.0
+funder,Research Manitoba,start_date,1,0,1,0.0
+funder,Research Manitoba,end_date,1,1,0,1.0
+provenance,"""research_manitoba""",amount_usd,1,0,1,0.0
+provenance,"""research_manitoba""",recipient_country,1,1,0,1.0
+provenance,"""research_manitoba""",institution_country,1,0,1,0.0
+provenance,"""research_manitoba""",recipient_institution,1,0,1,0.0
+provenance,"""research_manitoba""",description,1,1,0,1.0
+provenance,"""research_manitoba""",research_classification,1,0,1,0.0
+provenance,"""research_manitoba""",primary_topic,1,0,1,0.0
+provenance,"""research_manitoba""",start_date,1,0,1,0.0
+provenance,"""research_manitoba""",end_date,1,1,0,1.0
+funder,U.S. Department of Defense,amount_usd,6,0,6,0.0
+funder,U.S. Department of Defense,recipient_country,6,6,0,1.0
+funder,U.S. Department of Defense,institution_country,6,6,0,1.0
+funder,U.S. Department of Defense,recipient_institution,6,6,0,1.0
+funder,U.S. Department of Defense,description,6,0,6,0.0
+funder,U.S. Department of Defense,research_classification,6,0,6,0.0
+funder,U.S. Department of Defense,primary_topic,6,0,6,0.0
+funder,U.S. Department of Defense,start_date,6,0,6,0.0
+funder,U.S. Department of Defense,end_date,6,0,6,0.0
+provenance,"""usaspending""",amount_usd,6,0,6,0.0
+provenance,"""usaspending""",recipient_country,6,6,0,1.0
+provenance,"""usaspending""",institution_country,6,6,0,1.0
+provenance,"""usaspending""",recipient_institution,6,6,0,1.0
+provenance,"""usaspending""",description,6,0,6,0.0
+provenance,"""usaspending""",research_classification,6,0,6,0.0
+provenance,"""usaspending""",primary_topic,6,0,6,0.0
+provenance,"""usaspending""",start_date,6,0,6,0.0
+provenance,"""usaspending""",end_date,6,0,6,0.0
+funder,Brown University,amount_usd,1,0,1,0.0
+funder,Brown University,recipient_country,1,1,0,1.0
+funder,Brown University,institution_country,1,0,1,0.0
+funder,Brown University,recipient_institution,1,0,1,0.0
+funder,Brown University,description,1,1,0,1.0
+funder,Brown University,research_classification,1,0,1,0.0
+funder,Brown University,primary_topic,1,0,1,0.0
+funder,Brown University,start_date,1,0,1,0.0
+funder,Brown University,end_date,1,1,0,1.0
+funder,Yale University,amount_usd,3,0,3,0.0
+funder,Yale University,recipient_country,3,3,0,1.0
+funder,Yale University,institution_country,3,0,3,0.0
+funder,Yale University,recipient_institution,3,0,3,0.0
+funder,Yale University,description,3,3,0,1.0
+funder,Yale University,research_classification,3,3,0,1.0
+funder,Yale University,primary_topic,3,0,3,0.0
+funder,Yale University,start_date,3,0,3,0.0
+funder,Yale University,end_date,3,3,0,1.0
+funder,RTI International,amount_usd,1,0,1,0.0
+funder,RTI International,recipient_country,1,1,0,1.0
+funder,RTI International,institution_country,1,1,0,1.0
+funder,RTI International,recipient_institution,1,1,0,1.0
+funder,RTI International,description,1,1,0,1.0
+funder,RTI International,research_classification,1,1,0,1.0
+funder,RTI International,primary_topic,1,0,1,0.0
+funder,RTI International,start_date,1,0,1,0.0
+funder,RTI International,end_date,1,1,0,1.0
+funder,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,amount_usd,6,0,6,0.0
+funder,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,recipient_country,6,0,6,0.0
+funder,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,institution_country,6,0,6,0.0
+funder,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,recipient_institution,6,0,6,0.0
+funder,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,description,6,0,6,0.0
+funder,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,research_classification,6,0,6,0.0
+funder,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,primary_topic,6,1,5,0.16666666666666666
+funder,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,start_date,6,0,6,0.0
+funder,Schweizerischer Nationalfonds zur Förderung der Wissenschaftlichen Forschung,end_date,6,0,6,0.0
+provenance,"""snsf""",amount_usd,6,0,6,0.0
+provenance,"""snsf""",recipient_country,6,0,6,0.0
+provenance,"""snsf""",institution_country,6,0,6,0.0
+provenance,"""snsf""",recipient_institution,6,0,6,0.0
+provenance,"""snsf""",description,6,0,6,0.0
+provenance,"""snsf""",research_classification,6,0,6,0.0
+provenance,"""snsf""",primary_topic,6,1,5,0.16666666666666666
+provenance,"""snsf""",start_date,6,0,6,0.0
+provenance,"""snsf""",end_date,6,0,6,0.0
+funder,Fundação para a Ciência e a Tecnologia,amount_usd,3,1,2,0.3333333333333333
+funder,Fundação para a Ciência e a Tecnologia,recipient_country,3,3,0,1.0
+funder,Fundação para a Ciência e a Tecnologia,institution_country,3,0,3,0.0
+funder,Fundação para a Ciência e a Tecnologia,recipient_institution,3,0,3,0.0
+funder,Fundação para a Ciência e a Tecnologia,description,3,0,3,0.0
+funder,Fundação para a Ciência e a Tecnologia,research_classification,3,0,3,0.0
+funder,Fundação para a Ciência e a Tecnologia,primary_topic,3,0,3,0.0
+funder,Fundação para a Ciência e a Tecnologia,start_date,3,0,3,0.0
+funder,Fundação para a Ciência e a Tecnologia,end_date,3,0,3,0.0
+provenance,"""fct""",amount_usd,3,1,2,0.3333333333333333
+provenance,"""fct""",recipient_country,3,3,0,1.0
+provenance,"""fct""",institution_country,3,0,3,0.0
+provenance,"""fct""",recipient_institution,3,0,3,0.0
+provenance,"""fct""",description,3,0,3,0.0
+provenance,"""fct""",research_classification,3,0,3,0.0
+provenance,"""fct""",primary_topic,3,0,3,0.0
+provenance,"""fct""",start_date,3,0,3,0.0
+provenance,"""fct""",end_date,3,0,3,0.0
+funder,The Wellcome Trust DBT India Alliance,amount_usd,2,0,2,0.0
+funder,The Wellcome Trust DBT India Alliance,recipient_country,2,2,0,1.0
+funder,The Wellcome Trust DBT India Alliance,institution_country,2,0,2,0.0
+funder,The Wellcome Trust DBT India Alliance,recipient_institution,2,0,2,0.0
+funder,The Wellcome Trust DBT India Alliance,description,2,0,2,0.0
+funder,The Wellcome Trust DBT India Alliance,research_classification,2,0,2,0.0
+funder,The Wellcome Trust DBT India Alliance,primary_topic,2,0,2,0.0
+funder,The Wellcome Trust DBT India Alliance,start_date,2,0,2,0.0
+funder,The Wellcome Trust DBT India Alliance,end_date,2,0,2,0.0
+funder,Barts Charity,amount_usd,1,0,1,0.0
+funder,Barts Charity,recipient_country,1,1,0,1.0
+funder,Barts Charity,institution_country,1,0,1,0.0
+funder,Barts Charity,recipient_institution,1,0,1,0.0
+funder,Barts Charity,description,1,0,1,0.0
+funder,Barts Charity,research_classification,1,0,1,0.0
+funder,Barts Charity,primary_topic,1,0,1,0.0
+funder,Barts Charity,start_date,1,0,1,0.0
+funder,Barts Charity,end_date,1,0,1,0.0
+funder,Instituto de Salud Carlos III,amount_usd,2,0,2,0.0
+funder,Instituto de Salud Carlos III,recipient_country,2,2,0,1.0
+funder,Instituto de Salud Carlos III,institution_country,2,0,2,0.0
+funder,Instituto de Salud Carlos III,recipient_institution,2,0,2,0.0
+funder,Instituto de Salud Carlos III,description,2,0,2,0.0
+funder,Instituto de Salud Carlos III,research_classification,2,0,2,0.0
+funder,Instituto de Salud Carlos III,primary_topic,2,0,2,0.0
+funder,Instituto de Salud Carlos III,start_date,2,0,2,0.0
+funder,Instituto de Salud Carlos III,end_date,2,0,2,0.0
+provenance,"""portal_fis_isciii""",amount_usd,2,0,2,0.0
+provenance,"""portal_fis_isciii""",recipient_country,2,2,0,1.0
+provenance,"""portal_fis_isciii""",institution_country,2,0,2,0.0
+provenance,"""portal_fis_isciii""",recipient_institution,2,0,2,0.0
+provenance,"""portal_fis_isciii""",description,2,0,2,0.0
+provenance,"""portal_fis_isciii""",research_classification,2,0,2,0.0
+provenance,"""portal_fis_isciii""",primary_topic,2,0,2,0.0
+provenance,"""portal_fis_isciii""",start_date,2,0,2,0.0
+provenance,"""portal_fis_isciii""",end_date,2,0,2,0.0
+provenance,"""grb_nstc_projects""",amount_usd,2,0,2,0.0
+provenance,"""grb_nstc_projects""",recipient_country,2,2,0,1.0
+provenance,"""grb_nstc_projects""",institution_country,2,2,0,1.0
+provenance,"""grb_nstc_projects""",recipient_institution,2,2,0,1.0
+provenance,"""grb_nstc_projects""",description,2,0,2,0.0
+provenance,"""grb_nstc_projects""",research_classification,2,0,2,0.0
+provenance,"""grb_nstc_projects""",primary_topic,2,0,2,0.0
+provenance,"""grb_nstc_projects""",start_date,2,2,0,1.0
+provenance,"""grb_nstc_projects""",end_date,2,2,0,1.0
+funder,"University of California, San Diego",amount_usd,1,0,1,0.0
+funder,"University of California, San Diego",recipient_country,1,1,0,1.0
+funder,"University of California, San Diego",institution_country,1,0,1,0.0
+funder,"University of California, San Diego",recipient_institution,1,0,1,0.0
+funder,"University of California, San Diego",description,1,1,0,1.0
+funder,"University of California, San Diego",research_classification,1,0,1,0.0
+funder,"University of California, San Diego",primary_topic,1,0,1,0.0
+funder,"University of California, San Diego",start_date,1,0,1,0.0
+funder,"University of California, San Diego",end_date,1,1,0,1.0
+funder,Wellcome Trust,amount_usd,11,0,11,0.0
+funder,Wellcome Trust,recipient_country,11,2,9,0.18181818181818182
+funder,Wellcome Trust,institution_country,11,0,11,0.0
+funder,Wellcome Trust,recipient_institution,11,0,11,0.0
+funder,Wellcome Trust,description,11,0,11,0.0
+funder,Wellcome Trust,research_classification,11,0,11,0.0
+funder,Wellcome Trust,primary_topic,11,0,11,0.0
+funder,Wellcome Trust,start_date,11,0,11,0.0
+funder,Wellcome Trust,end_date,11,0,11,0.0
+provenance,"""wellcome_trust""",amount_usd,9,0,9,0.0
+provenance,"""wellcome_trust""",recipient_country,9,0,9,0.0
+provenance,"""wellcome_trust""",institution_country,9,0,9,0.0
+provenance,"""wellcome_trust""",recipient_institution,9,0,9,0.0
+provenance,"""wellcome_trust""",description,9,0,9,0.0
+provenance,"""wellcome_trust""",research_classification,9,0,9,0.0
+provenance,"""wellcome_trust""",primary_topic,9,0,9,0.0
+provenance,"""wellcome_trust""",start_date,9,0,9,0.0
+provenance,"""wellcome_trust""",end_date,9,0,9,0.0
+funder,Agencia Estatal de Investigación,amount_usd,3,0,3,0.0
+funder,Agencia Estatal de Investigación,recipient_country,3,3,0,1.0
+funder,Agencia Estatal de Investigación,institution_country,3,0,3,0.0
+funder,Agencia Estatal de Investigación,recipient_institution,3,0,3,0.0
+funder,Agencia Estatal de Investigación,description,3,1,2,0.3333333333333333
+funder,Agencia Estatal de Investigación,research_classification,3,0,3,0.0
+funder,Agencia Estatal de Investigación,primary_topic,3,0,3,0.0
+funder,Agencia Estatal de Investigación,start_date,3,1,2,0.3333333333333333
+funder,Agencia Estatal de Investigación,end_date,3,3,0,1.0
+provenance,"""aei_finder""",amount_usd,3,0,3,0.0
+provenance,"""aei_finder""",recipient_country,3,3,0,1.0
+provenance,"""aei_finder""",institution_country,3,0,3,0.0
+provenance,"""aei_finder""",recipient_institution,3,0,3,0.0
+provenance,"""aei_finder""",description,3,1,2,0.3333333333333333
+provenance,"""aei_finder""",research_classification,3,0,3,0.0
+provenance,"""aei_finder""",primary_topic,3,0,3,0.0
+provenance,"""aei_finder""",start_date,3,1,2,0.3333333333333333
+provenance,"""aei_finder""",end_date,3,3,0,1.0
+funder,European and Developing Countries Clinical Trials Partnership,amount_usd,3,0,3,0.0
+funder,European and Developing Countries Clinical Trials Partnership,recipient_country,3,0,3,0.0
+funder,European and Developing Countries Clinical Trials Partnership,institution_country,3,0,3,0.0
+funder,European and Developing Countries Clinical Trials Partnership,recipient_institution,3,0,3,0.0
+funder,European and Developing Countries Clinical Trials Partnership,description,3,0,3,0.0
+funder,European and Developing Countries Clinical Trials Partnership,research_classification,3,0,3,0.0
+funder,European and Developing Countries Clinical Trials Partnership,primary_topic,3,0,3,0.0
+funder,European and Developing Countries Clinical Trials Partnership,start_date,3,0,3,0.0
+funder,European and Developing Countries Clinical Trials Partnership,end_date,3,0,3,0.0
+provenance,"""edctp_grants_portal""",amount_usd,3,0,3,0.0
+provenance,"""edctp_grants_portal""",recipient_country,3,0,3,0.0
+provenance,"""edctp_grants_portal""",institution_country,3,0,3,0.0
+provenance,"""edctp_grants_portal""",recipient_institution,3,0,3,0.0
+provenance,"""edctp_grants_portal""",description,3,0,3,0.0
+provenance,"""edctp_grants_portal""",research_classification,3,0,3,0.0
+provenance,"""edctp_grants_portal""",primary_topic,3,0,3,0.0
+provenance,"""edctp_grants_portal""",start_date,3,0,3,0.0
+provenance,"""edctp_grants_portal""",end_date,3,0,3,0.0
+funder,University of Southern California,amount_usd,1,0,1,0.0
+funder,University of Southern California,recipient_country,1,1,0,1.0
+funder,University of Southern California,institution_country,1,0,1,0.0
+funder,University of Southern California,recipient_institution,1,0,1,0.0
+funder,University of Southern California,description,1,1,0,1.0
+funder,University of Southern California,research_classification,1,0,1,0.0
+funder,University of Southern California,primary_topic,1,0,1,0.0
+funder,University of Southern California,start_date,1,0,1,0.0
+funder,University of Southern California,end_date,1,1,0,1.0
+funder,"University of California, San Francisco",amount_usd,2,0,2,0.0
+funder,"University of California, San Francisco",recipient_country,2,2,0,1.0
+funder,"University of California, San Francisco",institution_country,2,0,2,0.0
+funder,"University of California, San Francisco",recipient_institution,2,0,2,0.0
+funder,"University of California, San Francisco",description,2,2,0,1.0
+funder,"University of California, San Francisco",research_classification,2,2,0,1.0
+funder,"University of California, San Francisco",primary_topic,2,0,2,0.0
+funder,"University of California, San Francisco",start_date,2,0,2,0.0
+funder,"University of California, San Francisco",end_date,2,2,0,1.0
+funder,University of Washington,amount_usd,1,0,1,0.0
+funder,University of Washington,recipient_country,1,1,0,1.0
+funder,University of Washington,institution_country,1,0,1,0.0
+funder,University of Washington,recipient_institution,1,0,1,0.0
+funder,University of Washington,description,1,1,0,1.0
+funder,University of Washington,research_classification,1,1,0,1.0
+funder,University of Washington,primary_topic,1,0,1,0.0
+funder,University of Washington,start_date,1,0,1,0.0
+funder,University of Washington,end_date,1,1,0,1.0
+funder,Deutsche Forschungsgemeinschaft,amount_usd,1,1,0,1.0
+funder,Deutsche Forschungsgemeinschaft,recipient_country,1,1,0,1.0
+funder,Deutsche Forschungsgemeinschaft,institution_country,1,0,1,0.0
+funder,Deutsche Forschungsgemeinschaft,recipient_institution,1,0,1,0.0
+funder,Deutsche Forschungsgemeinschaft,description,1,0,1,0.0
+funder,Deutsche Forschungsgemeinschaft,research_classification,1,0,1,0.0
+funder,Deutsche Forschungsgemeinschaft,primary_topic,1,0,1,0.0
+funder,Deutsche Forschungsgemeinschaft,start_date,1,0,1,0.0
+funder,Deutsche Forschungsgemeinschaft,end_date,1,1,0,1.0
+provenance,"""gepris""",amount_usd,1,1,0,1.0
+provenance,"""gepris""",recipient_country,1,1,0,1.0
+provenance,"""gepris""",institution_country,1,0,1,0.0
+provenance,"""gepris""",recipient_institution,1,0,1,0.0
+provenance,"""gepris""",description,1,0,1,0.0
+provenance,"""gepris""",research_classification,1,0,1,0.0
+provenance,"""gepris""",primary_topic,1,0,1,0.0
+provenance,"""gepris""",start_date,1,0,1,0.0
+provenance,"""gepris""",end_date,1,1,0,1.0
+funder,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,amount_usd,1,1,0,1.0
+funder,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,recipient_country,1,1,0,1.0
+funder,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,institution_country,1,0,1,0.0
+funder,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,recipient_institution,1,0,1,0.0
+funder,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,description,1,0,1,0.0
+funder,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,research_classification,1,0,1,0.0
+funder,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,primary_topic,1,0,1,0.0
+funder,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,start_date,1,0,1,0.0
+funder,Türkiye Bilimsel ve Teknolojik Araştırma Kurumu,end_date,1,0,1,0.0
+provenance,"""trdizin_tubitak_projects""",amount_usd,1,1,0,1.0
+provenance,"""trdizin_tubitak_projects""",recipient_country,1,1,0,1.0
+provenance,"""trdizin_tubitak_projects""",institution_country,1,0,1,0.0
+provenance,"""trdizin_tubitak_projects""",recipient_institution,1,0,1,0.0
+provenance,"""trdizin_tubitak_projects""",description,1,0,1,0.0
+provenance,"""trdizin_tubitak_projects""",research_classification,1,0,1,0.0
+provenance,"""trdizin_tubitak_projects""",primary_topic,1,0,1,0.0
+provenance,"""trdizin_tubitak_projects""",start_date,1,0,1,0.0
+provenance,"""trdizin_tubitak_projects""",end_date,1,0,1,0.0
+funder,Innovate UK,amount_usd,5,0,5,0.0
+funder,Innovate UK,recipient_country,5,0,5,0.0
+funder,Innovate UK,institution_country,5,5,0,1.0
+funder,Innovate UK,recipient_institution,5,5,0,1.0
+funder,Innovate UK,description,5,0,5,0.0
+funder,Innovate UK,research_classification,5,0,5,0.0
+funder,Innovate UK,primary_topic,5,0,5,0.0
+funder,Innovate UK,start_date,5,0,5,0.0
+funder,Innovate UK,end_date,5,0,5,0.0
+provenance,"""innovate_uk""",amount_usd,5,0,5,0.0
+provenance,"""innovate_uk""",recipient_country,5,0,5,0.0
+provenance,"""innovate_uk""",institution_country,5,5,0,1.0
+provenance,"""innovate_uk""",recipient_institution,5,5,0,1.0
+provenance,"""innovate_uk""",description,5,0,5,0.0
+provenance,"""innovate_uk""",research_classification,5,0,5,0.0
+provenance,"""innovate_uk""",primary_topic,5,0,5,0.0
+provenance,"""innovate_uk""",start_date,5,0,5,0.0
+provenance,"""innovate_uk""",end_date,5,0,5,0.0
+funder,Medical Research Foundation,amount_usd,2,0,2,0.0
+funder,Medical Research Foundation,recipient_country,2,2,0,1.0
+funder,Medical Research Foundation,institution_country,2,0,2,0.0
+funder,Medical Research Foundation,recipient_institution,2,0,2,0.0
+funder,Medical Research Foundation,description,2,2,0,1.0
+funder,Medical Research Foundation,research_classification,2,0,2,0.0
+funder,Medical Research Foundation,primary_topic,2,0,2,0.0
+funder,Medical Research Foundation,start_date,2,0,2,0.0
+funder,Medical Research Foundation,end_date,2,0,2,0.0
+funder,H2020 European Research Council,amount_usd,2,0,2,0.0
+funder,H2020 European Research Council,recipient_country,2,0,2,0.0
+funder,H2020 European Research Council,institution_country,2,0,2,0.0
+funder,H2020 European Research Council,recipient_institution,2,0,2,0.0
+funder,H2020 European Research Council,description,2,0,2,0.0
+funder,H2020 European Research Council,research_classification,2,0,2,0.0
+funder,H2020 European Research Council,primary_topic,2,0,2,0.0
+funder,H2020 European Research Council,start_date,2,0,2,0.0
+funder,H2020 European Research Council,end_date,2,0,2,0.0
+provenance,"""erc""",amount_usd,4,0,4,0.0
+provenance,"""erc""",recipient_country,4,0,4,0.0
+provenance,"""erc""",institution_country,4,0,4,0.0
+provenance,"""erc""",recipient_institution,4,0,4,0.0
+provenance,"""erc""",description,4,0,4,0.0
+provenance,"""erc""",research_classification,4,0,4,0.0
+provenance,"""erc""",primary_topic,4,0,4,0.0
+provenance,"""erc""",start_date,4,0,4,0.0
+provenance,"""erc""",end_date,4,0,4,0.0
+funder,Alexander von Humboldt-Stiftung,amount_usd,1,1,0,1.0
+funder,Alexander von Humboldt-Stiftung,recipient_country,1,1,0,1.0
+funder,Alexander von Humboldt-Stiftung,institution_country,1,0,1,0.0
+funder,Alexander von Humboldt-Stiftung,recipient_institution,1,0,1,0.0
+funder,Alexander von Humboldt-Stiftung,description,1,0,1,0.0
+funder,Alexander von Humboldt-Stiftung,research_classification,1,0,1,0.0
+funder,Alexander von Humboldt-Stiftung,primary_topic,1,0,1,0.0
+funder,Alexander von Humboldt-Stiftung,start_date,1,1,0,1.0
+funder,Alexander von Humboldt-Stiftung,end_date,1,1,0,1.0
+provenance,"""humboldt""",amount_usd,1,1,0,1.0
+provenance,"""humboldt""",recipient_country,1,1,0,1.0
+provenance,"""humboldt""",institution_country,1,0,1,0.0
+provenance,"""humboldt""",recipient_institution,1,0,1,0.0
+provenance,"""humboldt""",description,1,0,1,0.0
+provenance,"""humboldt""",research_classification,1,0,1,0.0
+provenance,"""humboldt""",primary_topic,1,0,1,0.0
+provenance,"""humboldt""",start_date,1,1,0,1.0
+provenance,"""humboldt""",end_date,1,1,0,1.0
+funder,University of Arkansas for Medical Sciences,amount_usd,1,0,1,0.0
+funder,University of Arkansas for Medical Sciences,recipient_country,1,1,0,1.0
+funder,University of Arkansas for Medical Sciences,institution_country,1,0,1,0.0
+funder,University of Arkansas for Medical Sciences,recipient_institution,1,0,1,0.0
+funder,University of Arkansas for Medical Sciences,description,1,1,0,1.0
+funder,University of Arkansas for Medical Sciences,research_classification,1,1,0,1.0
+funder,University of Arkansas for Medical Sciences,primary_topic,1,0,1,0.0
+funder,University of Arkansas for Medical Sciences,start_date,1,0,1,0.0
+funder,University of Arkansas for Medical Sciences,end_date,1,1,0,1.0
+funder,Fonds Wetenschappelijk Onderzoek,amount_usd,4,4,0,1.0
+funder,Fonds Wetenschappelijk Onderzoek,recipient_country,4,4,0,1.0
+funder,Fonds Wetenschappelijk Onderzoek,institution_country,4,0,4,0.0
+funder,Fonds Wetenschappelijk Onderzoek,recipient_institution,4,0,4,0.0
+funder,Fonds Wetenschappelijk Onderzoek,description,4,0,4,0.0
+funder,Fonds Wetenschappelijk Onderzoek,research_classification,4,0,4,0.0
+funder,Fonds Wetenschappelijk Onderzoek,primary_topic,4,0,4,0.0
+funder,Fonds Wetenschappelijk Onderzoek,start_date,4,0,4,0.0
+funder,Fonds Wetenschappelijk Onderzoek,end_date,4,0,4,0.0
+provenance,"""fwo_fris""",amount_usd,4,4,0,1.0
+provenance,"""fwo_fris""",recipient_country,4,4,0,1.0
+provenance,"""fwo_fris""",institution_country,4,0,4,0.0
+provenance,"""fwo_fris""",recipient_institution,4,0,4,0.0
+provenance,"""fwo_fris""",description,4,0,4,0.0
+provenance,"""fwo_fris""",research_classification,4,0,4,0.0
+provenance,"""fwo_fris""",primary_topic,4,0,4,0.0
+provenance,"""fwo_fris""",start_date,4,0,4,0.0
+provenance,"""fwo_fris""",end_date,4,0,4,0.0
+funder,Agence Nationale de la Recherche,amount_usd,4,0,4,0.0
+funder,Agence Nationale de la Recherche,recipient_country,4,4,0,1.0
+funder,Agence Nationale de la Recherche,institution_country,4,0,4,0.0
+funder,Agence Nationale de la Recherche,recipient_institution,4,0,4,0.0
+funder,Agence Nationale de la Recherche,description,4,0,4,0.0
+funder,Agence Nationale de la Recherche,research_classification,4,0,4,0.0
+funder,Agence Nationale de la Recherche,primary_topic,4,0,4,0.0
+funder,Agence Nationale de la Recherche,start_date,4,0,4,0.0
+funder,Agence Nationale de la Recherche,end_date,4,4,0,1.0
+provenance,"""anr_opendata""",amount_usd,4,0,4,0.0
+provenance,"""anr_opendata""",recipient_country,4,4,0,1.0
+provenance,"""anr_opendata""",institution_country,4,0,4,0.0
+provenance,"""anr_opendata""",recipient_institution,4,0,4,0.0
+provenance,"""anr_opendata""",description,4,0,4,0.0
+provenance,"""anr_opendata""",research_classification,4,0,4,0.0
+provenance,"""anr_opendata""",primary_topic,4,0,4,0.0
+provenance,"""anr_opendata""",start_date,4,0,4,0.0
+provenance,"""anr_opendata""",end_date,4,4,0,1.0
+funder,National Institute of Diabetes and Digestive and Kidney Diseases,amount_usd,3,0,3,0.0
+funder,National Institute of Diabetes and Digestive and Kidney Diseases,recipient_country,3,3,0,1.0
+funder,National Institute of Diabetes and Digestive and Kidney Diseases,institution_country,3,0,3,0.0
+funder,National Institute of Diabetes and Digestive and Kidney Diseases,recipient_institution,3,0,3,0.0
+funder,National Institute of Diabetes and Digestive and Kidney Diseases,description,3,0,3,0.0
+funder,National Institute of Diabetes and Digestive and Kidney Diseases,research_classification,3,0,3,0.0
+funder,National Institute of Diabetes and Digestive and Kidney Diseases,primary_topic,3,0,3,0.0
+funder,National Institute of Diabetes and Digestive and Kidney Diseases,start_date,3,0,3,0.0
+funder,National Institute of Diabetes and Digestive and Kidney Diseases,end_date,3,0,3,0.0
+funder,Human Frontier Science Program,amount_usd,1,0,1,0.0
+funder,Human Frontier Science Program,recipient_country,1,1,0,1.0
+funder,Human Frontier Science Program,institution_country,1,0,1,0.0
+funder,Human Frontier Science Program,recipient_institution,1,0,1,0.0
+funder,Human Frontier Science Program,description,1,0,1,0.0
+funder,Human Frontier Science Program,research_classification,1,0,1,0.0
+funder,Human Frontier Science Program,primary_topic,1,0,1,0.0
+funder,Human Frontier Science Program,start_date,1,0,1,0.0
+funder,Human Frontier Science Program,end_date,1,0,1,0.0
+provenance,"""crossref_work""",amount_usd,10,0,10,0.0
+provenance,"""crossref_work""",recipient_country,10,10,0,1.0
+provenance,"""crossref_work""",institution_country,10,0,10,0.0
+provenance,"""crossref_work""",recipient_institution,10,0,10,0.0
+provenance,"""crossref_work""",description,10,0,10,0.0
+provenance,"""crossref_work""",research_classification,10,0,10,0.0
+provenance,"""crossref_work""",primary_topic,10,0,10,0.0
+provenance,"""crossref_work""",start_date,10,0,10,0.0
+provenance,"""crossref_work""",end_date,10,0,10,0.0
+funder,Danmarks Frie Forskningsfond,amount_usd,2,0,2,0.0
+funder,Danmarks Frie Forskningsfond,recipient_country,2,2,0,1.0
+funder,Danmarks Frie Forskningsfond,institution_country,2,0,2,0.0
+funder,Danmarks Frie Forskningsfond,recipient_institution,2,0,2,0.0
+funder,Danmarks Frie Forskningsfond,description,2,0,2,0.0
+funder,Danmarks Frie Forskningsfond,research_classification,2,0,2,0.0
+funder,Danmarks Frie Forskningsfond,primary_topic,2,0,2,0.0
+funder,Danmarks Frie Forskningsfond,start_date,2,0,2,0.0
+funder,Danmarks Frie Forskningsfond,end_date,2,0,2,0.0
+provenance,"""forskningsportal_dk""",amount_usd,2,0,2,0.0
+provenance,"""forskningsportal_dk""",recipient_country,2,2,0,1.0
+provenance,"""forskningsportal_dk""",institution_country,2,0,2,0.0
+provenance,"""forskningsportal_dk""",recipient_institution,2,0,2,0.0
+provenance,"""forskningsportal_dk""",description,2,0,2,0.0
+provenance,"""forskningsportal_dk""",research_classification,2,0,2,0.0
+provenance,"""forskningsportal_dk""",primary_topic,2,0,2,0.0
+provenance,"""forskningsportal_dk""",start_date,2,0,2,0.0
+provenance,"""forskningsportal_dk""",end_date,2,0,2,0.0
+funder,Fundación BBVA,amount_usd,1,0,1,0.0
+funder,Fundación BBVA,recipient_country,1,1,0,1.0
+funder,Fundación BBVA,institution_country,1,1,0,1.0
+funder,Fundación BBVA,recipient_institution,1,1,0,1.0
+funder,Fundación BBVA,description,1,0,1,0.0
+funder,Fundación BBVA,research_classification,1,1,0,1.0
+funder,Fundación BBVA,primary_topic,1,0,1,0.0
+funder,Fundación BBVA,start_date,1,0,1,0.0
+funder,Fundación BBVA,end_date,1,0,1,0.0
+provenance,"""bbva_frontiers""",amount_usd,1,0,1,0.0
+provenance,"""bbva_frontiers""",recipient_country,1,1,0,1.0
+provenance,"""bbva_frontiers""",institution_country,1,1,0,1.0
+provenance,"""bbva_frontiers""",recipient_institution,1,1,0,1.0
+provenance,"""bbva_frontiers""",description,1,0,1,0.0
+provenance,"""bbva_frontiers""",research_classification,1,1,0,1.0
+provenance,"""bbva_frontiers""",primary_topic,1,0,1,0.0
+provenance,"""bbva_frontiers""",start_date,1,0,1,0.0
+provenance,"""bbva_frontiers""",end_date,1,0,1,0.0
+funder,HORIZON EUROPE Marie Sklodowska-Curie Actions,amount_usd,1,0,1,0.0
+funder,HORIZON EUROPE Marie Sklodowska-Curie Actions,recipient_country,1,0,1,0.0
+funder,HORIZON EUROPE Marie Sklodowska-Curie Actions,institution_country,1,0,1,0.0
+funder,HORIZON EUROPE Marie Sklodowska-Curie Actions,recipient_institution,1,0,1,0.0
+funder,HORIZON EUROPE Marie Sklodowska-Curie Actions,description,1,0,1,0.0
+funder,HORIZON EUROPE Marie Sklodowska-Curie Actions,research_classification,1,0,1,0.0
+funder,HORIZON EUROPE Marie Sklodowska-Curie Actions,primary_topic,1,0,1,0.0
+funder,HORIZON EUROPE Marie Sklodowska-Curie Actions,start_date,1,0,1,0.0
+funder,HORIZON EUROPE Marie Sklodowska-Curie Actions,end_date,1,0,1,0.0
+funder,Harvard University,amount_usd,1,0,1,0.0
+funder,Harvard University,recipient_country,1,1,0,1.0
+funder,Harvard University,institution_country,1,0,1,0.0
+funder,Harvard University,recipient_institution,1,0,1,0.0
+funder,Harvard University,description,1,1,0,1.0
+funder,Harvard University,research_classification,1,1,0,1.0
+funder,Harvard University,primary_topic,1,0,1,0.0
+funder,Harvard University,start_date,1,0,1,0.0
+funder,Harvard University,end_date,1,1,0,1.0
+funder,Stiftelsen för Strategisk Forskning,amount_usd,1,0,1,0.0
+funder,Stiftelsen för Strategisk Forskning,recipient_country,1,1,0,1.0
+funder,Stiftelsen för Strategisk Forskning,institution_country,1,1,0,1.0
+funder,Stiftelsen för Strategisk Forskning,recipient_institution,1,1,0,1.0
+funder,Stiftelsen för Strategisk Forskning,description,1,0,1,0.0
+funder,Stiftelsen för Strategisk Forskning,research_classification,1,0,1,0.0
+funder,Stiftelsen för Strategisk Forskning,primary_topic,1,0,1,0.0
+funder,Stiftelsen för Strategisk Forskning,start_date,1,0,1,0.0
+funder,Stiftelsen för Strategisk Forskning,end_date,1,0,1,0.0
+provenance,"""ssf""",amount_usd,1,0,1,0.0
+provenance,"""ssf""",recipient_country,1,1,0,1.0
+provenance,"""ssf""",institution_country,1,1,0,1.0
+provenance,"""ssf""",recipient_institution,1,1,0,1.0
+provenance,"""ssf""",description,1,0,1,0.0
+provenance,"""ssf""",research_classification,1,0,1,0.0
+provenance,"""ssf""",primary_topic,1,0,1,0.0
+provenance,"""ssf""",start_date,1,0,1,0.0
+provenance,"""ssf""",end_date,1,0,1,0.0
+funder,Boston University,amount_usd,1,0,1,0.0
+funder,Boston University,recipient_country,1,1,0,1.0
+funder,Boston University,institution_country,1,0,1,0.0
+funder,Boston University,recipient_institution,1,0,1,0.0
+funder,Boston University,description,1,1,0,1.0
+funder,Boston University,research_classification,1,0,1,0.0
+funder,Boston University,primary_topic,1,0,1,0.0
+funder,Boston University,start_date,1,0,1,0.0
+funder,Boston University,end_date,1,1,0,1.0
+funder,Institut National Du Cancer,amount_usd,1,0,1,0.0
+funder,Institut National Du Cancer,recipient_country,1,1,0,1.0
+funder,Institut National Du Cancer,institution_country,1,0,1,0.0
+funder,Institut National Du Cancer,recipient_institution,1,0,1,0.0
+funder,Institut National Du Cancer,description,1,0,1,0.0
+funder,Institut National Du Cancer,research_classification,1,0,1,0.0
+funder,Institut National Du Cancer,primary_topic,1,0,1,0.0
+funder,Institut National Du Cancer,start_date,1,1,0,1.0
+funder,Institut National Du Cancer,end_date,1,1,0,1.0
+provenance,"""inca""",amount_usd,1,0,1,0.0
+provenance,"""inca""",recipient_country,1,1,0,1.0
+provenance,"""inca""",institution_country,1,0,1,0.0
+provenance,"""inca""",recipient_institution,1,0,1,0.0
+provenance,"""inca""",description,1,0,1,0.0
+provenance,"""inca""",research_classification,1,0,1,0.0
+provenance,"""inca""",primary_topic,1,0,1,0.0
+provenance,"""inca""",start_date,1,1,0,1.0
+provenance,"""inca""",end_date,1,1,0,1.0
+funder,Memorial Sloan-Kettering Cancer Center,amount_usd,1,0,1,0.0
+funder,Memorial Sloan-Kettering Cancer Center,recipient_country,1,1,0,1.0
+funder,Memorial Sloan-Kettering Cancer Center,institution_country,1,0,1,0.0
+funder,Memorial Sloan-Kettering Cancer Center,recipient_institution,1,0,1,0.0
+funder,Memorial Sloan-Kettering Cancer Center,description,1,1,0,1.0
+funder,Memorial Sloan-Kettering Cancer Center,research_classification,1,1,0,1.0
+funder,Memorial Sloan-Kettering Cancer Center,primary_topic,1,0,1,0.0
+funder,Memorial Sloan-Kettering Cancer Center,start_date,1,0,1,0.0
+funder,Memorial Sloan-Kettering Cancer Center,end_date,1,1,0,1.0
+funder,Vlaamse regering,amount_usd,2,2,0,1.0
+funder,Vlaamse regering,recipient_country,2,2,0,1.0
+funder,Vlaamse regering,institution_country,2,0,2,0.0
+funder,Vlaamse regering,recipient_institution,2,0,2,0.0
+funder,Vlaamse regering,description,2,0,2,0.0
+funder,Vlaamse regering,research_classification,2,0,2,0.0
+funder,Vlaamse regering,primary_topic,2,0,2,0.0
+funder,Vlaamse regering,start_date,2,0,2,0.0
+funder,Vlaamse regering,end_date,2,0,2,0.0
+provenance,"""vlaamse_regering_fris""",amount_usd,2,2,0,1.0
+provenance,"""vlaamse_regering_fris""",recipient_country,2,2,0,1.0
+provenance,"""vlaamse_regering_fris""",institution_country,2,0,2,0.0
+provenance,"""vlaamse_regering_fris""",recipient_institution,2,0,2,0.0
+provenance,"""vlaamse_regering_fris""",description,2,0,2,0.0
+provenance,"""vlaamse_regering_fris""",research_classification,2,0,2,0.0
+provenance,"""vlaamse_regering_fris""",primary_topic,2,0,2,0.0
+provenance,"""vlaamse_regering_fris""",start_date,2,0,2,0.0
+provenance,"""vlaamse_regering_fris""",end_date,2,0,2,0.0
+funder,American Cancer Society,amount_usd,5,0,5,0.0
+funder,American Cancer Society,recipient_country,5,5,0,1.0
+funder,American Cancer Society,institution_country,5,0,5,0.0
+funder,American Cancer Society,recipient_institution,5,0,5,0.0
+funder,American Cancer Society,description,5,0,5,0.0
+funder,American Cancer Society,research_classification,5,0,5,0.0
+funder,American Cancer Society,primary_topic,5,0,5,0.0
+funder,American Cancer Society,start_date,5,0,5,0.0
+funder,American Cancer Society,end_date,5,0,5,0.0
+funder,HORIZON EUROPE European Research Council,amount_usd,2,0,2,0.0
+funder,HORIZON EUROPE European Research Council,recipient_country,2,0,2,0.0
+funder,HORIZON EUROPE European Research Council,institution_country,2,0,2,0.0
+funder,HORIZON EUROPE European Research Council,recipient_institution,2,0,2,0.0
+funder,HORIZON EUROPE European Research Council,description,2,0,2,0.0
+funder,HORIZON EUROPE European Research Council,research_classification,2,0,2,0.0
+funder,HORIZON EUROPE European Research Council,primary_topic,2,0,2,0.0
+funder,HORIZON EUROPE European Research Council,start_date,2,0,2,0.0
+funder,HORIZON EUROPE European Research Council,end_date,2,0,2,0.0
+funder,Fonds de recherche du Québec,amount_usd,2,0,2,0.0
+funder,Fonds de recherche du Québec,recipient_country,2,2,0,1.0
+funder,Fonds de recherche du Québec,institution_country,2,0,2,0.0
+funder,Fonds de recherche du Québec,recipient_institution,2,0,2,0.0
+funder,Fonds de recherche du Québec,description,2,0,2,0.0
+funder,Fonds de recherche du Québec,research_classification,2,0,2,0.0
+funder,Fonds de recherche du Québec,primary_topic,2,0,2,0.0
+funder,Fonds de recherche du Québec,start_date,2,1,1,0.5
+funder,Fonds de recherche du Québec,end_date,2,1,1,0.5
+funder,Engineering and Physical Sciences Research Council,amount_usd,1,0,1,0.0
+funder,Engineering and Physical Sciences Research Council,recipient_country,1,0,1,0.0
+funder,Engineering and Physical Sciences Research Council,institution_country,1,0,1,0.0
+funder,Engineering and Physical Sciences Research Council,recipient_institution,1,0,1,0.0
+funder,Engineering and Physical Sciences Research Council,description,1,0,1,0.0
+funder,Engineering and Physical Sciences Research Council,research_classification,1,0,1,0.0
+funder,Engineering and Physical Sciences Research Council,primary_topic,1,0,1,0.0
+funder,Engineering and Physical Sciences Research Council,start_date,1,0,1,0.0
+funder,Engineering and Physical Sciences Research Council,end_date,1,0,1,0.0
+funder,Sir Jules Thorn Charitable Trust,amount_usd,1,0,1,0.0
+funder,Sir Jules Thorn Charitable Trust,recipient_country,1,1,0,1.0
+funder,Sir Jules Thorn Charitable Trust,institution_country,1,1,0,1.0
+funder,Sir Jules Thorn Charitable Trust,recipient_institution,1,1,0,1.0
+funder,Sir Jules Thorn Charitable Trust,description,1,0,1,0.0
+funder,Sir Jules Thorn Charitable Trust,research_classification,1,0,1,0.0
+funder,Sir Jules Thorn Charitable Trust,primary_topic,1,1,0,1.0
+funder,Sir Jules Thorn Charitable Trust,start_date,1,0,1,0.0
+funder,Sir Jules Thorn Charitable Trust,end_date,1,1,0,1.0
+provenance,"""sir_jules_thorn_360giving""",amount_usd,1,0,1,0.0
+provenance,"""sir_jules_thorn_360giving""",recipient_country,1,1,0,1.0
+provenance,"""sir_jules_thorn_360giving""",institution_country,1,1,0,1.0
+provenance,"""sir_jules_thorn_360giving""",recipient_institution,1,1,0,1.0
+provenance,"""sir_jules_thorn_360giving""",description,1,0,1,0.0
+provenance,"""sir_jules_thorn_360giving""",research_classification,1,0,1,0.0
+provenance,"""sir_jules_thorn_360giving""",primary_topic,1,1,0,1.0
+provenance,"""sir_jules_thorn_360giving""",start_date,1,0,1,0.0
+provenance,"""sir_jules_thorn_360giving""",end_date,1,1,0,1.0
+funder,U.S. Department of Veterans Affairs,amount_usd,10,10,0,1.0
+funder,U.S. Department of Veterans Affairs,recipient_country,10,10,0,1.0
+funder,U.S. Department of Veterans Affairs,institution_country,10,0,10,0.0
+funder,U.S. Department of Veterans Affairs,recipient_institution,10,0,10,0.0
+funder,U.S. Department of Veterans Affairs,description,10,0,10,0.0
+funder,U.S. Department of Veterans Affairs,research_classification,10,0,10,0.0
+funder,U.S. Department of Veterans Affairs,primary_topic,10,0,10,0.0
+funder,U.S. Department of Veterans Affairs,start_date,10,0,10,0.0
+funder,U.S. Department of Veterans Affairs,end_date,10,0,10,0.0
+funder,Conquer Cancer Foundation,amount_usd,1,1,0,1.0
+funder,Conquer Cancer Foundation,recipient_country,1,1,0,1.0
+funder,Conquer Cancer Foundation,institution_country,1,0,1,0.0
+funder,Conquer Cancer Foundation,recipient_institution,1,0,1,0.0
+funder,Conquer Cancer Foundation,description,1,1,0,1.0
+funder,Conquer Cancer Foundation,research_classification,1,0,1,0.0
+funder,Conquer Cancer Foundation,primary_topic,1,0,1,0.0
+funder,Conquer Cancer Foundation,start_date,1,1,0,1.0
+funder,Conquer Cancer Foundation,end_date,1,1,0,1.0
+provenance,"""conquer_cancer_recipients_db""",amount_usd,1,1,0,1.0
+provenance,"""conquer_cancer_recipients_db""",recipient_country,1,1,0,1.0
+provenance,"""conquer_cancer_recipients_db""",institution_country,1,0,1,0.0
+provenance,"""conquer_cancer_recipients_db""",recipient_institution,1,0,1,0.0
+provenance,"""conquer_cancer_recipients_db""",description,1,1,0,1.0
+provenance,"""conquer_cancer_recipients_db""",research_classification,1,0,1,0.0
+provenance,"""conquer_cancer_recipients_db""",primary_topic,1,0,1,0.0
+provenance,"""conquer_cancer_recipients_db""",start_date,1,1,0,1.0
+provenance,"""conquer_cancer_recipients_db""",end_date,1,1,0,1.0
+funder,Breast Cancer Research Foundation,amount_usd,1,1,0,1.0
+funder,Breast Cancer Research Foundation,recipient_country,1,1,0,1.0
+funder,Breast Cancer Research Foundation,institution_country,1,0,1,0.0
+funder,Breast Cancer Research Foundation,recipient_institution,1,0,1,0.0
+funder,Breast Cancer Research Foundation,description,1,0,1,0.0
+funder,Breast Cancer Research Foundation,research_classification,1,0,1,0.0
+funder,Breast Cancer Research Foundation,primary_topic,1,0,1,0.0
+funder,Breast Cancer Research Foundation,start_date,1,0,1,0.0
+funder,Breast Cancer Research Foundation,end_date,1,1,0,1.0
+provenance,"""bcrf_researchers""",amount_usd,1,1,0,1.0
+provenance,"""bcrf_researchers""",recipient_country,1,1,0,1.0
+provenance,"""bcrf_researchers""",institution_country,1,0,1,0.0
+provenance,"""bcrf_researchers""",recipient_institution,1,0,1,0.0
+provenance,"""bcrf_researchers""",description,1,0,1,0.0
+provenance,"""bcrf_researchers""",research_classification,1,0,1,0.0
+provenance,"""bcrf_researchers""",primary_topic,1,0,1,0.0
+provenance,"""bcrf_researchers""",start_date,1,0,1,0.0
+provenance,"""bcrf_researchers""",end_date,1,1,0,1.0
+funder,Canadian Cancer Society Research Institute,amount_usd,1,0,1,0.0
+funder,Canadian Cancer Society Research Institute,recipient_country,1,1,0,1.0
+funder,Canadian Cancer Society Research Institute,institution_country,1,0,1,0.0
+funder,Canadian Cancer Society Research Institute,recipient_institution,1,0,1,0.0
+funder,Canadian Cancer Society Research Institute,description,1,1,0,1.0
+funder,Canadian Cancer Society Research Institute,research_classification,1,0,1,0.0
+funder,Canadian Cancer Society Research Institute,primary_topic,1,0,1,0.0
+funder,Canadian Cancer Society Research Institute,start_date,1,0,1,0.0
+funder,Canadian Cancer Society Research Institute,end_date,1,1,0,1.0
+provenance,"""ccs_funding_results""",amount_usd,1,0,1,0.0
+provenance,"""ccs_funding_results""",recipient_country,1,1,0,1.0
+provenance,"""ccs_funding_results""",institution_country,1,0,1,0.0
+provenance,"""ccs_funding_results""",recipient_institution,1,0,1,0.0
+provenance,"""ccs_funding_results""",description,1,1,0,1.0
+provenance,"""ccs_funding_results""",research_classification,1,0,1,0.0
+provenance,"""ccs_funding_results""",primary_topic,1,0,1,0.0
+provenance,"""ccs_funding_results""",start_date,1,0,1,0.0
+provenance,"""ccs_funding_results""",end_date,1,1,0,1.0
+funder,University of Texas Southwestern Medical Center,amount_usd,1,0,1,0.0
+funder,University of Texas Southwestern Medical Center,recipient_country,1,1,0,1.0
+funder,University of Texas Southwestern Medical Center,institution_country,1,0,1,0.0
+funder,University of Texas Southwestern Medical Center,recipient_institution,1,0,1,0.0
+funder,University of Texas Southwestern Medical Center,description,1,1,0,1.0
+funder,University of Texas Southwestern Medical Center,research_classification,1,1,0,1.0
+funder,University of Texas Southwestern Medical Center,primary_topic,1,0,1,0.0
+funder,University of Texas Southwestern Medical Center,start_date,1,0,1,0.0
+funder,University of Texas Southwestern Medical Center,end_date,1,1,0,1.0
+funder,Lung Cancer Research Foundation,amount_usd,1,1,0,1.0
+funder,Lung Cancer Research Foundation,recipient_country,1,1,0,1.0
+funder,Lung Cancer Research Foundation,institution_country,1,0,1,0.0
+funder,Lung Cancer Research Foundation,recipient_institution,1,0,1,0.0
+funder,Lung Cancer Research Foundation,description,1,1,0,1.0
+funder,Lung Cancer Research Foundation,research_classification,1,0,1,0.0
+funder,Lung Cancer Research Foundation,primary_topic,1,0,1,0.0
+funder,Lung Cancer Research Foundation,start_date,1,0,1,0.0
+funder,Lung Cancer Research Foundation,end_date,1,1,0,1.0
+provenance,"""lcrf""",amount_usd,1,1,0,1.0
+provenance,"""lcrf""",recipient_country,1,1,0,1.0
+provenance,"""lcrf""",institution_country,1,0,1,0.0
+provenance,"""lcrf""",recipient_institution,1,0,1,0.0
+provenance,"""lcrf""",description,1,1,0,1.0
+provenance,"""lcrf""",research_classification,1,0,1,0.0
+provenance,"""lcrf""",primary_topic,1,0,1,0.0
+provenance,"""lcrf""",start_date,1,0,1,0.0
+provenance,"""lcrf""",end_date,1,1,0,1.0
+funder,Cancer Research UK,amount_usd,1,1,0,1.0
+funder,Cancer Research UK,recipient_country,1,1,0,1.0
+funder,Cancer Research UK,institution_country,1,0,1,0.0
+funder,Cancer Research UK,recipient_institution,1,0,1,0.0
+funder,Cancer Research UK,description,1,0,1,0.0
+funder,Cancer Research UK,research_classification,1,0,1,0.0
+funder,Cancer Research UK,primary_topic,1,0,1,0.0
+funder,Cancer Research UK,start_date,1,0,1,0.0
+funder,Cancer Research UK,end_date,1,0,1,0.0
+funder,Agency for Toxic Substances and Disease Registry,amount_usd,1,0,1,0.0
+funder,Agency for Toxic Substances and Disease Registry,recipient_country,1,1,0,1.0
+funder,Agency for Toxic Substances and Disease Registry,institution_country,1,0,1,0.0
+funder,Agency for Toxic Substances and Disease Registry,recipient_institution,1,0,1,0.0
+funder,Agency for Toxic Substances and Disease Registry,description,1,0,1,0.0
+funder,Agency for Toxic Substances and Disease Registry,research_classification,1,1,0,1.0
+funder,Agency for Toxic Substances and Disease Registry,primary_topic,1,0,1,0.0
+funder,Agency for Toxic Substances and Disease Registry,start_date,1,0,1,0.0
+funder,Agency for Toxic Substances and Disease Registry,end_date,1,0,1,0.0
+funder,National Breast Cancer Foundation,amount_usd,1,1,0,1.0
+funder,National Breast Cancer Foundation,recipient_country,1,1,0,1.0
+funder,National Breast Cancer Foundation,institution_country,1,0,1,0.0
+funder,National Breast Cancer Foundation,recipient_institution,1,0,1,0.0
+funder,National Breast Cancer Foundation,description,1,0,1,0.0
+funder,National Breast Cancer Foundation,research_classification,1,0,1,0.0
+funder,National Breast Cancer Foundation,primary_topic,1,0,1,0.0
+funder,National Breast Cancer Foundation,start_date,1,0,1,0.0
+funder,National Breast Cancer Foundation,end_date,1,1,0,1.0
+provenance,"""nbcf_research_projects""",amount_usd,1,1,0,1.0
+provenance,"""nbcf_research_projects""",recipient_country,1,1,0,1.0
+provenance,"""nbcf_research_projects""",institution_country,1,0,1,0.0
+provenance,"""nbcf_research_projects""",recipient_institution,1,0,1,0.0
+provenance,"""nbcf_research_projects""",description,1,0,1,0.0
+provenance,"""nbcf_research_projects""",research_classification,1,0,1,0.0
+provenance,"""nbcf_research_projects""",primary_topic,1,0,1,0.0
+provenance,"""nbcf_research_projects""",start_date,1,0,1,0.0
+provenance,"""nbcf_research_projects""",end_date,1,1,0,1.0
+funder,University of Texas MD Anderson Cancer Center,amount_usd,1,0,1,0.0
+funder,University of Texas MD Anderson Cancer Center,recipient_country,1,1,0,1.0
+funder,University of Texas MD Anderson Cancer Center,institution_country,1,0,1,0.0
+funder,University of Texas MD Anderson Cancer Center,recipient_institution,1,0,1,0.0
+funder,University of Texas MD Anderson Cancer Center,description,1,1,0,1.0
+funder,University of Texas MD Anderson Cancer Center,research_classification,1,1,0,1.0
+funder,University of Texas MD Anderson Cancer Center,primary_topic,1,0,1,0.0
+funder,University of Texas MD Anderson Cancer Center,start_date,1,0,1,0.0
+funder,University of Texas MD Anderson Cancer Center,end_date,1,1,0,1.0
+funder,Erasmus+,amount_usd,5,0,5,0.0
+funder,Erasmus+,recipient_country,5,5,0,1.0
+funder,Erasmus+,institution_country,5,5,0,1.0
+funder,Erasmus+,recipient_institution,5,5,0,1.0
+funder,Erasmus+,description,5,0,5,0.0
+funder,Erasmus+,research_classification,5,0,5,0.0
+funder,Erasmus+,primary_topic,5,0,5,0.0
+funder,Erasmus+,start_date,5,0,5,0.0
+funder,Erasmus+,end_date,5,0,5,0.0
+provenance,"""erasmus_plus""",amount_usd,5,0,5,0.0
+provenance,"""erasmus_plus""",recipient_country,5,5,0,1.0
+provenance,"""erasmus_plus""",institution_country,5,5,0,1.0
+provenance,"""erasmus_plus""",recipient_institution,5,5,0,1.0
+provenance,"""erasmus_plus""",description,5,0,5,0.0
+provenance,"""erasmus_plus""",research_classification,5,0,5,0.0
+provenance,"""erasmus_plus""",primary_topic,5,0,5,0.0
+provenance,"""erasmus_plus""",start_date,5,0,5,0.0
+provenance,"""erasmus_plus""",end_date,5,0,5,0.0
+funder,TrygFonden,amount_usd,1,0,1,0.0
+funder,TrygFonden,recipient_country,1,1,0,1.0
+funder,TrygFonden,institution_country,1,0,1,0.0
+funder,TrygFonden,recipient_institution,1,0,1,0.0
+funder,TrygFonden,description,1,0,1,0.0
+funder,TrygFonden,research_classification,1,0,1,0.0
+funder,TrygFonden,primary_topic,1,0,1,0.0
+funder,TrygFonden,start_date,1,0,1,0.0
+funder,TrygFonden,end_date,1,0,1,0.0
+provenance,"""trygfonden_donations_api""",amount_usd,1,0,1,0.0
+provenance,"""trygfonden_donations_api""",recipient_country,1,1,0,1.0
+provenance,"""trygfonden_donations_api""",institution_country,1,0,1,0.0
+provenance,"""trygfonden_donations_api""",recipient_institution,1,0,1,0.0
+provenance,"""trygfonden_donations_api""",description,1,0,1,0.0
+provenance,"""trygfonden_donations_api""",research_classification,1,0,1,0.0
+provenance,"""trygfonden_donations_api""",primary_topic,1,0,1,0.0
+provenance,"""trygfonden_donations_api""",start_date,1,0,1,0.0
+provenance,"""trygfonden_donations_api""",end_date,1,0,1,0.0
+funder,Institute of Museum and Library Services,amount_usd,1,0,1,0.0
+funder,Institute of Museum and Library Services,recipient_country,1,1,0,1.0
+funder,Institute of Museum and Library Services,institution_country,1,1,0,1.0
+funder,Institute of Museum and Library Services,recipient_institution,1,1,0,1.0
+funder,Institute of Museum and Library Services,description,1,0,1,0.0
+funder,Institute of Museum and Library Services,research_classification,1,0,1,0.0
+funder,Institute of Museum and Library Services,primary_topic,1,0,1,0.0
+funder,Institute of Museum and Library Services,start_date,1,0,1,0.0
+funder,Institute of Museum and Library Services,end_date,1,1,0,1.0
+provenance,"""imls_awarded_grants""",amount_usd,1,0,1,0.0
+provenance,"""imls_awarded_grants""",recipient_country,1,1,0,1.0
+provenance,"""imls_awarded_grants""",institution_country,1,1,0,1.0
+provenance,"""imls_awarded_grants""",recipient_institution,1,1,0,1.0
+provenance,"""imls_awarded_grants""",description,1,0,1,0.0
+provenance,"""imls_awarded_grants""",research_classification,1,0,1,0.0
+provenance,"""imls_awarded_grants""",primary_topic,1,0,1,0.0
+provenance,"""imls_awarded_grants""",start_date,1,0,1,0.0
+provenance,"""imls_awarded_grants""",end_date,1,1,0,1.0
+funder,American Parkinson Disease Association,amount_usd,1,0,1,0.0
+funder,American Parkinson Disease Association,recipient_country,1,1,0,1.0
+funder,American Parkinson Disease Association,institution_country,1,0,1,0.0
+funder,American Parkinson Disease Association,recipient_institution,1,0,1,0.0
+funder,American Parkinson Disease Association,description,1,0,1,0.0
+funder,American Parkinson Disease Association,research_classification,1,0,1,0.0
+funder,American Parkinson Disease Association,primary_topic,1,0,1,0.0
+funder,American Parkinson Disease Association,start_date,1,0,1,0.0
+funder,American Parkinson Disease Association,end_date,1,0,1,0.0
+funder,"Ministero dell’Istruzione, dell’Università e della Ricerca",amount_usd,1,0,1,0.0
+funder,"Ministero dell’Istruzione, dell’Università e della Ricerca",recipient_country,1,1,0,1.0
+funder,"Ministero dell’Istruzione, dell’Università e della Ricerca",institution_country,1,0,1,0.0
+funder,"Ministero dell’Istruzione, dell’Università e della Ricerca",recipient_institution,1,0,1,0.0
+funder,"Ministero dell’Istruzione, dell’Università e della Ricerca",description,1,0,1,0.0
+funder,"Ministero dell’Istruzione, dell’Università e della Ricerca",research_classification,1,0,1,0.0
+funder,"Ministero dell’Istruzione, dell’Università e della Ricerca",primary_topic,1,0,1,0.0
+funder,"Ministero dell’Istruzione, dell’Università e della Ricerca",start_date,1,1,0,1.0
+funder,"Ministero dell’Istruzione, dell’Università e della Ricerca",end_date,1,1,0,1.0
+provenance,"""mur_prin_portal""",amount_usd,1,0,1,0.0
+provenance,"""mur_prin_portal""",recipient_country,1,1,0,1.0
+provenance,"""mur_prin_portal""",institution_country,1,0,1,0.0
+provenance,"""mur_prin_portal""",recipient_institution,1,0,1,0.0
+provenance,"""mur_prin_portal""",description,1,0,1,0.0
+provenance,"""mur_prin_portal""",research_classification,1,0,1,0.0
+provenance,"""mur_prin_portal""",primary_topic,1,0,1,0.0
+provenance,"""mur_prin_portal""",start_date,1,1,0,1.0
+provenance,"""mur_prin_portal""",end_date,1,1,0,1.0
+provenance,"""frqs""",amount_usd,1,0,1,0.0
+provenance,"""frqs""",recipient_country,1,1,0,1.0
+provenance,"""frqs""",institution_country,1,0,1,0.0
+provenance,"""frqs""",recipient_institution,1,0,1,0.0
+provenance,"""frqs""",description,1,0,1,0.0
+provenance,"""frqs""",research_classification,1,0,1,0.0
+provenance,"""frqs""",primary_topic,1,0,1,0.0
+provenance,"""frqs""",start_date,1,1,0,1.0
+provenance,"""frqs""",end_date,1,1,0,1.0
+funder,Arts and Humanities Research Council,amount_usd,2,0,2,0.0
+funder,Arts and Humanities Research Council,recipient_country,2,0,2,0.0
+funder,Arts and Humanities Research Council,institution_country,2,1,1,0.5
+funder,Arts and Humanities Research Council,recipient_institution,2,1,1,0.5
+funder,Arts and Humanities Research Council,description,2,0,2,0.0
+funder,Arts and Humanities Research Council,research_classification,2,0,2,0.0
+funder,Arts and Humanities Research Council,primary_topic,2,0,2,0.0
+funder,Arts and Humanities Research Council,start_date,2,0,2,0.0
+funder,Arts and Humanities Research Council,end_date,2,0,2,0.0
+funder,Maudsley Charity,amount_usd,1,0,1,0.0
+funder,Maudsley Charity,recipient_country,1,1,0,1.0
+funder,Maudsley Charity,institution_country,1,0,1,0.0
+funder,Maudsley Charity,recipient_institution,1,0,1,0.0
+funder,Maudsley Charity,description,1,0,1,0.0
+funder,Maudsley Charity,research_classification,1,1,0,1.0
+funder,Maudsley Charity,primary_topic,1,0,1,0.0
+funder,Maudsley Charity,start_date,1,0,1,0.0
+funder,Maudsley Charity,end_date,1,0,1,0.0
+provenance,"""maudsley_360giving""",amount_usd,1,0,1,0.0
+provenance,"""maudsley_360giving""",recipient_country,1,1,0,1.0
+provenance,"""maudsley_360giving""",institution_country,1,0,1,0.0
+provenance,"""maudsley_360giving""",recipient_institution,1,0,1,0.0
+provenance,"""maudsley_360giving""",description,1,0,1,0.0
+provenance,"""maudsley_360giving""",research_classification,1,1,0,1.0
+provenance,"""maudsley_360giving""",primary_topic,1,0,1,0.0
+provenance,"""maudsley_360giving""",start_date,1,0,1,0.0
+provenance,"""maudsley_360giving""",end_date,1,0,1,0.0
+funder,Volkswagen Foundation,amount_usd,1,0,1,0.0
+funder,Volkswagen Foundation,recipient_country,1,1,0,1.0
+funder,Volkswagen Foundation,institution_country,1,0,1,0.0
+funder,Volkswagen Foundation,recipient_institution,1,0,1,0.0
+funder,Volkswagen Foundation,description,1,0,1,0.0
+funder,Volkswagen Foundation,research_classification,1,0,1,0.0
+funder,Volkswagen Foundation,primary_topic,1,0,1,0.0
+funder,Volkswagen Foundation,start_date,1,0,1,0.0
+funder,Volkswagen Foundation,end_date,1,0,1,0.0
+provenance,"""volkswagen_foundation_projektdatenbank""",amount_usd,1,0,1,0.0
+provenance,"""volkswagen_foundation_projektdatenbank""",recipient_country,1,1,0,1.0
+provenance,"""volkswagen_foundation_projektdatenbank""",institution_country,1,0,1,0.0
+provenance,"""volkswagen_foundation_projektdatenbank""",recipient_institution,1,0,1,0.0
+provenance,"""volkswagen_foundation_projektdatenbank""",description,1,0,1,0.0
+provenance,"""volkswagen_foundation_projektdatenbank""",research_classification,1,0,1,0.0
+provenance,"""volkswagen_foundation_projektdatenbank""",primary_topic,1,0,1,0.0
+provenance,"""volkswagen_foundation_projektdatenbank""",start_date,1,0,1,0.0
+provenance,"""volkswagen_foundation_projektdatenbank""",end_date,1,0,1,0.0
+funder,National Endowment for the Humanities,amount_usd,1,0,1,0.0
+funder,National Endowment for the Humanities,recipient_country,1,1,0,1.0
+funder,National Endowment for the Humanities,institution_country,1,0,1,0.0
+funder,National Endowment for the Humanities,recipient_institution,1,0,1,0.0
+funder,National Endowment for the Humanities,description,1,0,1,0.0
+funder,National Endowment for the Humanities,research_classification,1,0,1,0.0
+funder,National Endowment for the Humanities,primary_topic,1,0,1,0.0
+funder,National Endowment for the Humanities,start_date,1,0,1,0.0
+funder,National Endowment for the Humanities,end_date,1,0,1,0.0
+provenance,"""neh_open_data""",amount_usd,1,0,1,0.0
+provenance,"""neh_open_data""",recipient_country,1,1,0,1.0
+provenance,"""neh_open_data""",institution_country,1,0,1,0.0
+provenance,"""neh_open_data""",recipient_institution,1,0,1,0.0
+provenance,"""neh_open_data""",description,1,0,1,0.0
+provenance,"""neh_open_data""",research_classification,1,0,1,0.0
+provenance,"""neh_open_data""",primary_topic,1,0,1,0.0
+provenance,"""neh_open_data""",start_date,1,0,1,0.0
+provenance,"""neh_open_data""",end_date,1,0,1,0.0
+funder,Garfield Weston Foundation,amount_usd,1,0,1,0.0
+funder,Garfield Weston Foundation,recipient_country,1,1,0,1.0
+funder,Garfield Weston Foundation,institution_country,1,1,0,1.0
+funder,Garfield Weston Foundation,recipient_institution,1,1,0,1.0
+funder,Garfield Weston Foundation,description,1,0,1,0.0
+funder,Garfield Weston Foundation,research_classification,1,1,0,1.0
+funder,Garfield Weston Foundation,primary_topic,1,1,0,1.0
+funder,Garfield Weston Foundation,start_date,1,0,1,0.0
+funder,Garfield Weston Foundation,end_date,1,1,0,1.0
+provenance,"""garfield_weston_foundation""",amount_usd,1,0,1,0.0
+provenance,"""garfield_weston_foundation""",recipient_country,1,1,0,1.0
+provenance,"""garfield_weston_foundation""",institution_country,1,1,0,1.0
+provenance,"""garfield_weston_foundation""",recipient_institution,1,1,0,1.0
+provenance,"""garfield_weston_foundation""",description,1,0,1,0.0
+provenance,"""garfield_weston_foundation""",research_classification,1,1,0,1.0
+provenance,"""garfield_weston_foundation""",primary_topic,1,1,0,1.0
+provenance,"""garfield_weston_foundation""",start_date,1,0,1,0.0
+provenance,"""garfield_weston_foundation""",end_date,1,1,0,1.0
+funder,Belgian Federal Science Policy Office,amount_usd,1,1,0,1.0
+funder,Belgian Federal Science Policy Office,recipient_country,1,1,0,1.0
+funder,Belgian Federal Science Policy Office,institution_country,1,0,1,0.0
+funder,Belgian Federal Science Policy Office,recipient_institution,1,0,1,0.0
+funder,Belgian Federal Science Policy Office,description,1,0,1,0.0
+funder,Belgian Federal Science Policy Office,research_classification,1,0,1,0.0
+funder,Belgian Federal Science Policy Office,primary_topic,1,0,1,0.0
+funder,Belgian Federal Science Policy Office,start_date,1,0,1,0.0
+funder,Belgian Federal Science Policy Office,end_date,1,0,1,0.0
+provenance,"""belspo_fris""",amount_usd,1,1,0,1.0
+provenance,"""belspo_fris""",recipient_country,1,1,0,1.0
+provenance,"""belspo_fris""",institution_country,1,0,1,0.0
+provenance,"""belspo_fris""",recipient_institution,1,0,1,0.0
+provenance,"""belspo_fris""",description,1,0,1,0.0
+provenance,"""belspo_fris""",research_classification,1,0,1,0.0
+provenance,"""belspo_fris""",primary_topic,1,0,1,0.0
+provenance,"""belspo_fris""",start_date,1,0,1,0.0
+provenance,"""belspo_fris""",end_date,1,0,1,0.0
+funder,Health and Medical Research Fund,amount_usd,1,0,1,0.0
+funder,Health and Medical Research Fund,recipient_country,1,1,0,1.0
+funder,Health and Medical Research Fund,institution_country,1,0,1,0.0
+funder,Health and Medical Research Fund,recipient_institution,1,0,1,0.0
+funder,Health and Medical Research Fund,description,1,0,1,0.0
+funder,Health and Medical Research Fund,research_classification,1,0,1,0.0
+funder,Health and Medical Research Fund,primary_topic,1,0,1,0.0
+funder,Health and Medical Research Fund,start_date,1,0,1,0.0
+funder,Health and Medical Research Fund,end_date,1,1,0,1.0
+provenance,"""hmrf""",amount_usd,1,0,1,0.0
+provenance,"""hmrf""",recipient_country,1,1,0,1.0
+provenance,"""hmrf""",institution_country,1,0,1,0.0
+provenance,"""hmrf""",recipient_institution,1,0,1,0.0
+provenance,"""hmrf""",description,1,0,1,0.0
+provenance,"""hmrf""",research_classification,1,0,1,0.0
+provenance,"""hmrf""",primary_topic,1,0,1,0.0
+provenance,"""hmrf""",start_date,1,0,1,0.0
+provenance,"""hmrf""",end_date,1,1,0,1.0
+funder,Templeton World Charity Foundation,amount_usd,1,0,1,0.0
+funder,Templeton World Charity Foundation,recipient_country,1,1,0,1.0
+funder,Templeton World Charity Foundation,institution_country,1,0,1,0.0
+funder,Templeton World Charity Foundation,recipient_institution,1,0,1,0.0
+funder,Templeton World Charity Foundation,description,1,0,1,0.0
+funder,Templeton World Charity Foundation,research_classification,1,1,0,1.0
+funder,Templeton World Charity Foundation,primary_topic,1,0,1,0.0
+funder,Templeton World Charity Foundation,start_date,1,0,1,0.0
+funder,Templeton World Charity Foundation,end_date,1,0,1,0.0
+provenance,"""twcf_project_database""",amount_usd,1,0,1,0.0
+provenance,"""twcf_project_database""",recipient_country,1,1,0,1.0
+provenance,"""twcf_project_database""",institution_country,1,0,1,0.0
+provenance,"""twcf_project_database""",recipient_institution,1,0,1,0.0
+provenance,"""twcf_project_database""",description,1,0,1,0.0
+provenance,"""twcf_project_database""",research_classification,1,1,0,1.0
+provenance,"""twcf_project_database""",primary_topic,1,0,1,0.0
+provenance,"""twcf_project_database""",start_date,1,0,1,0.0
+provenance,"""twcf_project_database""",end_date,1,0,1,0.0
+funder,Israel Science Foundation,amount_usd,1,0,1,0.0
+funder,Israel Science Foundation,recipient_country,1,1,0,1.0
+funder,Israel Science Foundation,institution_country,1,0,1,0.0
+funder,Israel Science Foundation,recipient_institution,1,0,1,0.0
+funder,Israel Science Foundation,description,1,0,1,0.0
+funder,Israel Science Foundation,research_classification,1,0,1,0.0
+funder,Israel Science Foundation,primary_topic,1,0,1,0.0
+funder,Israel Science Foundation,start_date,1,0,1,0.0
+funder,Israel Science Foundation,end_date,1,0,1,0.0
+provenance,"""isf_grant_search""",amount_usd,1,0,1,0.0
+provenance,"""isf_grant_search""",recipient_country,1,1,0,1.0
+provenance,"""isf_grant_search""",institution_country,1,0,1,0.0
+provenance,"""isf_grant_search""",recipient_institution,1,0,1,0.0
+provenance,"""isf_grant_search""",description,1,0,1,0.0
+provenance,"""isf_grant_search""",research_classification,1,0,1,0.0
+provenance,"""isf_grant_search""",primary_topic,1,0,1,0.0
+provenance,"""isf_grant_search""",start_date,1,0,1,0.0
+provenance,"""isf_grant_search""",end_date,1,0,1,0.0

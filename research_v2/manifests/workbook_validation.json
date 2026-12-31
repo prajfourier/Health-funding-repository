@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-31T14:30:41.964841+00:00",
+  "source_text_roundtrip": true,
+  "blank_decisions": true,
+  "record_n": 270,
+  "geography_record_n": 100,
+  "independent_files": 3,
+  "checks": [
+    {
+      "workbook": "reviewer1",
+      "check": "check_formulas.py",
+      "returncode": 0,
+      "output": "Formula checks passed (0 declared Active Selection ranges).\n"
+    },
+    {
+      "workbook": "reviewer1",
+      "check": "check_worksheet_order.py",
+      "returncode": 0,
+      "output": "Worksheet order and error-cache checks passed (6 worksheet parts checked).\n"
+    },
+    {
+      "workbook": "reviewer2",
+      "check": "check_formulas.py",
+      "returncode": 0,
+      "output": "Formula checks passed (0 declared Active Selection ranges).\n"
+    },
+    {
+      "workbook": "reviewer2",
+      "check": "check_worksheet_order.py",
+      "returncode": 0,
+      "output": "Worksheet order and error-cache checks passed (6 worksheet parts checked).\n"
+    },
+    {
+      "workbook": "adjudication",
+      "check": "check_formulas.py",
+      "returncode": 0,
+      "output": "Formula checks passed (0 declared Active Selection ranges).\n"
+    },
+    {
+      "workbook": "adjudication",
+      "check": "check_worksheet_order.py",
+      "returncode": 0,
+      "output": "Worksheet order and error-cache checks passed (6 worksheet parts checked).\n"
+    }
+  ],
+  "limitations": "All six template views rendered. Native Excel interaction/printing not verified. Artifact export process returned code 1 at shutdown after producing all files; reopened contents and checks passed.",
+  "authoring_docs_missing": "Bundled artifact-tool/docs/spreadsheets/API_QUICK_START.md absent; one documented help query used"
+}

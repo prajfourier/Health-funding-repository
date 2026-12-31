@@ -1,0 +1,16 @@
+name: Research V2 public evidence
+on:
+  push:
+    paths: ['research_v2/**', '.github/workflows/research-v2-public.yml']
+  pull_request:
+    paths: ['research_v2/**', '.github/workflows/research-v2-public.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  aggregate-evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify released aggregates without private inputs
+        run: python3 -m research_v2.verify_public
