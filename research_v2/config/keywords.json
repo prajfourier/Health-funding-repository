@@ -1,0 +1,8 @@
+{
+  "maternal_newborn": "\\b(maternal|neonatal|newborn)\\b",
+  "hiv": "\\b(HIV|AIDS)\\b",
+  "tuberculosis": "\\btuberculosis\\b",
+  "malaria": "\\bmalaria\\b",
+  "cancer": "\\b(cancer|neoplasm|oncology)\\b",
+  "mental_health": "\\b(mental\\s+health|psychiatric|depression)\\b"
+}

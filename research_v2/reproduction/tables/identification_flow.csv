@@ -1,0 +1,10 @@
+stage,n,unit
+award_sample_memberships,600,memberships
+unique_awards,580,awards
+excess_domain_memberships,20,memberships_not_unique_duplicate_awards
+recorded_children,49,awards
+eligible_nonchild,531,awards
+eligible_known_usd,484,awards
+eligible_missing_usd,47,awards
+human_review_selected,90,unique_awards
+human_review_completed,0,awards

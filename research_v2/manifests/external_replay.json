@@ -1,0 +1,11 @@
+{
+  "original_fields": 29,
+  "nih_fields": 8,
+  "access_dates": [
+    "2026-12-27",
+    "2026-12-29"
+  ],
+  "live_refresh": false,
+  "ledger_sha256": "5a0efacc80d7872810ac4c67a70f2ac5e8a8ff8a6446ee6d4c4dc4c1d90cdf79",
+  "nih_sha256": "f0b6f202ccbeb52a30f4ee5da1e56351174a65704eed337e322e9f7cf3b77380"
+}

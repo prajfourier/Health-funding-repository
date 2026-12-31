@@ -1,0 +1,41 @@
+{
+  "utc": "2026-12-31T14:32:22.988977+00:00",
+  "baseline_n": 531,
+  "baseline_known_n": 484,
+  "baseline_cents": 50763904195,
+  "exact_overlap_rows_checked": 12,
+  "regression_checks": [
+    {
+      "outcome": "amount_usd",
+      "max_coefficient_difference": 1.5116796703296131e-12,
+      "score_max": 6.637308480605952e-10,
+      "optimizer": "scipy_BFGS_independent_of_GLM_IRLS"
+    },
+    {
+      "outcome": "description",
+      "max_coefficient_difference": 1.7352252967839377e-10,
+      "score_max": 6.097058424803237e-08,
+      "optimizer": "scipy_BFGS_independent_of_GLM_IRLS"
+    },
+    {
+      "outcome": "end_date",
+      "max_coefficient_difference": 2.388613751236335e-10,
+      "score_max": 1.997869725212098e-08,
+      "optimizer": "scipy_BFGS_independent_of_GLM_IRLS"
+    },
+    {
+      "outcome": "institution_country",
+      "max_coefficient_difference": 3.434160511517348e-09,
+      "score_max": 4.4974345525528037e-08,
+      "optimizer": "scipy_BFGS_independent_of_GLM_IRLS"
+    },
+    {
+      "outcome": "research_classification",
+      "max_coefficient_difference": 5.390488055923015e-11,
+      "score_max": 1.4084794996982453e-09,
+      "optimizer": "scipy_BFGS_independent_of_GLM_IRLS"
+    }
+  ],
+  "status": "passed",
+  "scope": "Independent implementation within this session, not independent human scientific review"
+}

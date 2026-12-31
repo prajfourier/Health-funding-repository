@@ -1,0 +1,38 @@
+test_fractional_conservation (test_methods.FrozenOutputTests.test_fractional_conservation) ... ok
+test_no_completed_human_labels (test_methods.FrozenOutputTests.test_no_completed_human_labels) ... ok
+test_reproduced_tables (test_methods.FrozenOutputTests.test_reproduced_tables) ... ok
+test_review_blinding (test_methods.FrozenOutputTests.test_review_blinding) ... ok
+test_review_design (test_methods.FrozenOutputTests.test_review_design) ... ok
+test_topic_only_appendix_separate (test_methods.FrozenOutputTests.test_topic_only_appendix_separate) ... ok
+test_v1_unchanged (test_methods.FrozenOutputTests.test_v1_unchanged) ... ok
+test_count_mismatch_refused (test_methods.PopulationTests.test_count_mismatch_refused) ... ok
+test_duplicate_ids_refused (test_methods.PopulationTests.test_duplicate_ids_refused) ... ok
+test_hash_mismatch_refused (test_methods.PopulationTests.test_hash_mismatch_refused) ... ok
+test_unconsumed_cursor_refused (test_methods.PopulationTests.test_unconsumed_cursor_refused) ... ok
+test_all_missing_no_sum (test_methods.StatisticalTests.test_all_missing_no_sum) ... ok
+test_allocation_caps (test_methods.StatisticalTests.test_allocation_caps) ... ok
+test_blank_reviews_rejected (test_methods.StatisticalTests.test_blank_reviews_rejected) ... ok
+test_burden_gate_blocks_samples (test_methods.StatisticalTests.test_burden_gate_blocks_samples) ... ok
+test_census_zero_sampling_variance (test_methods.StatisticalTests.test_census_zero_sampling_variance) ... ok
+test_false_is_observed (test_methods.StatisticalTests.test_false_is_observed) ... ok
+test_incomplete_stratum_refused (test_methods.StatisticalTests.test_incomplete_stratum_refused) ... ok
+test_kappa_degenerate (test_methods.StatisticalTests.test_kappa_degenerate) ... ok
+test_kappa_perfect (test_methods.StatisticalTests.test_kappa_perfect) ... ok
+test_missing_not_zero (test_methods.StatisticalTests.test_missing_not_zero) ... ok
+test_negative_weights_refused (test_methods.StatisticalTests.test_negative_weights_refused) ... ok
+test_no_shared_known_money (test_methods.StatisticalTests.test_no_shared_known_money) ... ok
+test_weighted_confusion (test_methods.StatisticalTests.test_weighted_confusion) ... ok
+test_weighted_jaccard (test_methods.StatisticalTests.test_weighted_jaccard) ... ok
+test_zero_union_undefined (test_methods.StatisticalTests.test_zero_union_undefined) ... ok
+test_duplicate_labels_refused (test_methods.StructuredOutputTests.test_duplicate_labels_refused) ... ok
+test_execution_disabled_before_network (test_methods.StructuredOutputTests.test_execution_disabled_before_network) ... ok
+test_fabricated_evidence_refused (test_methods.StructuredOutputTests.test_fabricated_evidence_refused) ... ok
+test_inferred_transfer_refused (test_methods.StructuredOutputTests.test_inferred_transfer_refused) ... ok
+test_invalid_iso_refused (test_methods.StructuredOutputTests.test_invalid_iso_refused) ... ok
+test_valid_schema (test_methods.StructuredOutputTests.test_valid_schema) ... ok
+test_wrong_award_refused (test_methods.StructuredOutputTests.test_wrong_award_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 1.483s
+
+OK

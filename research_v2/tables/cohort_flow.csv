@@ -1,0 +1,14 @@
+metric,value
+memberships,600
+unique_awards,580
+excluded_children,49
+n,531
+known_n,484
+missing_n,47
+known_fraction,0.911487758945386
+observed_usd,507639041.95
+review_prepared,270
+review_legacy,90
+geography_review_prepared,100
+model_predictions,0
+human_reviews_completed,0

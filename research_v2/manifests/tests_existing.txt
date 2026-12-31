@@ -1,0 +1,43 @@
+Retrieved 1 unique awards...
+Retrieved 2 unique awards...
+test_budget_stops_before_network_and_no_secret_query (test_landscape.LandscapeTests.test_budget_stops_before_network_and_no_secret_query) ... ok
+test_disk_entity_staging (test_landscape.LandscapeTests.test_disk_entity_staging) ... ok
+test_duplicate_and_drift_not_census (test_landscape.LandscapeTests.test_duplicate_and_drift_not_census) ... ok
+test_fractional_conservation_and_unknown (test_landscape.LandscapeTests.test_fractional_conservation_and_unknown) ... ok
+test_missing_zero_signed_and_hierarchy (test_landscape.LandscapeTests.test_missing_zero_signed_and_hierarchy) ... ok
+test_query_identity_and_intersection (test_landscape.LandscapeTests.test_query_identity_and_intersection) ... ok
+test_raw_cache_integrity (test_landscape.LandscapeTests.test_raw_cache_integrity) ... ok
+test_resume_cached_and_terminal_no_duplicate (test_landscape.LandscapeTests.test_resume_cached_and_terminal_no_duplicate) ... ok
+test_all_missing_not_zero (test_manuscript.ManuscriptTests.test_all_missing_not_zero) ... ok
+test_false_and_zero_are_available (test_manuscript.ManuscriptTests.test_false_and_zero_are_available) ... ok
+test_institution_country_deduplication (test_manuscript.ManuscriptTests.test_institution_country_deduplication) ... ok
+test_keyword_frame_union_is_degenerate (test_manuscript.ManuscriptTests.test_keyword_frame_union_is_degenerate) ... ok
+test_overlap_is_set_based (test_manuscript.ManuscriptTests.test_overlap_is_set_based) ... ok
+test_zero_missing_and_signed_values (test_manuscript.ManuscriptTests.test_zero_missing_and_signed_values) ... ok
+test_affiliations_are_separate_from_recipients (test_normalize.TestAwardNormalization.test_affiliations_are_separate_from_recipients) ... ok
+test_missing_is_not_zero (test_normalize.TestAwardNormalization.test_missing_is_not_zero) ... ok
+test_missing_topic (test_normalize.TestAwardNormalization.test_missing_topic) ... ok
+test_multiple_not_double_counted (test_normalize.TestAwardNormalization.test_multiple_not_double_counted) ... ok
+test_nonfinite_invalid (test_normalize.TestAwardNormalization.test_nonfinite_invalid) ... ok
+test_recipient_country_has_priority (test_normalize.TestAwardNormalization.test_recipient_country_has_priority) ... ok
+test_subaward_flag (test_normalize.TestAwardNormalization.test_subaward_flag) ... ok
+test_evidence_preserved (test_observatory.ObservatoryTests.test_evidence_preserved) ... ok
+test_resume (test_observatory.ObservatoryTests.test_resume) ... ok
+test_validation (test_observatory.ObservatoryTests.test_validation) ... ok
+test_known_false_and_multiple (test_pilot.PilotTests.test_known_false_and_multiple) ... ok
+test_signed_and_positive (test_pilot.PilotTests.test_signed_and_positive) ... ok
+test_exact_case_and_committed_paths (test_publication.PublicationTests.test_exact_case_and_committed_paths) ... ok
+test_references_html_images_and_fenced_examples (test_publication.PublicationTests.test_references_html_images_and_fenced_examples) ... ok
+test_identifier_conflicts_and_candidates (test_research.AuditTests.test_identifier_conflicts_and_candidates) ... ok
+test_work_minimization (test_research.AuditTests.test_work_minimization) ... ok
+test_grouping (test_results.Results.test_grouping) ... ok
+test_influence_drops_shared_papers (test_results.Results.test_influence_drops_shared_papers) ... ok
+test_partitions (test_results.Results.test_partitions) ... ok
+test_duplicate_groups_never_complete (test_strengthening.StrengtheningTests.test_duplicate_groups_never_complete) ... ok
+test_group_resume_and_single_value_reconciliation (test_strengthening.StrengtheningTests.test_group_resume_and_single_value_reconciliation) ... ok
+test_review_unique_balanced_and_no_human_judgments (test_strengthening.StrengtheningTests.test_review_unique_balanced_and_no_human_judgments) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.615s
+
+OK

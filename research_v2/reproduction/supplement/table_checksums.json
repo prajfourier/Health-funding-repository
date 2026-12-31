@@ -1,0 +1,18 @@
+{
+  "completeness.csv": "9afac93b113bc82efe40d87d959698af3d530609ee9066f2bfab1758ae4cf107",
+  "count_overlap_proxies.csv": "f27415c327ceb37f7879dbdde4e9d2e72eb65f10e3d3b5ddbe8ac028290942b1",
+  "definition_counts.csv": "3f4851fcfd7bf9c4ca4a70fade5da607c693d63a767a0d422ef7cd2924094f56",
+  "domain_sample_overlap.csv": "12714f0e21d121ef1efc0de154477aa284edea79a643b12c4d94802fc14b2e07",
+  "exact_membership_cells.csv": "314d48bb073065988f1248549f5b7b24c809fce407b9240eebfd7eb871ea87de",
+  "exact_sample_overlap.csv": "71271eb362f2445a170fc00ca636881c94c52d62354bc19a8c654abefd437419",
+  "external_evidence_status.csv": "e25b356061f098f6c1afa13f1b8c244aecdb1599eaa17be63d3711d56d22e99f",
+  "geographic_sensitivity.csv": "10c2c6593fbe6577ca0557ba146edd745983ed1bb5d3b214f58ccc7d4552df2d",
+  "identification_flow.csv": "6a861b6acbf39ee5beb08d268f9b2e4734ff0a8b3dbabd19eca84faa9efd43dd",
+  "inclusion_sensitivity.csv": "e08f9487f7a8567d550d9276af13f316f64d58e59cb2914a7c018b600cfb98d9",
+  "input_lineage.csv": "f25325b6bb38843e93fc5252df1b13e51addfcd47e52f08774ae9052b5c56e30",
+  "missing_amount_scenarios.csv": "6b424296745c8b0667c7a42fdf5d2b126399fd6a196d40d6ce582382530242e1",
+  "review_strata.csv": "f39ea0272ae6bd153c8101f5f5d41478f7b0db993470aa332e248ba34f63eabd",
+  "snapshot_consistency.csv": "0b3e6f52aa8d17c386ff63d2b332f40ef9c054fa67e39441985a14efa7d099cf",
+  "strategy_money.csv": "1cdf1dbf7a3f4334d72dbefdd1c756a46b459f62b18ca4b342e8aa03e10f6bb2",
+  "stratified_money.csv": "940e155fc88c79c3087e3571950189a4755e474a84751afb135a8e085244c9b5"
+}

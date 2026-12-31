@@ -1,0 +1,153 @@
+{
+  "type": "object",
+  "properties": {
+    "award_id": {
+      "type": "string"
+    },
+    "domains": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "enum": [
+              "maternal_newborn",
+              "hiv",
+              "tuberculosis",
+              "malaria",
+              "cancer",
+              "mental_health",
+              "other_health",
+              "non_health",
+              "insufficient_information"
+            ]
+          },
+          "decision": {
+            "type": "string",
+            "enum": [
+              "yes",
+              "no",
+              "uncertain"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "uncertainty_reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "label",
+          "decision",
+          "evidence",
+          "uncertainty_reason"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 9,
+      "maxItems": 9
+    },
+    "purpose": {
+      "type": "object",
+      "properties": {
+        "label": {
+          "type": "string",
+          "enum": [
+            "research",
+            "infrastructure_capacity",
+            "implementation_service",
+            "mixed",
+            "nonresearch",
+            "uncertain"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "uncertainty_reason": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "label",
+        "evidence",
+        "uncertainty_reason"
+      ],
+      "additionalProperties": false
+    },
+    "locations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role": {
+            "type": "string",
+            "enum": [
+              "lead_recipient_institution",
+              "collaborating_institution",
+              "research_implementation",
+              "beneficiary_population",
+              "financial_recipient",
+              "ambiguous_unspecified"
+            ]
+          },
+          "place_text": {
+            "type": "string"
+          },
+          "country_code": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "explicit",
+              "inferred",
+              "uncertain"
+            ]
+          },
+          "uncertainty_reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "role",
+          "place_text",
+          "country_code",
+          "evidence",
+          "status",
+          "uncertainty_reason"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "location_completeness": {
+      "type": "string",
+      "enum": [
+        "assessed",
+        "insufficient_information"
+      ]
+    }
+  },
+  "required": [
+    "award_id",
+    "domains",
+    "purpose",
+    "locations",
+    "location_completeness"
+  ],
+  "additionalProperties": false
+}

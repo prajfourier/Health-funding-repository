@@ -1,0 +1,15 @@
+{
+  "execute": false,
+  "endpoint": null,
+  "model": null,
+  "model_version": null,
+  "temperature": 0,
+  "top_p": 1,
+  "max_tokens": 6000,
+  "max_input_characters": 60000,
+  "max_requests": 0,
+  "api_key_environment_variable": "HFR_LLM_API_KEY",
+  "charge_policy": "No paid calls authorized. Configure only an independently confirmed free or local endpoint.",
+  "no_truncation": true,
+  "automatic_retries": 0
+}

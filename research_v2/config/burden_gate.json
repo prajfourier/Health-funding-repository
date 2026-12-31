@@ -1,0 +1,12 @@
+{
+  "funding_frame": "equal_sized_keyword_samples",
+  "complete_bounded_population": false,
+  "geographic_attribution_validated": false,
+  "financial_basis_aligned": false,
+  "years_aligned": false,
+  "disease_crosswalk_approved": false,
+  "burden_population_inputs_verified": false,
+  "amount_coverage_adequate": false,
+  "geographic_rows_mutually_exclusive": false,
+  "domain_allocation_conserves_money": false
+}

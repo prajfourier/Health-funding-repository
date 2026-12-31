@@ -1,0 +1,76 @@
+[
+  {
+    "figure": "01_retrieval_overlap",
+    "sources": [
+      "tables/monetary_overlap.csv"
+    ],
+    "caption": "Exact IDs after excluding recorded children. Topic-only retrieval outside the keyword frames is unobserved, not established to be zero. This stacked set partition avoids a misleading full-population Venn diagram.",
+    "source_hashes": {
+      "tables/monetary_overlap.csv": "a427b18c80512ea93040c6777da9fb2f52d310348c998b2c8a91f481f8995d68"
+    }
+  },
+  {
+    "figure": "02_monetary_jaccard",
+    "sources": [
+      "tables/monetary_overlap.csv"
+    ],
+    "caption": "Money weights use only known recorded nominal USD, with consistent nonchild eligibility. Missing amounts are not imputed. No population overlap is estimated.",
+    "source_hashes": {
+      "tables/monetary_overlap.csv": "a427b18c80512ea93040c6777da9fb2f52d310348c998b2c8a91f481f8995d68"
+    }
+  },
+  {
+    "figure": "03_classifier_agreement",
+    "sources": [
+      "tables/classifier_agreement.csv"
+    ],
+    "caption": "Local regex labels and provisional topic labels are observed on the same frozen union. Agreement is not accuracy. LLM and human rows are absent because predictions and reference decisions are unavailable.",
+    "source_hashes": {
+      "tables/classifier_agreement.csv": "f2a0bba18c94dd192b9b31c1d53721e0506c07c9bd5822465c5fc62d49e226f7"
+    }
+  },
+  {
+    "figure": "04_missingness",
+    "sources": [
+      "tables/missingness_strata.csv"
+    ],
+    "caption": "Each domain has its original 100 memberships, including children. Domains overlap, so rows are not independent populations. Blank is missing; zero amount and false research flag are observed values.",
+    "source_hashes": {
+      "tables/missingness_strata.csv": "0ec5adfabc5124c56c526b2ac0780ba85978ba7f3b9593b6f512b66e4c375adb"
+    }
+  },
+  {
+    "figure": "05_monetary_sensitivity",
+    "sources": [
+      "tables/robustness.csv"
+    ],
+    "caption": "Unique-award frame; each sensitivity varies one rule from the nonchild baseline. Unknown research flags are retained only in the named sensitivity. Excluding pandemic-era starts is exploratory, not a temporal funding trend.",
+    "source_hashes": {
+      "tables/robustness.csv": "5908e650aaa0c877e8bb1bf1a28c4288129d184402d55c71c876a9a8929a98a3"
+    }
+  },
+  {
+    "figure": "06_geographic_coverage",
+    "sources": [
+      "tables/geographic_coverage.csv"
+    ],
+    "caption": "Exact country-name screening is a separate, unvalidated lexical baseline. It is not AI extraction, role validation or proof of funding transfer. Confirmed implementation coverage is not plotted as zero.",
+    "source_hashes": {
+      "tables/geographic_coverage.csv": "d06a819fb8e52e365fa0e494f7d016656cbf6ae9f8118cb9f006d6760ae28460"
+    }
+  },
+  {
+    "figure": "07_workflow",
+    "sources": [
+      "manifests/audit.json",
+      "manifests/review.json",
+      "manifests/model_preparation.json"
+    ],
+    "caption": "Workflow separates completed empirical analyses from prepared validation and model execution. Burden analysis is gated until its sampling, financial and geographic prerequisites are met.",
+    "source_hashes": {
+      "manifests/audit.json": "ba571fde4ad58181afff7a80226abdc244495531db39964d555c4d49d20a6fbf",
+      "manifests/review.json": "219b897629112bd99af81ddfd38d73d9d56e897f264c1b16ecbf521b21dc9619",
+      "manifests/model_preparation.json": "4b595034d5f5f17d683c73d0f40ec37bb436bbb285535189e91fe36d728df4d2"
+    }
+  }
+]

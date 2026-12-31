@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-31T14:31:48.500461+00:00",
+  "snapshot_checksum_files": 145,
+  "manifest_references": 141,
+  "unique_referenced_payloads": 141,
+  "reproduced_tables": 16,
+  "principal": {
+    "memberships": 600,
+    "unique_awards": 580,
+    "excluded_children": 49,
+    "n": 531,
+    "known_n": 484,
+    "missing_n": 47,
+    "known_fraction": 0.911487758945386,
+    "observed_usd": "507639041.95"
+  },
+  "additional_cached_query_awards": 19,
+  "preserved_files": 742,
+  "research_api_calls": 0,
+  "llm_calls": 0
+}

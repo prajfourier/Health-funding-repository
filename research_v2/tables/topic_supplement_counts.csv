@@ -1,0 +1,8 @@
+metric,n
+sample_n,200
+keyword_positive_n,97
+topic_only_n,103
+selected_for_review,30
+requests,3
+metered_free_allowance_usd,0.0021
+paid_charges_usd,0
