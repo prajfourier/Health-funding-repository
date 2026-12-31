@@ -1,6 +1,6 @@
 # Version 2 research package
 
-Start with [the manuscript draft](MANUSCRIPT_V2.md), [completed results](RESULTS_V2.md), [research audit](RESEARCH_AUDIT.md) and [publication-readiness assessment](LIMITATIONS_V2.md). [The analysis plan](ANALYSIS_PLAN.md) records the amendment for a separately dated topic-only supplement. The original snapshot and earlier outputs are preserved.
+Start with [the manuscript draft](MANUSCRIPT_V2.md), [completed results](RESULTS_V2.md), [research audit](RESEARCH_AUDIT.md) and [publication-readiness assessment](LIMITATIONS_V2.md). [The analysis plan](ANALYSIS_PLAN.md) records the amendment for a separately dated topic-only supplement. 
 
 ## Check the public release
 
@@ -21,7 +21,7 @@ From the repository root, with Python 3.12 and the package's pinned dependencies
 
 The default runner makes no network requests and no model calls. It reads the original local snapshot plus the separate, already downloaded supplement. It reproduces prior tables in a new directory and checks preservation hashes. The [notebook](REPRODUCE_V2.ipynb) reads completed outputs and checks their denominators. `requirements-v2.txt` records the environment used for this expansion; original dependency files were not edited.
 
-Required original inputs: `output/evidence-v2/openalex-pilot-v1/` including its manifest, crosswalk, raw responses and checksum list; `output/manuscript-review/classification_review_90.csv`; saved source-evidence files under `output/evidence-v2/`; original `manuscript/tables/`. The new topic supplement is under `research_v2/new_acquisition/topic_probe/`. Missing private inputs cannot be replaced with live or demo data. This public release excludes those inputs. A public clone alone will not reproduce record-level findings. The original local manuscript tables and preservation manifest are also required for full audit replay.
+Required original inputs: `output/evidence-v2/openalex-pilot-v1/` including its manifest, crosswalk, raw responses and checksum list; `output/manuscript-review/classification_review_90.csv`; saved source-evidence files under `output/evidence-v2/`; original `manuscript/tables/`. The new topic supplement is under `research_v2/new_acquisition/topic_probe/`. Missing private inputs cannot be replaced with live or demo data. This public release excludes those inputs. A public clone alone will not reproduce record-level findings. 
 
 ## Independent annotation
 
